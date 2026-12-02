@@ -1,0 +1,80 @@
+import type { AppState } from "./types";
+
+export const initialState: AppState = {
+  activeVehicleId: "vehicle-tcross",
+  vehicles: [
+    {
+      id: "vehicle-tcross",
+      nickname: "Meu T-Cross",
+      make: "Volkswagen",
+      model: "T-Cross Comfortline",
+      year: 2022,
+      plate: "BRA2E19",
+      odometerKm: 42860,
+      fuelType: "Flex",
+    },
+    {
+      id: "vehicle-hb20",
+      nickname: "HB20 da família",
+      make: "Hyundai",
+      model: "HB20 Vision",
+      year: 2020,
+      plate: "CAR4R20",
+      odometerKm: 61420,
+      fuelType: "Flex",
+    },
+  ],
+  expenses: [
+    {
+      id: "expense-1",
+      vehicleId: "vehicle-tcross",
+      category: "fuel",
+      title: "Posto Avenida",
+      date: "2026-12-01T08:30:00-03:00",
+      amount: 287.4,
+    },
+    {
+      id: "expense-2",
+      vehicleId: "vehicle-tcross",
+      category: "road",
+      title: "Sem Parar",
+      date: "2026-11-29T17:10:00-03:00",
+      amount: 42.8,
+    },
+    {
+      id: "expense-3",
+      vehicleId: "vehicle-tcross",
+      category: "maintenance",
+      title: "Troca de óleo e filtro",
+      date: "2026-11-24T14:00:00-03:00",
+      amount: 498,
+    },
+    {
+      id: "expense-4",
+      vehicleId: "vehicle-tcross",
+      category: "documents",
+      title: "Seguro mensal",
+      date: "2026-11-18T09:00:00-03:00",
+      amount: 189.9,
+    },
+  ],
+  reminders: [
+    {
+      id: "reminder-1",
+      vehicleId: "vehicle-tcross",
+      title: "Revisão dos 45.000 km",
+      dueLabel: "Faltam 2.140 km",
+      urgency: "soon",
+    },
+    {
+      id: "reminder-2",
+      vehicleId: "vehicle-tcross",
+      title: "Renovar o seguro",
+      dueLabel: "15 de janeiro",
+      urgency: "normal",
+    },
+  ],
+  monthDistanceKm: 856,
+  averageConsumption: 10.8,
+  previousMonthTotal: 1102.3,
+};

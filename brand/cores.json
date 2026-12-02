@@ -1,0 +1,16 @@
+{
+  "marca": {
+    "azulNoite": "#0B1B33",
+    "azul": "#2563EB",
+    "ambar": "#FFB020",
+    "verde": "#10B981",
+    "coral": "#FF6B4A",
+    "branco": "#FFFFFF"
+  },
+  "categoriasDoAnel": {
+    "combustivel": "#2563EB",
+    "manutencao": "#FFB020",
+    "documentos": "#10B981",
+    "multasPedagioEstacionamento": "#FF6B4A"
+  }
+}

@@ -1,0 +1,74 @@
+import {
+  HeadContent,
+  Link,
+  Outlet,
+  Scripts,
+  createRootRoute,
+  type ErrorComponentProps,
+} from "@tanstack/react-router";
+import type { ReactNode } from "react";
+import appCss from "../styles.css?url";
+
+export const Route = createRootRoute({
+  head: () => ({
+    meta: [
+      { charSet: "utf-8" },
+      { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
+      { title: "ContaCarro — controle de gastos do seu carro" },
+      {
+        name: "description",
+        content: "Saiba quanto seu carro custa por mês e por quilômetro, sem complicação.",
+      },
+      { name: "theme-color", content: "#0B1B33" },
+      { name: "apple-mobile-web-app-title", content: "ContaCarro" },
+    ],
+    links: [
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap",
+      },
+      { rel: "stylesheet", href: appCss },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+    ],
+  }),
+  shellComponent: RootShell,
+  component: () => <Outlet />,
+  notFoundComponent: () => (
+    <main className="grid min-h-screen place-items-center bg-[#f4f6f8] p-6 text-center">
+      <div>
+        <p className="text-6xl font-extrabold text-[#0B1B33]">404</p>
+        <h1 className="mt-3 text-xl font-bold">Essa página não existe.</h1>
+        <Link to="/" className="mt-6 inline-flex rounded-xl bg-[#2563EB] px-5 py-3 font-bold text-white">
+          Voltar ao início
+        </Link>
+      </div>
+    </main>
+  ),
+  errorComponent: ({ reset }: ErrorComponentProps) => (
+    <main className="grid min-h-screen place-items-center bg-[#f4f6f8] p-6 text-center">
+      <div>
+        <h1 className="text-xl font-bold text-[#0B1B33]">Não foi possível abrir o ContaCarro.</h1>
+        <p className="mt-2 text-sm text-slate-600">Tente novamente em alguns instantes.</p>
+        <button onClick={reset} className="mt-6 rounded-xl bg-[#2563EB] px-5 py-3 font-bold text-white">
+          Tentar de novo
+        </button>
+      </div>
+    </main>
+  ),
+});
+
+function RootShell({ children }: { children: ReactNode }) {
+  return (
+    <html lang="pt-BR">
+      <head>
+        <HeadContent />
+      </head>
+      <body>
+        {children}
+        <Scripts />
+      </body>
+    </html>
+  );
+}
