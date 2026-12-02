@@ -1,0 +1,264 @@
+import { ArrowLeft, QrCode, X } from "lucide-react";
+import { createContext, useCallback, useContext, useId, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { actions, useAppState } from "@/data/store";
+import { currentOdometer } from "@/data/selectors";
+import type { ExpenseCategory } from "@/data/types";
+import { CATEGORIES, CATEGORY_ORDER } from "@/lib/categories";
+import { toISODate, today } from "@/lib/dates";
+import { formatInt, formatMoney, parseDecimal } from "@/lib/format";
+import { showToast } from "@/lib/toast";
+
+/**
+ * The one way to log an expense: the "+" button opens this sheet.
+ * Step 1 picks the group (with NFC-e scanning on top), step 2 is a short form.
+ */
+
+type Ctx = { open: (category?: ExpenseCategory) => void };
+const AddExpenseContext = createContext<Ctx>({ open: () => {} });
+export const useAddExpense = () => useContext(AddExpenseContext);
+
+export function AddExpenseProvider({ children }: { children: ReactNode }) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [category, setCategory] = useState<ExpenseCategory | null>(null);
+  const [session, setSession] = useState(0);
+
+  const open = useCallback((initial?: ExpenseCategory) => {
+    setCategory(initial ?? null);
+    setSession((s) => s + 1);
+    dialog.current?.showModal();
+  }, []);
+  const close = useCallback(() => dialog.current?.close(), []);
+  const value = useMemo(() => ({ open }), [open]);
+
+  return (
+    <AddExpenseContext.Provider value={value}>
+      {children}
+      <dialog
+        ref={dialog}
+        className="sheet"
+        aria-labelledby="add-expense-title"
+        onClick={(event) => {
+          if (event.target === event.currentTarget) close();
+        }}
+      >
+        <div className="px-5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-6 sm:pt-5">
+          <div className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-line sm:hidden" aria-hidden="true" />
+          {category ? (
+            <ExpenseForm key={`${session}-${category}`} category={category} onBack={() => setCategory(null)} onDone={close} />
+          ) : (
+            <CategoryPicker onPick={setCategory} onClose={close} />
+          )}
+        </div>
+      </dialog>
+    </AddExpenseContext.Provider>
+  );
+}
+
+function SheetHeader({ title, onBack, onClose }: { title: string; onBack?: () => void; onClose: () => void }) {
+  return (
+    <div className="mb-4 flex items-center gap-2">
+      {onBack && (
+        <button type="button" onClick={onBack} aria-label="Voltar" className="-ml-2 grid h-10 w-10 place-items-center rounded-xl hover:bg-surface-2">
+          <ArrowLeft className="h-5 w-5" />
+        </button>
+      )}
+      <h2 id="add-expense-title" className="flex-1 text-lg font-bold">
+        {title}
+      </h2>
+      <button type="button" onClick={onClose} aria-label="Fechar" className="-mr-2 grid h-10 w-10 place-items-center rounded-xl hover:bg-surface-2">
+        <X className="h-5 w-5" />
+      </button>
+    </div>
+  );
+}
+
+function CategoryPicker({ onPick, onClose }: { onPick: (c: ExpenseCategory) => void; onClose: () => void }) {
+  return (
+    <>
+      <SheetHeader title="Novo gasto" onClose={onClose} />
+      <div className="flex w-full items-center gap-4 rounded-2xl bg-night p-4 text-white">
+        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-white/10">
+          <QrCode className="h-6 w-6" />
+        </span>
+        <div className="min-w-0 flex-1">
+          <p className="flex flex-wrap items-center gap-2 text-[15px] font-bold text-white">
+            Escanear nota fiscal
+            <span className="rounded-full bg-maintenance px-2 py-0.5 text-[11px] font-bold text-night">Em breve</span>
+          </p>
+          <p className="mt-0.5 text-sm text-slate-300">Aponte a câmera para o QR Code da NFC-e e o gasto entra sozinho.</p>
+        </div>
+      </div>
+
+      <p className="mt-5 mb-2 text-xs font-bold tracking-[0.08em] text-muted uppercase">Ou lance à mão</p>
+      <div className="grid grid-cols-2 gap-3">
+        {CATEGORY_ORDER.map((key) => {
+          const meta = CATEGORIES[key];
+          const Icon = meta.icon;
+          return (
+            <button
+              key={key}
+              type="button"
+              onClick={() => onPick(key)}
+              className="flex flex-col items-start gap-3 rounded-2xl p-4 text-left ring-1 ring-line transition hover:ring-accent active:scale-[.98]"
+            >
+              <span className={`grid h-10 w-10 place-items-center rounded-xl ${meta.soft}`}>
+                <Icon className="h-5 w-5" />
+              </span>
+              <span>
+                <span className="block text-[15px] font-bold">{meta.label}</span>
+                <span className="mt-0.5 block text-xs leading-4 text-muted">{meta.hint}</span>
+              </span>
+            </button>
+          );
+        })}
+      </div>
+    </>
+  );
+}
+
+type FormErrors = Partial<Record<"amount" | "liters" | "odometer" | "date", string>>;
+
+const fieldBase =
+  "w-full rounded-xl border border-line bg-surface-2 px-3.5 outline-none transition placeholder:text-muted/70 focus:border-accent focus:bg-surface";
+const field = `${fieldBase} py-3 text-[15px]`;
+
+function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; onBack: () => void; onDone: () => void }) {
+  const state = useAppState();
+  const meta = CATEGORIES[category];
+  const id = useId();
+  const isFuel = category === "fuel";
+  const vehicle = state.vehicles.find((v) => v.id === state.activeVehicleId) ?? state.vehicles[0];
+  const lastOdometer = currentOdometer(vehicle, state.expenses.filter((e) => e.vehicleId === vehicle.id));
+
+  const [amount, setAmount] = useState("");
+  const [kind, setKind] = useState(meta.kinds[0]);
+  const [title, setTitle] = useState("");
+  const [date, setDate] = useState(toISODate(today()));
+  const [liters, setLiters] = useState("");
+  const [odometer, setOdometer] = useState("");
+  const [errors, setErrors] = useState<FormErrors>({});
+
+  function submit(event: FormEvent) {
+    event.preventDefault();
+    const next: FormErrors = {};
+    const value = parseDecimal(amount);
+    if (!(value > 0)) next.amount = "Informe o valor pago, por exemplo 287,40.";
+    const litersValue = liters ? parseDecimal(liters) : undefined;
+    if (isFuel && liters && !(litersValue! > 0)) next.liters = "Use só números, por exemplo 42,5.";
+    const odoValue = odometer ? Number(odometer.replace(/\D/g, "")) : undefined;
+    if (odoValue !== undefined && odoValue < lastOdometer)
+      next.odometer = `O último registro foi ${formatInt(lastOdometer)} km. Confira o painel do carro.`;
+    if (!date) next.date = "Escolha a data do gasto.";
+    setErrors(next);
+    if (Object.keys(next).length) return;
+
+    actions.addExpense({
+      category,
+      kind,
+      title: title.trim() || kind,
+      date,
+      amount: Math.round(value * 100) / 100,
+      ...(isFuel && litersValue ? { liters: litersValue } : {}),
+      ...(odoValue ? { odometerKm: odoValue } : {}),
+    });
+    showToast(`${formatMoney(value)} salvo em ${meta.label}`);
+    onDone();
+  }
+
+  const err = (key: keyof FormErrors) =>
+    errors[key] ? (
+      <p id={`${id}-${key}-err`} className="mt-1.5 text-sm font-semibold text-danger">
+        {errors[key]}
+      </p>
+    ) : null;
+
+  return (
+    <form onSubmit={submit} noValidate>
+      <SheetHeader title={meta.label} onBack={onBack} onClose={onDone} />
+
+      <label htmlFor={`${id}-amount`} className="text-sm font-semibold">
+        Valor pago
+      </label>
+      <div className="relative mt-1.5">
+        <span className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-xl font-bold text-muted">R$</span>
+        <input
+          id={`${id}-amount`}
+          inputMode="decimal"
+          autoComplete="off"
+          autoFocus
+          placeholder="0,00"
+          value={amount}
+          onChange={(e) => setAmount(e.target.value)}
+          aria-invalid={!!errors.amount}
+          aria-describedby={errors.amount ? `${id}-amount-err` : undefined}
+          className={`${fieldBase} num py-4 pl-14 text-2xl font-extrabold`}
+        />
+      </div>
+      {err("amount")}
+
+      {meta.kinds.length > 1 && (
+        <fieldset className="mt-4">
+          <legend className="text-sm font-semibold">Tipo</legend>
+          <div className="mt-1.5 flex flex-wrap gap-2">
+            {meta.kinds.map((k) => (
+              <label key={k} className="cursor-pointer">
+                <input type="radio" name={`${id}-kind`} value={k} checked={kind === k} onChange={() => setKind(k)} className="peer sr-only" />
+                <span className="inline-block rounded-full px-3.5 py-2 text-sm font-semibold ring-1 ring-line transition peer-checked:bg-night peer-checked:text-white peer-checked:ring-night peer-focus-visible:outline-2 peer-focus-visible:outline-accent">
+                  {k}
+                </span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      )}
+
+      {isFuel && (
+        <div className="mt-4 grid grid-cols-2 gap-3">
+          <div>
+            <label htmlFor={`${id}-liters`} className="text-sm font-semibold">
+              Litros
+            </label>
+            <input id={`${id}-liters`} inputMode="decimal" placeholder="42,5" value={liters} onChange={(e) => setLiters(e.target.value)} className={`${field} num mt-1.5`} aria-invalid={!!errors.liters} />
+            {err("liters")}
+          </div>
+          <div>
+            <label htmlFor={`${id}-odo`} className="text-sm font-semibold">
+              Km no painel
+            </label>
+            <input
+              id={`${id}-odo`}
+              inputMode="numeric"
+              placeholder={lastOdometer ? formatInt(lastOdometer + 300) : "42.860"}
+              value={odometer}
+              onChange={(e) => setOdometer(e.target.value)}
+              className={`${field} num mt-1.5`}
+              aria-invalid={!!errors.odometer}
+            />
+          </div>
+          <p className="col-span-2 -mt-1 text-xs text-muted">Com tanque cheio, litros e km calculam o consumo e o custo por km.</p>
+          <div className="col-span-2">{err("odometer")}</div>
+        </div>
+      )}
+
+      <div className="mt-4 grid grid-cols-[minmax(0,1fr)_9.5rem] gap-3">
+        <div>
+          <label htmlFor={`${id}-title`} className="text-sm font-semibold">
+            Onde ou o quê <span className="font-normal text-muted">(opcional)</span>
+          </label>
+          <input id={`${id}-title`} placeholder={meta.titlePlaceholder} value={title} onChange={(e) => setTitle(e.target.value)} className={`${field} mt-1.5`} />
+        </div>
+        <div>
+          <label htmlFor={`${id}-date`} className="text-sm font-semibold">
+            Data
+          </label>
+          <input id={`${id}-date`} type="date" max={toISODate(today())} value={date} onChange={(e) => setDate(e.target.value)} className={`${field} num mt-1.5 px-3`} />
+          {err("date")}
+        </div>
+      </div>
+
+      <button type="submit" className="mt-6 w-full rounded-2xl bg-accent px-5 py-4 text-base font-bold text-white transition hover:brightness-110 active:scale-[.99]">
+        Salvar gasto
+      </button>
+    </form>
+  );
+}

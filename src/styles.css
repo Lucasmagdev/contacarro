@@ -1,30 +1,134 @@
 @import "tailwindcss";
 
-@theme {
-  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
-}
-
+/*
+ * ContaCarro design tokens.
+ * Brand fills (blue, amber, green, coral) are fixed in both themes: they come from the logo ring.
+ * Text and icons never use the raw fills on light surfaces (amber/green fail 3:1), they use the *-fg shades.
+ */
 :root {
-  font-family: "Manrope", ui-sans-serif, system-ui, sans-serif;
-  color: #0b1b33;
-  background: #edf1f5;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
+  --bg: #eef2f7;
+  --surface: #ffffff;
+  --surface-2: #f4f7fb;
+  --ink: #0b1b33;
+  --muted: #56647d;
+  --line: #dfe5ee;
+  --accent: #2563eb;
+  --accent-ink: #1d4ed8;
+  --night: #0b1b33;
+  --night-2: #14284a;
+
+  --cat-fuel: #2563eb;
+  --cat-maintenance: #ffb020;
+  --cat-documents: #10b981;
+  --cat-fines: #ff6b4a;
+  --cat-fuel-fg: #1d4ed8;
+  --cat-maintenance-fg: #a15c00;
+  --cat-documents-fg: #047857;
+  --cat-fines-fg: #c2410c;
+
+  --ok: #047857;
+  --warn: #a15c00;
+  --danger: #c2410c;
+  --shadow: 0 1px 2px rgb(11 27 51 / 0.05), 0 8px 24px -12px rgb(11 27 51 / 0.12);
+
+  color-scheme: light;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #070f1d;
+    --surface: #0f1b30;
+    --surface-2: #15233d;
+    --ink: #e8eef7;
+    --muted: #97a5bc;
+    --line: #22324f;
+    --accent: #5b8cff;
+    --accent-ink: #8eb0ff;
+    --night: #0b1b33;
+    --night-2: #14284a;
+    --cat-fuel-fg: #8eb0ff;
+    --cat-maintenance-fg: #ffc555;
+    --cat-documents-fg: #34d399;
+    --cat-fines-fg: #ff8f75;
+    --ok: #34d399;
+    --warn: #ffc555;
+    --danger: #ff8f75;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #070f1d;
+  --surface: #0f1b30;
+  --surface-2: #15233d;
+  --ink: #e8eef7;
+  --muted: #97a5bc;
+  --line: #22324f;
+  --accent: #5b8cff;
+  --accent-ink: #8eb0ff;
+  --cat-fuel-fg: #8eb0ff;
+  --cat-maintenance-fg: #ffc555;
+  --cat-documents-fg: #34d399;
+  --cat-fines-fg: #ff8f75;
+  --ok: #34d399;
+  --warn: #ffc555;
+  --danger: #ff8f75;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-night: var(--night);
+  --color-night-2: var(--night-2);
+
+  --color-fuel: var(--cat-fuel);
+  --color-maintenance: var(--cat-maintenance);
+  --color-documents: var(--cat-documents);
+  --color-fines: var(--cat-fines);
+  --color-fuel-fg: var(--cat-fuel-fg);
+  --color-maintenance-fg: var(--cat-maintenance-fg);
+  --color-documents-fg: var(--cat-documents-fg);
+  --color-fines-fg: var(--cat-fines-fg);
+
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-danger: var(--danger);
+
+  --shadow-card: var(--shadow);
+}
+
+/* Base resets live in the base layer so Tailwind utilities (text-white, font-bold…) always win. */
+@layer base {
 * {
   box-sizing: border-box;
 }
 
 html {
   min-width: 320px;
-  background: #edf1f5;
+  background: var(--bg);
 }
 
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--ink);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }
 
 button,
@@ -34,17 +138,66 @@ a {
 }
 
 button,
-select {
+input,
+select,
+textarea {
   font: inherit;
+  color: inherit;
 }
 
 button {
   cursor: pointer;
 }
 
+button:disabled {
+  cursor: not-allowed;
+}
+
 :focus-visible {
-  outline: 3px solid #60a5fa;
-  outline-offset: 3px;
+  outline: 3px solid color-mix(in srgb, var(--accent) 60%, transparent);
+  outline-offset: 2px;
+}
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Bottom sheet on phones, centered dialog from sm up */
+dialog.sheet {
+  margin: auto auto 0;
+  width: 100%;
+  max-width: 100%;
+  max-height: 92dvh;
+  padding: 0;
+  border: 0;
+  border-radius: 1.5rem 1.5rem 0 0;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+dialog.sheet::backdrop {
+  background: rgb(7 15 29 / 0.55);
+  backdrop-filter: blur(2px);
+}
+
+@media (min-width: 640px) {
+  dialog.sheet {
+    margin: auto;
+    max-width: 30rem;
+    border-radius: 1.5rem;
+  }
+}
+
+dialog.sheet[open] {
+  animation: sheet-in 0.22s ease-out;
+}
+
+@keyframes sheet-in {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -52,6 +205,7 @@ button {
   *::before,
   *::after {
     scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
 }

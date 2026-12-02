@@ -5,11 +5,16 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build",
-    "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "build": "vite build && node scripts/generate-sw.mjs",
+    "preview": "serve .output/public -s -l 4173",
+    "typecheck": "tsc --noEmit",
+    "android:add": "cap add android",
+    "android:sync": "npm run build && cap sync android",
+    "android:open": "cap open android"
   },
   "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
     "@tanstack/react-router": "1.170.41",
     "@tanstack/react-start": "1.168.60",
     "date-fns": "^4.1.0",
@@ -18,6 +23,7 @@
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
+    "@capacitor/cli": "^9.0.0",
     "@lovable.dev/vite-tanstack-config": "2.26.5",
     "@playwright/test": "^1.65.2",
     "@tailwindcss/vite": "^4.2.1",
@@ -26,9 +32,11 @@
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "nitro": "3.0.260603-beta",
+    "serve": "^14.2.8",
     "tailwindcss": "^4.2.1",
     "typescript": "^5.8.3",
     "vite": "^8.4.0",
-    "vite-tsconfig-paths": "^6.0.2"
+    "vite-tsconfig-paths": "^6.0.2",
+    "workbox-build": "^7.4.1"
   }
 }

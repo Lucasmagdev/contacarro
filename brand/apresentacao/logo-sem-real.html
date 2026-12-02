@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+</head>
+<body style="margin:0">
+<title>ContaCarro Logo Global</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: presentation board — hero with the four directions, foundations, then one board per option (12-col grid that collapses to one column). */
+:root{
+  --bg:#F3F6FB; --surface:#FFFFFF; --fg:#0B1B33; --muted:#566582; --line:#DAE2EE; --accent:#2563EB; --chip:#E8EEF8;
+  --paper:#FFFFFF; --night:#0B1B33; --check:#EDF1F7; --paper-line:#E3E9F2;
+  --f-display:"Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-body:"Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+  --r:14px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#06101F; --surface:#0D1B33; --fg:#E7EDF7; --muted:#93A2BC; --line:#1C2D4B; --accent:#6B9BFF; --chip:#13264A; --paper-line:#C9D3E3; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#06101F; --surface:#0D1B33; --fg:#E7EDF7; --muted:#93A2BC; --line:#1C2D4B; --accent:#6B9BFF; --chip:#13264A; --paper-line:#C9D3E3; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-0.02em}
+p{margin:0}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--f-mono)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Hero */
+.hero{padding-block:56px 40px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero-copy{display:grid;gap:18px;min-width:0}
+.hero-mark{color:var(--fg);max-width:520px}
+.hero-mark svg{width:100%;height:auto;display:block}
+.slogan{font-size:20px;font-weight:600;color:var(--accent)}
+.intro{color:var(--muted);max-width:58ch;font-size:16.5px}
+.picks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pick{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:14px;padding:14px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--fg);transition:border-color .15s,transform .15s}
+.pick:hover{border-color:var(--accent);transform:translateY(-1px)}
+.pick svg{width:64px;height:64px;display:block;color:var(--fg)}
+.pick b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.pick span{font-weight:700;font-size:15px;line-height:1.3}
+
+/* Jump nav */
+.jump{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-block:1px solid var(--line)}
+.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.jump .wrap::-webkit-scrollbar{display:none}
+.jump a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:7px 12px;border-radius:999px;color:var(--muted)}
+.jump a:hover{background:var(--chip);color:var(--fg)}
+.jump a .n{font-family:var(--f-mono);font-weight:500;margin-right:6px;color:var(--accent)}
+
+/* Sections */
+section{scroll-margin-top:70px}
+.found{padding-block:56px}
+.found-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:24px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px;min-width:0}
+.panel h3{font-size:18px;margin-bottom:6px}
+.panel .sub{color:var(--muted);font-size:14.5px}
+.p-colors{grid-column:span 7}.p-type{grid-column:span 5}
+.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:18px}
+.sw{display:grid;gap:8px;text-align:left;background:none;border:0;padding:0;color:var(--fg);cursor:pointer;font:inherit}
+.sw i{display:block;aspect-ratio:1/1.1;border-radius:10px;max-width:100%;box-shadow:inset 0 0 0 1px rgba(11,27,51,.08)}
+.sw strong{font-size:13.5px;line-height:1.2}
+.sw small{font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.sw em{font-style:normal;font-size:12.5px;color:var(--muted);line-height:1.35}
+.type-demo{margin-top:18px;color:var(--fg)}
+.type-demo svg{width:100%;height:auto;display:block}
+.type-specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.spec{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:2px}
+.spec b{font-size:14px}
+.spec span{font-size:13px;color:var(--muted)}
+.glyph-detail{display:flex;gap:16px;align-items:center;margin-top:16px;padding:14px;border-radius:10px;background:var(--chip)}
+.glyph-detail svg{width:56px;height:auto;flex:none;color:var(--fg)}
+.glyph-detail p{font-size:13.5px;color:var(--muted)}
+
+.opt{padding-block:64px;border-top:1px solid var(--line)}
+.opt-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:28px}
+.opt-head h2{font-size:clamp(28px,4vw,40px);margin-top:8px}
+.opt-head .lede{color:var(--muted);margin-top:12px;max-width:62ch}
+.notes{display:grid;gap:10px;margin:0}
+.notes div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:12px 14px;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
+.notes dt{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.notes dd{margin:0;font-size:14.5px}
+
+.board{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px}
+.tile{position:relative;margin:0;border-radius:var(--r);min-width:0;display:grid;place-items:center;padding:56px 28px 40px;min-height:230px}
+.tile figcaption{position:absolute;top:14px;left:16px;right:16px;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.paper{background:var(--paper);box-shadow:inset 0 0 0 1px var(--paper-line)}
+.paper figcaption{color:#6B7891}
+.night{background:var(--night)}
+.night figcaption{color:#8EA0BF}
+.checker{background-color:var(--paper);background-image:conic-gradient(var(--check) 25%,transparent 0 50%,var(--check) 0 75%,transparent 0);background-size:18px 18px;box-shadow:inset 0 0 0 1px var(--paper-line)}
+.checker figcaption{color:#6B7891}
+.surf{background:var(--surface);border:1px solid var(--line)}
+.surf figcaption{color:var(--muted)}
+.s7{grid-column:span 7}.s5{grid-column:span 5}.s6{grid-column:span 6}
+.art svg{width:100%;height:auto;display:block}
+.art.lock{width:100%;max-width:380px}
+.art.sym{width:min(168px,64%)}
+
+.icons{display:grid;gap:18px;justify-items:center;width:100%}
+.icon-row{display:flex;align-items:flex-end;justify-content:center;gap:18px;flex-wrap:wrap}
+.app{display:grid;justify-items:center;gap:6px;font-size:11px;font-weight:600;color:var(--muted)}
+.app svg{display:block;filter:drop-shadow(0 2px 6px rgba(11,27,51,.18))}
+.fav-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.fav{display:flex;align-items:center;gap:8px;padding:7px 12px 7px 10px;border-radius:8px;font-size:12px;font-weight:600}
+.fav svg{display:block;flex:none}
+.fav.l{background:var(--paper);color:#3A4862;box-shadow:inset 0 0 0 1px var(--paper-line)}
+.fav.d{background:var(--night);color:#C9D4E8}
+
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;padding:12px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line)}
+.tools label{font-size:13px;font-weight:700;color:var(--muted);padding-left:4px}
+.tools select{font:inherit;font-size:14.5px;padding:9px 12px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--fg);min-width:0;flex:1 1 220px;max-width:340px}
+.btn{font:inherit;font-size:14.5px;font-weight:700;padding:9px 16px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--fg);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--night);border-color:var(--night);color:#fff}
+:root[data-theme="dark"] .btn.primary{background:var(--accent);border-color:var(--accent);color:#06101F}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary{background:var(--accent);border-color:var(--accent);color:#06101F}}
+.btn svg{width:16px;height:16px}
+.code{margin-top:10px}
+.code summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--muted);padding:4px}
+.code textarea{width:100%;min-height:150px;margin-top:8px;font-family:var(--f-mono);font-size:12px;line-height:1.5;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--fg);resize:vertical}
+
+.usage{padding-block:56px 72px;border-top:1px solid var(--line)}
+.usage-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.usage-grid .panel p{color:var(--muted);font-size:14.5px;margin-top:6px}
+
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--night);color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;font-weight:600;transition:opacity .2s,transform .2s;z-index:20;max-width:calc(100% - 32px);text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:900px){
+  .hero-grid,.opt-head{grid-template-columns:minmax(0,1fr);gap:28px}
+  .p-colors,.p-type{grid-column:span 12}
+  .s7,.s5,.s6{grid-column:span 12}
+  .usage-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:520px){
+  .hero{padding-block:36px 28px}
+  .picks{grid-template-columns:minmax(0,1fr)}
+  .swatches{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tile{padding:52px 18px 32px;min-height:200px}
+  .notes div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .tools .btn{flex:1 1 auto;justify-content:center}
+  .tools select{max-width:none;flex-basis:100%}
+}
+</style>
+<style>
+.hero-sym{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cmp{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px 14px;display:grid;justify-items:center;gap:12px;text-align:center;min-width:0;text-decoration:none;color:var(--fg)}
+a.cmp:hover{border-color:var(--accent)}
+.cmp.old{opacity:.72}
+.cmp .big svg{width:88px;height:88px;display:block;color:var(--fg)}
+.cmp .sizes{display:flex;align-items:flex-end;gap:10px}
+.cmp .sizes svg{display:block;color:var(--fg)}
+.cmp b{font-size:14px;line-height:1.25}
+.cmp small{font-size:12px;color:var(--muted);line-height:1.35}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--chip);color:var(--accent)}
+.tag.rec{background:var(--accent);color:#fff}
+:root[data-theme="dark"] .tag.rec{color:#06101F}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tag.rec{color:#06101F}}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.why div{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.why b{display:block;font-size:14.5px}
+.why p{font-size:14px;color:var(--muted);margin-top:4px}
+@media (max-width:900px){.hero-sym{grid-template-columns:repeat(2,minmax(0,1fr))}.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<header class="hero">
+  <div class="wrap" style="display:grid;gap:28px">
+    <div class="hero-copy" style="max-width:760px">
+      <p class="eyebrow">Ajuste do logo escolhido · Velocímetro financeiro</p>
+      <h1 style="font-size:clamp(30px,4.6vw,48px)">Um símbolo de dinheiro que vale em qualquer país</h1>
+      <p class="intro">O “R$” prendia a marca ao Brasil. O anel, o ponteiro e as cores continuam iguais; só a peça da base do mostrador muda para um ícone que qualquer pessoa lê como dinheiro, em real, dólar, euro ou peso.</p>
+    </div>
+    <nav class="hero-sym" id="compare" aria-label="Comparação das opções"></nav>
+    <div class="why">
+      <div><b>Por que a cédula é a recomendada</b><p>É o ícone de dinheiro mais universal e o mais legível pequeno: um retângulo com um círculo no meio sobrevive até no favicon.</p></div>
+      <div><b>Nota fiscal liga ao produto</b><p>Conversa com o escaneamento de NFC-e e com a ideia de registrar gastos. Fica mais fina em tamanhos pequenos.</p></div>
+      <div><b>Moedas: o mais leve</b><p>Pilha de três moedas vista de lado. Boa leitura de “acumular”, mas parece barras em 16 px.</p></div>
+    </div>
+  </div>
+</header>
+
+<nav class="jump" aria-label="Seções"><div class="wrap" id="jump"></div></nav>
+
+<main><div id="options"></div></main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+const B = { night:'#0B1B33', blue:'#2563EB', amber:'#FFB020', green:'#10B981', coral:'#FF6B4A', white:'#FFFFFF' };
+  const f = n => Math.round(n * 100) / 100;
+  const pt = (cx, cy, r, a) => { const t = a * Math.PI / 180; return [f(cx + r * Math.cos(t)), f(cy + r * Math.sin(t))]; };
+  const arc = (cx, cy, r, a0, a1) => {
+    const [x0, y0] = pt(cx, cy, r, a0), [x1, y1] = pt(cx, cy, r, a1);
+    return `M${x0} ${y0}A${f(r)} ${f(r)} 0 ${Math.abs(a1 - a0) > 180 ? 1 : 0} ${a1 > a0 ? 1 : 0} ${x1} ${y1}`;
+  };
+  const circle = (cx, cy, r, ccw) => { const s = ccw ? 0 : 1;
+    return `M${f(cx - r)} ${f(cy)}A${f(r)} ${f(r)} 0 1 ${s} ${f(cx + r)} ${f(cy)}A${f(r)} ${f(r)} 0 1 ${s} ${f(cx - r)} ${f(cy)}Z`; };
+  // rounded rect; clockwise = filled, counter-clockwise = hole (nonzero fill rule)
+  const rr = (x, y, w, h, r, ccw) => { const X = f(x + w), Y = f(y + h), a = f(x + r), b = f(X - r), c = f(y + r), d = f(Y - r);
+    return ccw
+      ? `M${a} ${y}A${r} ${r} 0 0 0 ${x} ${c}V${d}A${r} ${r} 0 0 0 ${a} ${Y}H${b}A${r} ${r} 0 0 0 ${X} ${d}V${c}A${r} ${r} 0 0 0 ${b} ${y}Z`
+      : `M${a} ${y}H${b}A${r} ${r} 0 0 1 ${X} ${c}V${d}A${r} ${r} 0 0 1 ${b} ${Y}H${a}A${r} ${r} 0 0 1 ${x} ${d}V${c}A${r} ${r} 0 0 1 ${a} ${y}Z`; };
+  const seg = (cx, cy, r, a0, a1, c, sw) => `<path d="${arc(cx, cy, r, a0, a1)}" fill="none" stroke="${c}" stroke-width="${sw}"/>`;
+  const ring = (cx, cy, r, sw, list) => list.map(s => seg(cx, cy, r, s[0], s[1], s[2], sw)).join('');
+
+  const PAL = {
+    light: { ink:B.night, blue:B.blue, amber:B.amber, green:B.green, coral:B.coral, mono:false },
+    dark:  { ink:B.white, blue:B.blue, amber:B.amber, green:B.green, coral:B.coral, mono:false },
+    theme: { ink:'currentColor', blue:B.blue, amber:B.amber, green:B.green, coral:B.coral, mono:false },
+    mono:  { ink:B.night, blue:B.night, amber:B.night, green:B.night, coral:B.night, mono:true },
+    monoW: { ink:B.white, blue:B.white, amber:B.white, green:B.white, coral:B.white, mono:true },
+  };
+
+  /* ---------- Wordmark: stroke-built geometric letters ---------- */
+  function glyph(ch, x, sw) {
+    const h = sw / 2, R = 13.4;
+    switch (ch) {
+      case 'C': return { w:31.4, d:arc(x + 18, 22, 18 - h, -42, -318) };
+      case 'o': return { w:2 * R, d:circle(x + R, 27, R - h) };
+      case 'O': return { w:2 * R, d:arc(x + R, 27, R - h, -22, 292), acc:arc(x + R, 27, R - h, -60, -30) };
+      case 'n': { const sx = f(x + h), x1 = f(x + 23 - h), rx = f((x1 - sx) / 2), ry = f(13 - h);
+        return { w:23, d:`M${sx} 40V14M${sx} 27A${rx} ${ry} 0 0 1 ${x1} 27V40` }; }
+      case 'r': { const sx = f(x + h), ry = f(13 - h);
+        return { w:14, d:`M${sx} 40V14M${sx} 27A8 ${ry} 0 0 1 ${f(sx + 8)} ${f(14 + h)}H${f(x + 14)}` }; }
+      case 't': { const sx = f(x + 5.2); return { w:13.5, d:`M${sx} 5.5V40M${f(x)} ${f(14 + h)}H${f(x + 13.5)}` }; }
+      case 'a': return { w:2 * R, d:circle(x + R, 27, R - h) + `M${f(x + 2 * R - h)} 14V40` };
+    }
+  }
+  const SW = [3.8, 5.6];
+  const KERN = { Co:-1.6, nt:-0.6, ta:-0.9, Ca:-1.6, rr:-0.2, rO:-1.4 };
+  function wordmark(p, accKey) {
+    const seq = [['C',0],['o',0],['n',0],['t',0],['a',0],['C',1],['a',1],['r',1],['r',1],['O',1]];
+    const d = ['', '']; let x = 0, acc = '';
+    seq.forEach(([ch, wt], i) => {
+      if (i) x += 3.6 + (KERN[seq[i - 1][0] + ch] || 0);
+      const g = glyph(ch, x, SW[wt]); d[wt] += g.d; if (g.acc) acc = g.acc; x += g.w;
+    });
+    const accColor = p.mono ? p.ink : p[accKey];
+    return { w:f(x), g:
+      `<path d="${d[0]}" fill="none" stroke="${p.ink}" stroke-width="${SW[0]}"/>` +
+      `<path d="${d[1]}" fill="none" stroke="${p.ink}" stroke-width="${SW[1]}"/>` +
+      `<path d="${acc}" fill="none" stroke="${accColor}" stroke-width="${SW[1]}"/>` };
+  }
+
+  /* ---------- Symbols (100 × 100) ---------- */
+  const SYM = {
+    1(p) { // front car inside category ring
+      const r = ring(50, 50, 43, 8, [[-87, 63, p.blue], [69, 129, p.amber], [135, 195, p.green], [201, 267, p.coral]]);
+      const body = 'M38.5 33H61.5Q64.5 33 65.6 35.8L69.5 46H71Q76 46 76 51V62Q76 65 73 65H27Q24 65 24 62V51Q24 46 29 46H30.5L34.4 35.8Q35.5 33 38.5 33Z'
+        + rr(28, 62, 9, 9, 2) + rr(63, 62, 9, 9, 2)
+        + 'M40.5 37Q38.8 37 38.2 38.6L35.6 44H64.4L61.8 38.6Q61.2 37 59.5 37Z'
+        + rr(28.5, 50.5, 9, 4.5, 2.25, 1) + rr(62.5, 50.5, 9, 4.5, 2.25, 1)
+        + rr(43.5, 57.5, 3, 3.5, 0.8, 1) + rr(48.5, 56, 3, 5, 0.8, 1) + rr(53.5, 54.5, 3, 6.5, 0.8, 1);
+      const lights = p.mono ? '' : `<path fill="${p.amber}" d="${rr(28.5, 50.5, 9, 4.5, 2.25)}${rr(62.5, 50.5, 9, 4.5, 2.25)}"/>`;
+      return r + `<g transform="translate(0 -2)"><path fill="${p.ink}" d="${body}"/>${lights}</g>`;
+    },
+    2(p) { // financial speedometer + bars
+      const r = ring(50, 50, 40, 8, [[135, 185, p.green], [190, 290, p.blue], [295, 345, p.amber], [350, 405, p.coral]]);
+      const ticks = [180, 225, 270, 315, 360].map(a => { const [x0, y0] = pt(50, 50, 27, a), [x1, y1] = pt(50, 50, 31, a); return `M${x0} ${y0}L${x1} ${y1}`; }).join('');
+      const a = -66, t = pt(50, 50, 27, a), b1 = pt(50, 50, 3.4, a - 90), b2 = pt(50, 50, 3.4, a + 90);
+      // "R$" drawn as strokes: R (stem, bowl, leg) + $ (two elliptical bowls, top/bottom ticks)
+      const real = 'M39.7 67V81M39.7 68.7H43.5A3.6 3.6 0 0 1 43.5 75.9H39.7M43 75.9L47 81'
+        + 'M59.69 70.44A3.4 2.65 0 1 0 56.5 74A3.4 2.65 0 1 1 53.31 77.56'
+        + 'M56.5 65V69M56.5 79V83';
+      const dot = p.mono ? '' : `<path fill="${p.amber}" d="${circle(50, 50, 2.2)}"/>`;
+      return `<g transform="translate(0 5)">${r}<path d="${ticks}" stroke="${p.ink}" stroke-width="2.6" fill="none"/>`
+        + `<path fill="${p.ink}" d="M${t[0]} ${t[1]}L${b1[0]} ${b1[1]}L${b2[0]} ${b2[1]}Z${circle(50, 50, 6.2)}"/>${dot}`
+        + `<path d="${real}" fill="none" stroke="${p.ink}" stroke-width="3.8"/></g>`;
+    },
+    3(p) { // CC monogram as tire + rim + hub
+      const r = ring(50, 50, 41, 9, [[38, 93, p.coral], [98, 153, p.green], [158, 268, p.blue], [273, 322, p.amber]]);
+      return `<g transform="translate(2 0)">${r}<path d="${arc(50, 50, 23, 44, 316)}" fill="none" stroke="${p.ink}" stroke-width="9"/>`
+        + `<path fill="${p.mono ? p.ink : p.amber}" d="${circle(50, 50, 6.5)}"/></g>`;
+    },
+    4(p) { // coin as the cabin of a minimal car
+      const r = ring(50, 44, 22, 8, [[160, 210, p.green], [216, 280, p.blue], [286, 330, p.amber], [336, 380, p.coral]]);
+      const coin = `<path d="${circle(50, 44, 10.5)}" fill="none" stroke="${p.ink}" stroke-width="3"/>`;
+      const body = rr(16, 50, 68, 18, 7) + rr(22, 63, 11, 11, 2.5) + rr(67, 63, 11, 11, 2.5)
+        + rr(22, 55.5, 11, 4.5, 2.25, 1) + rr(67, 55.5, 11, 4.5, 2.25, 1);
+      return `<g transform="translate(0 3)">${r}${coin}<path fill="${p.ink}" d="${body}"/></g>`;
+    },
+  };
+
+  const OPTS = [
+    { n:1, acc:'amber', name:'Carro frontal', short:'Carro frontal',
+      lede:'O anel em quatro cores funciona como um gráfico de pizza em volta do carro: cada segmento é um grupo de gasto. A grade esconde três barras crescentes, um detalhe de finanças que aparece em tamanho grande e some sem prejuízo no favicon.',
+      plus:'Lê “carro” e “gasto por categoria” na hora, mesmo para quem nunca viu a marca.',
+      care:'É a opção com mais detalhes internos; em 16 px a grade desaparece.' },
+    { n:2, acc:'green', name:'Velocímetro financeiro', short:'Velocímetro', chosen:true,
+      lede:'O painel do carro vira relatório. O arco de 270° é um mostrador dividido por categoria, o ponteiro marca onde está o gasto do mês e o R$ na base diz o que o painel mede: dinheiro, não velocidade.',
+      plus:'O tom mais “tecnologia e dados” das quatro; sugere acompanhar números.',
+      care:'Não desenha um carro; depende do nome para fechar a leitura automotiva.' },
+    { n:3, acc:'coral', name:'Monograma CC em roda', short:'Monograma CC',
+      lede:'Dois Cs concêntricos formam pneu, aro e cubo. O C externo é o próprio anel de categorias; o interno, em azul-noite, fecha o monograma. A abertura à direita mantém a leitura de letra.',
+      plus:'Forma própria, fácil de lembrar e de registrar como marca.',
+      care:'Mais abstrato; nas primeiras aplicações precisa do nome ao lado.' },
+    { n:4, acc:'blue', name:'Carro e moeda', short:'Carro + moeda',
+      lede:'A cabine é uma moeda entrando no carro, como num cofrinho. Só três peças grossas: anel, moeda e carroceria. É o símbolo que mais aguenta redução.',
+      plus:'O mais limpo e legível como ícone de app e favicon.',
+      care:'Tom mais leve e amigável; menos sóbrio que as opções 1 e 2.' },
+  ];
+
+  /* ---------- SVG builders ---------- */
+  const svg = (vb, w, h, inner, label, withTitle) =>
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}" width="${w}" height="${h}" role="img" aria-label="${label}">${withTitle ? `<title>${label}</title>` : ''}${inner}</svg>`;
+  const symbolSVG = (n, p, size = 100, t) => svg('0 0 100 100', size, size, SYM[n](p), 'ContaCarro, símbolo', t);
+  const lockupSVG = (n, p, scale = 1, t) => {
+    const o = OPTS[n - 1], wm = wordmark(p, o.acc), W = f(74 + wm.w + 1);
+    return svg(`0 0 ${W} 60`, f(W * scale), 60 * scale,
+      `<g transform="scale(0.6)">${SYM[n](p)}</g><g transform="translate(74 8)">${wm.g}</g>`, 'ContaCarro', t);
+  };
+  const appSVG = (n, size, dark = true, t) => svg('0 0 100 100', size, size,
+    `<rect width="100" height="100" rx="23" fill="${dark ? B.night : B.white}"/><g transform="translate(10 10) scale(0.8)">${SYM[n](dark ? PAL.dark : PAL.light)}</g>`,
+    'ContaCarro, ícone do app', t);
+
+  const VARIANTS = [
+    ['horizontal', 'Horizontal colorida', n => lockupSVG(n, PAL.light, 2, true)],
+    ['horizontal-negativa', 'Horizontal negativa (fundo escuro)', n => lockupSVG(n, PAL.dark, 2, true)],
+    ['horizontal-mono', 'Horizontal monocromática', n => lockupSVG(n, PAL.mono, 2, true)],
+    ['horizontal-mono-branca', 'Horizontal monocromática branca', n => lockupSVG(n, PAL.monoW, 2, true)],
+    ['simbolo', 'Símbolo colorido', n => symbolSVG(n, PAL.light, 512, true)],
+    ['simbolo-mono', 'Símbolo monocromático', n => symbolSVG(n, PAL.mono, 512, true)],
+    ['icone-app', 'Ícone de app (1024 px)', n => appSVG(n, 1024, true, true)],
+  ];
+  const exportSVG = (n, key) => '<?xml version="1.0" encoding="UTF-8"?>\n' + VARIANTS.find(v => v[0] === key)[2](n);
+
+  
+  /* ---------- Gauge symbol with a swappable mark at the base ---------- */
+  function gauge(p, mark) {
+    const r = ring(50, 50, 40, 8, [[135, 185, p.green], [190, 290, p.blue], [295, 345, p.amber], [350, 405, p.coral]]);
+    const ticks = [180, 225, 270, 315, 360].map(a => { const [x0, y0] = pt(50, 50, 27, a), [x1, y1] = pt(50, 50, 31, a); return `M${x0} ${y0}L${x1} ${y1}`; }).join('');
+    const a = -66, t = pt(50, 50, 27, a), b1 = pt(50, 50, 3.4, a - 90), b2 = pt(50, 50, 3.4, a + 90);
+    const dot = p.mono ? '' : `<path fill="${p.amber}" d="${circle(50, 50, 2.2)}"/>`;
+    return `<g transform="translate(0 5)">${r}<path d="${ticks}" stroke="${p.ink}" stroke-width="2.6" fill="none"/>`
+      + `<path fill="${p.ink}" d="M${t[0]} ${t[1]}L${b1[0]} ${b1[1]}L${b2[0]} ${b2[1]}Z${circle(50, 50, 6.2)}"/>${dot}${mark(p)}</g>`;
+  }
+  const MARKS = {
+    real: p => `<path d="M39.7 67V81M39.7 68.7H43.5A3.6 3.6 0 0 1 43.5 75.9H39.7M43 75.9L47 81M59.69 70.44A3.4 2.65 0 1 0 56.5 74A3.4 2.65 0 1 1 53.31 77.56M56.5 65V69M56.5 79V83" fill="none" stroke="${p.ink}" stroke-width="3.8"/>`,
+    cedula: p => `<path d="${rr(38.5, 67.5, 23, 13, 2.6)}" fill="none" stroke="${p.ink}" stroke-width="3"/>`
+      + `<path fill="${p.ink}" d="${circle(50, 74, 3.2)}${circle(43.3, 74, 1.25)}${circle(56.7, 74, 1.25)}"/>`,
+    nota: p => `<path d="M44.6 64.6H55.4Q57.4 64.6 57.4 66.6V82.4L54.95 80.75L52.5 82.4L50 80.75L47.5 82.4L45.05 80.75L42.6 82.4V66.6Q42.6 64.6 44.6 64.6Z" fill="none" stroke="${p.ink}" stroke-width="2.8" stroke-linejoin="round"/>`
+      + `<path d="M46.4 70.2H53.6M46.4 74.8H51.4" stroke="${p.ink}" stroke-width="2.4" stroke-linecap="round"/>`,
+    moedas: p => `<path fill="${p.ink}" d="${rr(41, 77.6, 18, 4.6, 2.3)}${rr(43, 71.9, 18, 4.6, 2.3)}${rr(40.6, 66.2, 18, 4.6, 2.3)}"/>`,
+  };
+  SYM[5] = p => gauge(p, MARKS.cedula);
+  SYM[6] = p => gauge(p, MARKS.nota);
+  SYM[7] = p => gauge(p, MARKS.moedas);
+  SYM[8] = p => gauge(p, MARKS.real);
+  OPTS[4] = { acc: 'green' }; OPTS[5] = { acc: 'green' }; OPTS[6] = { acc: 'green' }; OPTS[7] = { acc: 'green' };
+
+  const CHOICES = [
+    { n: 5, slug: 'cedula', name: 'Cédula', rec: true,
+      lede: 'Uma nota de dinheiro com o círculo central e duas marcas laterais, o desenho que bancos e apps usam no mundo todo. Retângulo largo, encaixa bem na abertura do mostrador.',
+      plus: 'Lê “dinheiro” em qualquer idioma e continua visível no favicon.',
+      care: 'É um ícone comum; a força da marca fica no anel e no ponteiro.' },
+    { n: 6, slug: 'nota-fiscal', name: 'Nota fiscal',
+      lede: 'Um comprovante com borda serrilhada e duas linhas de texto. Puxa para o lado de registrar gastos e conversa com o escaneamento da NFC-e.',
+      plus: 'Une o símbolo a uma função do app: lançar a nota.',
+      care: 'Traços finos; abaixo de 24 px vira um retângulo.' },
+    { n: 7, slug: 'moedas', name: 'Moedas',
+      lede: 'Três moedas empilhadas vistas de lado, levemente desalinhadas. Sugere acumular e economizar.',
+      plus: 'Visual leve e amigável, sem nenhum símbolo de moeda.',
+      care: 'Em 16 px pode ser confundido com barras ou um menu.' },
+  ];
+
+  const $ = id => document.getElementById(id);
+  const cmp = (n, title, note, tag, cls, href) => `
+    <${href ? `a href="${href}"` : 'div'} class="cmp ${cls}">
+      ${tag}
+      <span class="big">${symbolSVG(n, PAL.theme, 88)}</span>
+      <span class="sizes">${symbolSVG(n, PAL.theme, 32)}${symbolSVG(n, PAL.theme, 24)}${symbolSVG(n, PAL.theme, 16)}</span>
+      <b>${title}</b><small>${note}</small>
+    </${href ? 'a' : 'div'}>`;
+  $('compare').innerHTML =
+    cmp(8, 'Antes: R$', 'Preso ao real brasileiro', '<span class="tag">Atual</span>', 'old')
+    + CHOICES.map(c => cmp(c.n, c.name, c.rec ? 'Recomendada' : 'Alternativa', c.rec ? '<span class="tag rec">Recomendada</span>' : '<span class="tag">Opção</span>', '', `#${c.slug}`)).join('');
+  $('jump').innerHTML = CHOICES.map((c, i) => `<a href="#${c.slug}"><span class="n">${i + 1}</span>${c.name}</a>`).join('');
+
+  const icCopy = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.6"/><path d="M10.5 3.2V3A1.5 1.5 0 0 0 9 1.5H3A1.5 1.5 0 0 0 1.5 3v6A1.5 1.5 0 0 0 3 10.5h.2"/></svg>';
+  const icDown = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.5 7 8 10.5 11.5 7M2.5 13.5h11"/></svg>';
+
+  $('options').innerHTML = CHOICES.map((o, i) => `
+  <section class="opt" id="${o.slug}" aria-labelledby="t-${o.slug}">
+    <div class="wrap">
+      <header class="opt-head">
+        <div>
+          <p class="eyebrow">Opção ${i + 1} de 3${o.rec ? ' · <span style="color:var(--accent)">Recomendada</span>' : ''}</p>
+          <h2 id="t-${o.slug}">${o.name}</h2>
+          <p class="lede">${o.lede}</p>
+        </div>
+        <dl class="notes">
+          <div><dt>Ponto forte</dt><dd>${o.plus}</dd></div>
+          <div><dt>Atenção</dt><dd>${o.care}</dd></div>
+        </dl>
+      </header>
+      <div class="board">
+        <figure class="tile s7 paper"><figcaption>Horizontal · fundo claro</figcaption><div class="art lock">${lockupSVG(o.n, PAL.light)}</div></figure>
+        <figure class="tile s5 checker"><figcaption>Símbolo isolado · fundo transparente</figcaption><div class="art sym">${symbolSVG(o.n, PAL.light)}</div></figure>
+        <figure class="tile s7 night"><figcaption>Horizontal · fundo azul-noite</figcaption><div class="art lock">${lockupSVG(o.n, PAL.dark)}</div></figure>
+        <figure class="tile s5 surf"><figcaption>Ícone de app e favicon</figcaption>
+          <div class="icons">
+            <div class="icon-row">
+              <span class="app">${appSVG(o.n, 72)}ContaCarro</span>
+              <span class="app">${appSVG(o.n, 48)}48 px</span>
+              <span class="app">${appSVG(o.n, 32)}32 px</span>
+              <span class="app">${appSVG(o.n, 48, false)}claro</span>
+            </div>
+            <div class="fav-row">
+              <span class="fav l">${symbolSVG(o.n, PAL.light, 16)}16 px</span>
+              <span class="fav d">${symbolSVG(o.n, PAL.dark, 16)}16 px</span>
+              <span class="fav l">${symbolSVG(o.n, PAL.light, 24)}24 px</span>
+            </div>
+          </div>
+        </figure>
+        <figure class="tile s6 paper"><figcaption>Monocromática · azul-noite</figcaption><div class="art lock">${lockupSVG(o.n, PAL.mono)}</div></figure>
+        <figure class="tile s6 night"><figcaption>Monocromática · branco</figcaption><div class="art lock">${lockupSVG(o.n, PAL.monoW)}</div></figure>
+      </div>
+      <div class="tools">
+        <label for="variant-${o.n}">Exportar</label>
+        <select id="variant-${o.n}" data-n="${o.n}">${VARIANTS.map(v => `<option value="${v[0]}">${v[1]}</option>`).join('')}</select>
+        <button class="btn primary" type="button" data-act="copy" data-n="${o.n}" data-slug="${o.slug}">${icCopy}Copiar SVG</button>
+        <button class="btn" type="button" data-act="download" data-n="${o.n}" data-slug="${o.slug}">${icDown}Baixar SVG</button>
+      </div>
+      <details class="code" id="code-${o.n}"><summary>Ver código SVG</summary><textarea id="src-${o.n}" readonly spellcheck="false" aria-label="Código SVG da opção ${o.name}"></textarea></details>
+    </div>
+  </section>`).join('');
+
+  const syncSrc = n => { $('src-' + n).value = exportSVG(n, $('variant-' + n).value); };
+  CHOICES.forEach(o => { syncSrc(o.n); $('variant-' + o.n).addEventListener('change', () => syncSrc(o.n)); });
+
+  let tt;
+  const toast = msg => { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2600); };
+  const fallbackCopy = text => {
+    const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch (_) {} ta.remove(); return ok;
+  };
+  const copyText = text => {
+    let p; try { p = navigator.clipboard.writeText(text); } catch (e) { p = Promise.reject(e); }
+    return p.then(() => true, () => fallbackCopy(text));
+  };
+  const dlReady = (window.claude && typeof window.claude.use === 'function')
+    ? window.claude.use('downloads').catch(() => null) : Promise.resolve(null);
+
+  document.addEventListener('click', async e => {
+    const btn = e.target.closest('[data-act]'); if (!btn) return;
+    const n = +btn.dataset.n, key = $('variant-' + n).value, text = exportSVG(n, key), file = `contacarro-${btn.dataset.slug}-${key}.svg`;
+    if (btn.dataset.act === 'copy') {
+      const ok = await copyText(text);
+      if (ok) toast('SVG copiado');
+      else { const d = $('code-' + n); d.open = true; const ta = $('src-' + n); ta.focus(); ta.select(); toast('Copie o código selecionado abaixo'); }
+      return;
+    }
+    const dl = await dlReady;
+    if (!dl) { $('code-' + n).open = true; toast('Download indisponível aqui. Use “Copiar SVG”.'); return; }
+    try { await dl.save({ filename: file, data: text }); toast('Arquivo salvo'); }
+    catch (err) {
+      const c = err && err.code;
+      toast(c === 'declined' ? 'Download cancelado' : c === 'rate_limited' ? 'Aguarde um instante e tente de novo' : 'Não deu para baixar. Use “Copiar SVG”.');
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

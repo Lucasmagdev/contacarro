@@ -21,6 +21,9 @@ export const Route = createRootRoute({
       },
       { name: "theme-color", content: "#0B1B33" },
       { name: "apple-mobile-web-app-title", content: "ContaCarro" },
+      { name: "apple-mobile-web-app-capable", content: "yes" },
+      { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
+      { name: "mobile-web-app-capable", content: "yes" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -31,27 +34,37 @@ export const Route = createRootRoute({
       },
       { rel: "stylesheet", href: appCss },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "manifest", href: "/manifest.webmanifest" },
+      { rel: "apple-touch-icon", href: "/brand/icones/icone-app-claro.svg" },
+    ],
+    scripts: [
+      {
+        // Apply the saved theme before first paint (Ajustes > Aparência).
+        children:
+          "try{var t=localStorage.getItem('contacarro:theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}",
+      },
+      { src: "/registerSW.js", defer: true },
     ],
   }),
   shellComponent: RootShell,
   component: () => <Outlet />,
   notFoundComponent: () => (
-    <main className="grid min-h-screen place-items-center bg-[#f4f6f8] p-6 text-center">
+    <main className="grid min-h-screen place-items-center bg-bg p-6 text-center text-ink">
       <div>
-        <p className="text-6xl font-extrabold text-[#0B1B33]">404</p>
+        <p className="text-6xl font-extrabold">404</p>
         <h1 className="mt-3 text-xl font-bold">Essa página não existe.</h1>
-        <Link to="/" className="mt-6 inline-flex rounded-xl bg-[#2563EB] px-5 py-3 font-bold text-white">
+        <Link to="/" className="mt-6 inline-flex rounded-xl bg-accent px-5 py-3 font-bold text-white">
           Voltar ao início
         </Link>
       </div>
     </main>
   ),
   errorComponent: ({ reset }: ErrorComponentProps) => (
-    <main className="grid min-h-screen place-items-center bg-[#f4f6f8] p-6 text-center">
+    <main className="grid min-h-screen place-items-center bg-bg p-6 text-center text-ink">
       <div>
-        <h1 className="text-xl font-bold text-[#0B1B33]">Não foi possível abrir o ContaCarro.</h1>
-        <p className="mt-2 text-sm text-slate-600">Tente novamente em alguns instantes.</p>
-        <button onClick={reset} className="mt-6 rounded-xl bg-[#2563EB] px-5 py-3 font-bold text-white">
+        <h1 className="text-xl font-bold">Não foi possível abrir o ContaCarro.</h1>
+        <p className="mt-2 text-sm text-muted">Tente novamente em alguns instantes.</p>
+        <button onClick={reset} className="mt-6 rounded-xl bg-accent px-5 py-3 font-bold text-white">
           Tentar de novo
         </button>
       </div>
@@ -61,7 +74,7 @@ export const Route = createRootRoute({
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="pt-BR">
+    <html lang="pt-BR" suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>

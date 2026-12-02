@@ -1,0 +1,51 @@
+{
+  "id": "/app",
+  "name": "ContaCarro — Controle de gastos do carro",
+  "short_name": "ContaCarro",
+  "description": "Controle abastecimentos, manutenção, documentos e o custo por quilômetro do seu carro.",
+  "lang": "pt-BR",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B1B33",
+  "theme_color": "#0B1B33",
+  "categories": ["finance", "utilities", "lifestyle"],
+  "icons": [
+    {
+      "src": "/brand/icones/icone-app.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/brand/icones/icone-app-claro.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Abrir painel",
+      "short_name": "Painel",
+      "url": "/app",
+      "icons": [
+        {
+          "src": "/brand/icones/icone-app.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Ver histórico",
+      "short_name": "Histórico",
+      "url": "/app/historico"
+    },
+    {
+      "name": "Ver lembretes",
+      "short_name": "Lembretes",
+      "url": "/app/lembretes"
+    }
+  ]
+}
