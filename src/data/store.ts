@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from "react";
 import { buildEmptyState, buildSampleState } from "./mock";
-import type { AppState, Expense } from "./types";
+import type { AppState, Expense, Vehicle } from "./types";
 
 /**
  * Local data layer. The UI talks only to `useAppState` and `actions`, so this file can be
@@ -24,7 +24,7 @@ function loadOnce() {
     const raw = window.localStorage.getItem(STORAGE_KEY);
     if (!raw) return;
     const parsed = JSON.parse(raw) as AppState;
-    if (parsed?.version === 2 && Array.isArray(parsed.vehicles) && parsed.vehicles.length) state = parsed;
+    if (parsed?.version === 2 && Array.isArray(parsed.vehicles)) state = parsed;
   } catch {
     // Blocked or corrupt storage: keep the example data in memory.
   }
@@ -63,8 +63,22 @@ function newId() {
 }
 
 export type NewExpense = Omit<Expense, "id" | "vehicleId">;
+export type VehicleInput = Omit<Vehicle, "id">;
 
 export const actions = {
+  addVehicle(input: VehicleInput) {
+    const vehicle: Vehicle = { ...input, id: newId() };
+    commit({ ...state, isSample: false, activeVehicleId: vehicle.id, vehicles: [...state.vehicles, vehicle] });
+    return vehicle;
+  },
+
+  updateVehicle(vehicleId: string, input: VehicleInput) {
+    if (!state.vehicles.some((vehicle) => vehicle.id === vehicleId)) return null;
+    const vehicles = state.vehicles.map((vehicle) => (vehicle.id === vehicleId ? { ...input, id: vehicleId } : vehicle));
+    commit({ ...state, isSample: false, vehicles });
+    return vehicles.find((vehicle) => vehicle.id === vehicleId) ?? null;
+  },
+
   selectVehicle(vehicleId: string) {
     if (vehicleId === state.activeVehicleId) return;
     if (!state.vehicles.some((vehicle) => vehicle.id === vehicleId)) return;
@@ -72,6 +86,7 @@ export const actions = {
   },
 
   addExpense(input: NewExpense) {
+    if (!state.activeVehicleId || !state.vehicles.some((vehicle) => vehicle.id === state.activeVehicleId)) return null;
     const expense: Expense = { ...input, id: newId(), vehicleId: state.activeVehicleId };
     const expenses = [expense, ...state.expenses].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
     const vehicles = state.vehicles.map((vehicle) =>

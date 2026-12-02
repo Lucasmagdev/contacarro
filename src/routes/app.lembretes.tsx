@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader } from "@/components/AppShell";
+import { NoVehicle } from "@/components/NoVehicle";
 import { ReminderItem, STATUS_META } from "@/components/ReminderItem";
 import { useDashboard, type ReminderStatus } from "@/data/selectors";
 
@@ -11,7 +12,16 @@ export const Route = createFileRoute("/app/lembretes")({
 const ORDER: ReminderStatus[] = ["overdue", "soon", "ok"];
 
 function RemindersPage() {
-  const { reminders, vehicle } = useDashboard();
+  const dashboard = useDashboard();
+  if (!dashboard) {
+    return (
+      <>
+        <PageHeader title="Lembretes" />
+        <NoVehicle compact />
+      </>
+    );
+  }
+  const { reminders, vehicle } = dashboard;
   return (
     <>
       <PageHeader title="Lembretes" description={`Manutenção e documentos de ${vehicle.nickname}, por km ou por data`} />

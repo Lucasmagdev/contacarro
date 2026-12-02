@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { ExpenseRow } from "@/components/ExpenseRow";
+import { NoVehicle } from "@/components/NoVehicle";
 import { useDashboard } from "@/data/selectors";
 import { actions } from "@/data/store";
 import type { Expense, ExpenseCategory } from "@/data/types";
@@ -16,7 +17,8 @@ export const Route = createFileRoute("/app/historico")({
 });
 
 function HistoryPage() {
-  const { expenses, vehicle } = useDashboard();
+  const dashboard = useDashboard();
+  const expenses = dashboard?.expenses ?? [];
   const [filter, setFilter] = useState<ExpenseCategory | "all">("all");
 
   const groups = useMemo(() => {
@@ -43,6 +45,17 @@ function HistoryPage() {
     { key: "all", label: "Todos" },
     ...CATEGORY_ORDER.map((c) => ({ key: c, label: CATEGORIES[c].label, dot: CATEGORIES[c].dot })),
   ];
+
+  if (!dashboard) {
+    return (
+      <>
+        <PageHeader title="Histórico" />
+        <NoVehicle compact />
+      </>
+    );
+  }
+
+  const { vehicle } = dashboard;
 
   return (
     <>

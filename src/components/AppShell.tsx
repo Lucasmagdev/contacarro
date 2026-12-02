@@ -19,7 +19,7 @@ export const NAV: NavItem[] = [
 /** Overdue + due-soon reminders of the active car, for the bell badge. */
 function useAlertCount() {
   const state = useAppState();
-  return useMemo(() => buildDashboard(state).reminders.filter((r) => r.status !== "ok").length, [state]);
+  return useMemo(() => buildDashboard(state)?.reminders.filter((r) => r.status !== "ok").length ?? 0, [state]);
 }
 
 function BellLink({ tone }: { tone: "light" | "dark" }) {
@@ -43,18 +43,29 @@ function BellLink({ tone }: { tone: "light" | "dark" }) {
 export function Sidebar() {
   const { open } = useAddExpense();
   const state = useAppState();
+  const hasVehicle = state.vehicles.length > 0;
   return (
     <aside className="fixed inset-y-0 left-0 z-30 hidden w-64 flex-col bg-night px-4 pt-6 pb-5 text-white lg:flex">
       <Link to="/" className="px-2" aria-label="ContaCarro, página inicial">
         <BrandLogo onDark className="h-8 w-auto" />
       </Link>
-      <button
-        type="button"
-        onClick={() => open()}
-        className="mt-8 flex items-center justify-center gap-2 rounded-xl bg-accent px-4 py-3 text-[15px] font-bold text-white transition hover:brightness-110"
-      >
-        <Plus className="h-5 w-5" /> Novo gasto
-      </button>
+      {hasVehicle ? (
+        <button
+          type="button"
+          onClick={() => open()}
+          className="mt-8 flex items-center justify-center gap-2 rounded-xl bg-accent px-4 py-3 text-[15px] font-bold text-white transition hover:brightness-110"
+        >
+          <Plus className="h-5 w-5" /> Novo gasto
+        </button>
+      ) : (
+        <Link
+          to="/app/veiculos"
+          search={{ novo: true }}
+          className="mt-8 flex items-center justify-center gap-2 rounded-xl bg-accent px-4 py-3 text-[15px] font-bold text-white transition hover:brightness-110"
+        >
+          <Plus className="h-5 w-5" /> Cadastrar carro
+        </Link>
+      )}
       <nav aria-label="Navegação principal" className="mt-6 grid gap-1">
         {NAV.map((item) => (
           <Link key={item.to} to={item.to} activeOptions={{ exact: item.exact }}>
@@ -99,6 +110,7 @@ export function MobileHeader() {
 
 export function BottomNav() {
   const { open } = useAddExpense();
+  const state = useAppState();
   const [first, second, third, fourth] = NAV;
   const item = (nav: NavItem) => (
     <Link key={nav.to} to={nav.to} activeOptions={{ exact: nav.exact }} className="grid">
@@ -118,14 +130,25 @@ export function BottomNav() {
       <div className="mx-auto grid max-w-md grid-cols-5 items-end">
         {item(first)}
         {item(second)}
-        <button
-          type="button"
-          onClick={() => open()}
-          aria-label="Novo gasto"
-          className="mx-auto -mt-6 grid h-14 w-14 place-items-center rounded-full bg-accent text-white shadow-lg ring-4 ring-surface transition active:scale-95"
-        >
-          <Plus className="h-7 w-7" />
-        </button>
+        {state.vehicles.length ? (
+          <button
+            type="button"
+            onClick={() => open()}
+            aria-label="Novo gasto"
+            className="mx-auto -mt-6 grid h-14 w-14 place-items-center rounded-full bg-accent text-white shadow-lg ring-4 ring-surface transition active:scale-95"
+          >
+            <Plus className="h-7 w-7" />
+          </button>
+        ) : (
+          <Link
+            to="/app/veiculos"
+            search={{ novo: true }}
+            aria-label="Cadastrar carro"
+            className="mx-auto -mt-6 grid h-14 w-14 place-items-center rounded-full bg-accent text-white shadow-lg ring-4 ring-surface transition active:scale-95"
+          >
+            <Plus className="h-7 w-7" />
+          </Link>
+        )}
         {item(third)}
         {item(fourth)}
       </div>

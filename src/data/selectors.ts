@@ -88,8 +88,9 @@ export function sortReminders(list: ReminderView[]) {
   return [...list].sort((a, b) => STATUS_RANK[a.status] - STATUS_RANK[b.status] || b.progress - a.progress);
 }
 
-export function buildDashboard(state: AppState, ref: Date = today()): Dashboard {
+export function buildDashboard(state: AppState, ref: Date = today()): Dashboard | null {
   const vehicle = state.vehicles.find((v) => v.id === state.activeVehicleId) ?? state.vehicles[0];
+  if (!vehicle) return null;
   const expenses = state.expenses.filter((e) => e.vehicleId === vehicle.id);
   const odometerKm = currentOdometer(vehicle, expenses);
 
@@ -159,7 +160,7 @@ export function buildDashboard(state: AppState, ref: Date = today()): Dashboard 
 }
 
 /** Memoized dashboard for the active car. Recomputes only when the stored state changes. */
-export function useDashboard(): Dashboard {
+export function useDashboard(): Dashboard | null {
   const state = useAppState();
   return useMemo(() => buildDashboard(state), [state]);
 }

@@ -1,4 +1,5 @@
-import { Check, ChevronDown } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { Check, ChevronDown, Plus } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { actions, useAppState } from "@/data/store";
 import { currentOdometer } from "@/data/selectors";
@@ -30,6 +31,18 @@ export function VehicleSwitcher({ tone = "light" }: { tone?: "light" | "dark" })
   }, [open]);
 
   const dark = tone === "dark";
+  if (!active) {
+    return (
+      <Link
+        to="/app/veiculos"
+        search={{ novo: true }}
+        className={`inline-flex items-center gap-2 rounded-xl px-2 py-2 text-sm font-bold transition ${dark ? "text-white hover:bg-white/10" : "text-ink hover:bg-surface-2"}`}
+      >
+        <Plus className="h-4 w-4 text-accent" />
+        Cadastrar carro
+      </Link>
+    );
+  }
   const details = [active.plate, odometer(active.id) ? formatKm(odometer(active.id)) : ""].filter(Boolean).join(" · ");
 
   return (
@@ -79,6 +92,15 @@ export function VehicleSwitcher({ tone = "light" }: { tone?: "light" | "dark" })
               </li>
             );
           })}
+          <li className="mt-1 border-t border-line pt-1">
+            <Link
+              to="/app/veiculos"
+              onClick={() => setOpen(false)}
+              className="flex w-full items-center gap-2 rounded-xl px-3 py-2.5 text-sm font-bold text-accent-ink hover:bg-surface-2"
+            >
+              <Plus className="h-4 w-4" /> Gerenciar carros
+            </Link>
+          </li>
         </ul>
       )}
     </div>

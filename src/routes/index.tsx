@@ -20,7 +20,7 @@ const STEPS = [
 ];
 
 function HomePage() {
-  const sample = useMemo(() => buildDashboard(buildSampleState()), []);
+  const sample = useMemo(() => buildDashboard(buildSampleState())!, []);
 
   return (
     <div className="min-h-screen bg-night text-white">

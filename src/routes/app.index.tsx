@@ -5,6 +5,7 @@ import { PageHeader } from "@/components/AppShell";
 import { CategoryLegend } from "@/components/CategoryLegend";
 import { ExpenseRow } from "@/components/ExpenseRow";
 import { MonthlyChart } from "@/components/MonthlyChart";
+import { NoVehicle } from "@/components/NoVehicle";
 import { ReminderItem } from "@/components/ReminderItem";
 import { SampleBanner } from "@/components/SampleData";
 import { SpendGauge } from "@/components/SpendGauge";
@@ -36,6 +37,15 @@ function DashboardPage() {
   const state = useAppState();
   const d = useDashboard();
   const { open } = useAddExpense();
+
+  if (!d) {
+    return (
+      <>
+        <PageHeader title="Painel" description="Comece cadastrando o carro que você usa" hideTitleOnMobile />
+        <NoVehicle />
+      </>
+    );
+  }
 
   if (!d.expenses.length) return <EmptyDashboard name={d.vehicle.nickname} onAdd={() => open()} />;
 

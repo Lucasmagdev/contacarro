@@ -1,5 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { Monitor, Moon, Sun } from "lucide-react";
+import { Link, createFileRoute } from "@tanstack/react-router";
+import { CarFront, ChevronRight, Monitor, Moon, Sun } from "lucide-react";
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { ClearSampleButton } from "@/components/SampleData";
@@ -47,6 +47,19 @@ function SettingsPage() {
     <>
       <PageHeader title="Ajustes" />
       <div className="grid max-w-2xl gap-4">
+        <Link to="/app/veiculos" className={`${panel} flex items-center gap-4 transition hover:bg-surface-2`}>
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-accent/10 text-accent-ink">
+            <CarFront className="h-5 w-5" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-base font-bold">Meus carros</span>
+            <span className="mt-0.5 block text-sm text-muted">
+              {state.vehicles.length ? `${state.vehicles.length} ${state.vehicles.length === 1 ? "carro cadastrado" : "carros cadastrados"}` : "Cadastre seu primeiro carro"}
+            </span>
+          </span>
+          <ChevronRight className="h-5 w-5 shrink-0 text-muted" />
+        </Link>
+
         <section className={panel} aria-labelledby="data-title">
           <h2 id="data-title" className="text-lg font-bold">
             Dados

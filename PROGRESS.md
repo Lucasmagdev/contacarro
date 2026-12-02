@@ -110,3 +110,25 @@
 - Projeto iOS, push notification, GPS, câmera e cobrança das lojas não foram adicionados.
 - O identificador Android precisa ser confirmado antes da primeira publicação.
 - Ferramentas de build mantêm alertas de auditoria indiretos do Workbox; o bundle de produção está limpo.
+
+## Marco 4 — cadastro e gestão de veículos
+
+### Feito
+
+- Estado realmente vazio depois de apagar os dados de exemplo, sem carro fictício.
+- Tela mobile “Meus carros” com cadastro, edição, seleção do carro ativo e validação dos campos.
+- Acesso pela tela de Ajustes e pelo seletor do cabeçalho.
+- Painel, histórico, lembretes e botões de novo gasto agora tratam corretamente uma conta sem veículos.
+- Ações `addVehicle`, `updateVehicle` e `selectVehicle` centralizadas no store para a futura troca por Supabase.
+- Estado vazio também persiste após recarregar a página.
+
+### Validação
+
+- `npm run typecheck`: passou.
+- `npm run build`: passou e incluiu `/app/veiculos` no prerender e no cache offline.
+- Fluxo mobile em 390 × 844: limpar exemplos, cadastrar dois carros, alternar, editar e recarregar preservando os dados.
+- `npm run android:sync`: passou com a nova tela no bundle Android.
+
+### Próximo recorte sugerido
+
+- Criar e editar lembretes de manutenção e documentos vinculados ao carro ativo.

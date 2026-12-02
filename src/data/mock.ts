@@ -161,15 +161,13 @@ export function buildSampleState(reference: Date = today()): AppState {
   };
 }
 
-/** What remains after "Limpar dados de exemplo": one blank car, no entries. */
+/** What remains after "Limpar dados de exemplo": a clean account ready for the first car. */
 export function buildEmptyState(): AppState {
   return {
     version: 2,
     isSample: false,
-    activeVehicleId: "vehicle-1",
-    vehicles: [
-      { id: "vehicle-1", nickname: "Meu carro", make: "", model: "Cadastre o modelo", year: new Date().getFullYear(), plate: "", odometerKm: 0, fuelType: "Flex" },
-    ],
+    activeVehicleId: "",
+    vehicles: [],
     expenses: [],
     reminders: [],
   };

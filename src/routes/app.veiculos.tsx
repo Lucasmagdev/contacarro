@@ -1,0 +1,214 @@
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { Check, ChevronRight, Pencil, Plus } from "lucide-react";
+import { useState, type FormEvent } from "react";
+import { PageHeader } from "@/components/AppShell";
+import { actions, useAppState, type VehicleInput } from "@/data/store";
+import type { Vehicle } from "@/data/types";
+import { formatKm } from "@/lib/format";
+import { showToast } from "@/lib/toast";
+
+type VehicleSearch = { novo?: boolean; editar?: string };
+
+export const Route = createFileRoute("/app/veiculos")({
+  validateSearch: (search: Record<string, unknown>): VehicleSearch => ({
+    novo: search["novo"] === true || search["novo"] === "true" ? true : undefined,
+    editar: typeof search["editar"] === "string" ? search["editar"] : undefined,
+  }),
+  head: () => ({ meta: [{ title: "Meus carros · ContaCarro" }] }),
+  component: VehiclesPage,
+});
+
+const panel = "rounded-3xl bg-surface p-5 shadow-card ring-1 ring-line sm:p-6";
+
+function VehiclesPage() {
+  const state = useAppState();
+  const search = Route.useSearch();
+  const navigate = useNavigate({ from: "/app/veiculos" });
+  const editing = search.editar ? state.vehicles.find((vehicle) => vehicle.id === search.editar) : undefined;
+  const showForm = search.novo || Boolean(editing) || state.vehicles.length === 0;
+  const closeForm = () => navigate({ search: {} });
+
+  return (
+    <>
+      <PageHeader title="Meus carros" description="Cada gasto fica ligado ao carro selecionado">
+        {!showForm && (
+          <button
+            type="button"
+            onClick={() => navigate({ search: { novo: true } })}
+            className="inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2.5 text-sm font-bold text-white hover:brightness-110"
+          >
+            <Plus className="h-4 w-4" /> Adicionar carro
+          </button>
+        )}
+      </PageHeader>
+
+      {showForm ? (
+        <VehicleForm key={editing?.id ?? "new"} vehicle={editing} canCancel={state.vehicles.length > 0} onCancel={closeForm} onSaved={closeForm} />
+      ) : (
+        <div className="grid gap-3">
+          {state.vehicles.map((vehicle) => {
+            const active = vehicle.id === state.activeVehicleId;
+            return (
+              <article key={vehicle.id} className={`${panel} ${active ? "ring-2 ring-accent" : ""}`}>
+                <div className="flex items-start gap-4">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      actions.selectVehicle(vehicle.id);
+                      showToast(`${vehicle.nickname} selecionado`);
+                    }}
+                    className="flex min-w-0 flex-1 items-start gap-4 text-left"
+                    aria-label={`Selecionar ${vehicle.nickname}`}
+                  >
+                    <span className={`grid h-12 w-12 shrink-0 place-items-center rounded-2xl ${active ? "bg-accent text-white" : "bg-surface-2 text-muted"}`}>
+                      {active ? <Check className="h-6 w-6" /> : <span className="num text-sm font-extrabold">{vehicle.year}</span>}
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="flex items-center gap-2">
+                        <span className="truncate text-base font-bold">{vehicle.nickname}</span>
+                        {active && <span className="rounded-full bg-accent/10 px-2 py-0.5 text-[11px] font-bold text-accent-ink">Em uso</span>}
+                      </span>
+                      <span className="mt-1 block truncate text-sm text-muted">{[vehicle.make, vehicle.model].filter(Boolean).join(" ")}</span>
+                      <span className="num mt-2 block text-xs font-semibold text-muted">
+                        {[vehicle.plate, formatKm(vehicle.odometerKm), vehicle.fuelType].filter(Boolean).join(" · ")}
+                      </span>
+                    </span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => navigate({ search: { editar: vehicle.id } })}
+                    aria-label={`Editar ${vehicle.nickname}`}
+                    className="grid h-10 w-10 shrink-0 place-items-center rounded-xl text-muted hover:bg-surface-2 hover:text-ink"
+                  >
+                    <Pencil className="h-4 w-4" />
+                  </button>
+                </div>
+                {!active && (
+                  <button
+                    type="button"
+                    onClick={() => actions.selectVehicle(vehicle.id)}
+                    className="mt-4 flex w-full items-center justify-between border-t border-line pt-4 text-sm font-bold text-accent-ink"
+                  >
+                    Usar este carro <ChevronRight className="h-4 w-4" />
+                  </button>
+                )}
+              </article>
+            );
+          })}
+        </div>
+      )}
+    </>
+  );
+}
+
+type Errors = Partial<Record<"nickname" | "make" | "model" | "year" | "odometerKm", string>>;
+
+function defaults(): VehicleInput {
+  return {
+    nickname: "",
+    make: "",
+    model: "",
+    year: new Date().getFullYear(),
+    plate: "",
+    odometerKm: 0,
+    fuelType: "Flex",
+  };
+}
+
+function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehicle; canCancel: boolean; onCancel: () => void; onSaved: () => void }) {
+  const [form, setForm] = useState<VehicleInput>(() => (vehicle ? { ...vehicle } : defaults()));
+  const [errors, setErrors] = useState<Errors>({});
+  const currentYear = new Date().getFullYear();
+  const set = <K extends keyof VehicleInput>(key: K, value: VehicleInput[K]) => setForm((current) => ({ ...current, [key]: value }));
+
+  const submit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    const nextErrors: Errors = {};
+    if (!form.nickname.trim()) nextErrors.nickname = "Dê um nome para identificar o carro.";
+    if (!form.make.trim()) nextErrors.make = "Informe a marca.";
+    if (!form.model.trim()) nextErrors.model = "Informe o modelo.";
+    if (!Number.isInteger(form.year) || form.year < 1950 || form.year > currentYear + 1) nextErrors.year = `Use um ano entre 1950 e ${currentYear + 1}.`;
+    if (!Number.isFinite(form.odometerKm) || form.odometerKm < 0) nextErrors.odometerKm = "Informe uma quilometragem válida.";
+    setErrors(nextErrors);
+    if (Object.keys(nextErrors).length) return;
+
+    const clean: VehicleInput = {
+      ...form,
+      nickname: form.nickname.trim(),
+      make: form.make.trim(),
+      model: form.model.trim(),
+      plate: form.plate.replace(/[^a-z0-9]/gi, "").toUpperCase(),
+      odometerKm: Math.round(form.odometerKm),
+    };
+    if (vehicle) {
+      actions.updateVehicle(vehicle.id, clean);
+      showToast("Dados do carro atualizados");
+    } else {
+      actions.addVehicle(clean);
+      showToast("Carro cadastrado e selecionado");
+    }
+    onSaved();
+  };
+
+  const input = "mt-1.5 w-full rounded-xl border border-line bg-surface-2 px-3.5 py-3 text-[15px] outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/15";
+  const error = (message?: string) => message && <span className="mt-1 block text-xs font-semibold text-red-600">{message}</span>;
+
+  return (
+    <section className={`${panel} max-w-2xl`}>
+      <h2 className="text-xl font-bold">{vehicle ? "Editar carro" : "Qual é o seu carro?"}</h2>
+      <p className="mt-1 text-sm text-muted">Esses dados ajudam a organizar gastos e acompanhar a quilometragem.</p>
+      <form onSubmit={submit} className="mt-6 grid gap-4 sm:grid-cols-2" noValidate>
+        <label className="sm:col-span-2 text-sm font-semibold">
+          Como você chama este carro?
+          <input value={form.nickname} onChange={(e) => set("nickname", e.target.value)} className={input} placeholder="Ex.: Meu T-Cross" autoFocus />
+          {error(errors.nickname)}
+        </label>
+        <label className="text-sm font-semibold">
+          Marca
+          <input value={form.make} onChange={(e) => set("make", e.target.value)} className={input} placeholder="Volkswagen" autoComplete="off" />
+          {error(errors.make)}
+        </label>
+        <label className="text-sm font-semibold">
+          Modelo
+          <input value={form.model} onChange={(e) => set("model", e.target.value)} className={input} placeholder="T-Cross Comfortline" autoComplete="off" />
+          {error(errors.model)}
+        </label>
+        <label className="text-sm font-semibold">
+          Ano
+          <input type="number" min="1950" max={currentYear + 1} value={form.year} onChange={(e) => set("year", Number(e.target.value))} className={input} inputMode="numeric" />
+          {error(errors.year)}
+        </label>
+        <label className="text-sm font-semibold">
+          Placa <span className="font-normal text-muted">(opcional)</span>
+          <input value={form.plate} onChange={(e) => set("plate", e.target.value.toUpperCase().slice(0, 8))} className={`${input} uppercase`} placeholder="BRA2E19" autoCapitalize="characters" />
+        </label>
+        <label className="text-sm font-semibold">
+          Quilometragem atual
+          <input type="number" min="0" step="1" value={form.odometerKm} onChange={(e) => set("odometerKm", Number(e.target.value))} className={input} inputMode="numeric" />
+          {error(errors.odometerKm)}
+        </label>
+        <label className="text-sm font-semibold">
+          Combustível
+          <select value={form.fuelType} onChange={(e) => set("fuelType", e.target.value)} className={input}>
+            <option>Flex</option>
+            <option>Gasolina</option>
+            <option>Etanol</option>
+            <option>Diesel</option>
+            <option>Híbrido</option>
+            <option>Elétrico</option>
+          </select>
+        </label>
+        <div className="mt-2 flex flex-col-reverse gap-2 sm:col-span-2 sm:flex-row sm:justify-end">
+          {canCancel && (
+            <button type="button" onClick={onCancel} className="rounded-xl px-4 py-3 text-sm font-bold ring-1 ring-line hover:bg-surface-2">
+              Cancelar
+            </button>
+          )}
+          <button type="submit" className="rounded-xl bg-accent px-5 py-3 text-sm font-bold text-white hover:brightness-110">
+            {vehicle ? "Salvar alterações" : "Cadastrar carro"}
+          </button>
+        </div>
+      </form>
+    </section>
+  );
+}
