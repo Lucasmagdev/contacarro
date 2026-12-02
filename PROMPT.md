@@ -10,6 +10,15 @@ Você vai trabalhar sozinho durante a noite, sem ninguém para responder pergunt
 - **Marca:** nome ContaCarro, slogan "Controle de gastos do carro". Cores-base: azul-noite #0B1B33, azul #2563EB, âmbar #FFB020, verde #10B981 (economia) e coral #FF6B4A (alerta). O logo é a "roda de gastos": um pneu com banda de rodagem e um gráfico de pizza dentro (fatias âmbar, azul e verde). Desenhe esse logo em SVG.
 - **Idioma e formatos:** tudo em português do Brasil, valores em R$ (Intl.NumberFormat pt-BR), datas no formato dd/mm/aaaa, distância em km e consumo em km/l.
 
+## Regra permanente de distribuição
+
+- Todo o frontend deve continuar sendo uma única base React mobile-first para web SaaS, PWA e aplicativo Android empacotado com Capacitor.
+- O desenvolvimento web e a compatibilidade Capacitor acontecem em paralelo, não como uma adaptação feita apenas no final.
+- Cada novo fluxo relevante deve funcionar no navegador/PWA e ser sincronizado com `npm run android:sync` antes de ser considerado concluído.
+- Recursos do aparelho devem passar por uma camada de plataforma, com implementação web e implementação Capacitor, sem espalhar chamadas nativas pelas telas.
+- Não criar uma segunda interface para Android. Componentes, rotas, regras de negócio e camada de dados são compartilhados.
+- O iOS será preparado depois com Capacitor; decisões atuais não devem impedir essa evolução.
+
 ## Fase 1: pesquisa no Pinterest (no máximo 45 minutos)
 
 1. Use as ferramentas do Claude in Chrome. Comece com tabs_context_mcp e use a aba do Pinterest que já está aberta.
@@ -60,6 +69,7 @@ Requisitos de qualidade:
 ## Como verificar o próprio trabalho
 
 - Ao fim de cada fase e de cada grupo de telas, rode `npm run build` e `npx tsc --noEmit` e corrija todos os erros.
+- Ao fim de cada fluxo relevante, rode também `npm run android:sync` para manter o projeto Capacitor atualizado com o mesmo bundle validado na web/PWA.
 - Suba o servidor de desenvolvimento e use o Playwright para abrir cada tela em 390px e 1280px de largura, nos temas claro e escuro. Olhe as capturas e corrija o que estiver quebrado, desalinhado ou ilegível. Salve as capturas finais em docs/screenshots/.
 - Rode `git init` no início e faça um commit local ao fim de cada fase. Não faça push.
 

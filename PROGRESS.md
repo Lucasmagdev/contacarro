@@ -132,3 +132,7 @@
 ### Próximo recorte sugerido
 
 - Criar e editar lembretes de manutenção e documentos vinculados ao carro ativo.
+
+### Regra permanente confirmada
+
+- Web SaaS, PWA e Android via Capacitor serão desenvolvidos em paralelo na mesma base. Cada fluxo relevante deve passar por `npm run android:sync`; integrações nativas ficam isoladas em `src/platform` para preservar a web e preparar o futuro iOS.

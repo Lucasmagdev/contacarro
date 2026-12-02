@@ -70,6 +70,18 @@ npm run android:open
 
 `android:sync` sempre recompila o frontend antes de copiar os arquivos ao projeto nativo.
 
+### Regra de desenvolvimento paralelo
+
+Uma funcionalidade só está pronta quando preserva as três distribuições atuais: navegador, PWA e Android/Capacitor. Para cada novo fluxo relevante:
+
+1. implementar na base compartilhada em `src/`;
+2. validar TypeScript e build web/PWA;
+3. evitar APIs exclusivas do navegador sem alternativa em `src/platform`;
+4. executar `npm run android:sync`;
+5. quando Android Studio estiver disponível, validar também no emulador ou aparelho.
+
+O projeto `android/` é parte ativa do produto e deve evoluir em paralelo; não é uma exportação descartável feita somente antes da publicação.
+
 ## Rollback desta etapa
 
 O app web anterior pode ser restaurado removendo a configuração `spa` de `vite.config.ts`, o pós-build do Workbox, as dependências de PWA/Capacitor e `capacitor.config.ts`. O formato de dados e as rotas não foram alterados.
