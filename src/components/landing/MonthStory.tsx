@@ -66,6 +66,7 @@ export function MonthStory() {
   return (
     <section
       ref={wrapper}
+      id="historia"
       aria-labelledby="story-title"
       className="relative"
       style={enhanced ? { height: `calc(100svh + ${STEPS * SCROLL_PER_STEP}svh)` } : undefined}
