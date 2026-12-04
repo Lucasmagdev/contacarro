@@ -2,6 +2,9 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, BellRing, Gauge, QrCode } from "lucide-react";
 import { useMemo } from "react";
 import { BrandLogo } from "@/components/BrandLogo";
+import { MonthStory } from "@/components/landing/MonthStory";
+import { ParallaxImage } from "@/components/landing/ParallaxImage";
+import { TripRoad } from "@/components/landing/TripRoad";
 import { buildSampleState } from "@/data/mock";
 import { buildDashboard } from "@/data/selectors";
 import { formatMoney } from "@/lib/format";
@@ -22,6 +25,7 @@ function HomePage() {
 
   return (
     <div className="min-h-screen bg-night text-white">
+      <TripRoad />
       <div className="mx-auto max-w-6xl px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-16 sm:px-8">
         <header className="flex items-center justify-between gap-4">
           <BrandLogo onDark className="h-10 w-auto sm:h-11" />
@@ -48,7 +52,7 @@ function HomePage() {
           </div>
 
           <div className="relative min-h-[26rem] overflow-hidden rounded-2xl bg-[#071426] ring-1 ring-white/10">
-            <img
+            <ParallaxImage
               src="/brand/photos/landing-crossover.webp"
               alt="Crossover azul circulando por uma avenida urbana"
               className="absolute inset-0 h-full w-full object-cover object-[68%_center]"
@@ -67,6 +71,8 @@ function HomePage() {
             </div>
           </div>
         </section>
+
+        <MonthStory />
 
         <section aria-labelledby="how-title" className="border-t border-white/10 pt-12">
           <h2 id="how-title" className="text-2xl font-bold">
