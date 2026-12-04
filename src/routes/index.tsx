@@ -1,13 +1,15 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, BellRing, Gauge, QrCode } from "lucide-react";
-import { useMemo } from "react";
 import { BrandLogo } from "@/components/BrandLogo";
+import { BentoSection } from "@/components/landing/BentoSection";
+import { FaqSection } from "@/components/landing/FaqSection";
+import { FinalCta, LandingFooter } from "@/components/landing/FinalCta";
+import { HeroVisual } from "@/components/landing/HeroVisual";
 import { MonthStory } from "@/components/landing/MonthStory";
-import { ParallaxImage } from "@/components/landing/ParallaxImage";
+import { PricingSection } from "@/components/landing/PricingSection";
+import { Reveal } from "@/components/landing/Reveal";
+import { TrustStrip } from "@/components/landing/TrustStrip";
 import { TripRoad } from "@/components/landing/TripRoad";
-import { buildSampleState } from "@/data/mock";
-import { buildDashboard } from "@/data/selectors";
-import { formatMoney } from "@/lib/format";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [{ title: "ContaCarro · seu carro na conta" }] }),
@@ -21,14 +23,23 @@ const STEPS = [
 ];
 
 function HomePage() {
-  const sample = useMemo(() => buildDashboard(buildSampleState())!, []);
-
   return (
     <div className="min-h-screen bg-night text-white">
       <TripRoad />
       <div className="mx-auto max-w-6xl px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-16 sm:px-8">
         <header className="flex items-center justify-between gap-4">
           <BrandLogo onDark className="h-10 w-auto sm:h-11" />
+          <nav aria-label="Seções" className="hidden items-center gap-7 text-sm font-semibold text-slate-300 md:flex">
+            <a href="#recursos" className="hover:text-white">
+              Recursos
+            </a>
+            <a href="#planos" className="hover:text-white">
+              Planos
+            </a>
+            <a href="#perguntas" className="hover:text-white">
+              Perguntas
+            </a>
+          </nav>
           <Link to="/entrar" className="shrink-0 rounded-full px-4 py-2 text-sm font-bold whitespace-nowrap ring-1 ring-white/20 hover:bg-white/10">
             Entrar
           </Link>
@@ -38,7 +49,7 @@ function HomePage() {
           <div>
             <p className="text-sm font-bold text-[#8eb0ff]">Seu carro na conta</p>
             <h1 className="mt-4 max-w-xl text-[2.5rem] leading-[1.05] font-extrabold tracking-[-0.035em] text-balance sm:text-6xl">
-              Quanto seu carro gastou este mês?
+              Quanto seu carro <span className="text-[#8eb0ff]">gastou</span> este mês?
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-7 text-slate-300">
               Combustível, manutenção, documentos, multas e pedágios num só painel, com o custo real por quilômetro.
@@ -51,33 +62,20 @@ function HomePage() {
             </div>
           </div>
 
-          <div className="relative min-h-[26rem] overflow-hidden rounded-2xl bg-[#071426] ring-1 ring-white/10">
-            <ParallaxImage
-              src="/brand/photos/landing-crossover.webp"
-              alt="Crossover azul circulando por uma avenida urbana"
-              className="absolute inset-0 h-full w-full object-cover object-[68%_center]"
-            />
-            <div className="absolute inset-y-0 left-0 flex w-[58%] flex-col justify-center bg-[#071426]/88 p-6 sm:p-8">
-              <p className="text-sm font-bold text-[#8eb0ff]">{sample.vehicle.nickname}</p>
-              <p className="num mt-1 text-xs text-slate-400">{sample.vehicle.plate}</p>
-              <p className="mt-10 text-sm text-slate-300">Gastos nos últimos 30 dias</p>
-              <p className="num mt-1 text-3xl font-bold tracking-[-0.02em]">{formatMoney(sample.total30)}</p>
-              {sample.costPerKm30 !== null && (
-                <div className="mt-6 border-t border-white/15 pt-4">
-                  <p className="text-xs text-slate-400">Custo por quilômetro</p>
-                  <p className="num mt-1 text-xl font-bold">{formatMoney(sample.costPerKm30)}</p>
-                </div>
-              )}
-            </div>
-          </div>
+          <HeroVisual />
         </section>
+
+        <TrustStrip />
 
         <MonthStory />
 
-        <section aria-labelledby="how-title" className="border-t border-white/10 pt-12">
-          <h2 id="how-title" className="text-2xl font-bold">
-            Como funciona
-          </h2>
+        <section aria-labelledby="how-title" className="pt-4">
+          <Reveal>
+            <h2 id="how-title" className="text-2xl font-bold">
+              Como funciona
+            </h2>
+          </Reveal>
+          <Reveal delay={80}>
           <ol className="mt-6 grid gap-4 sm:grid-cols-3">
             {STEPS.map((s, i) => (
               <li key={s.title} className="rounded-3xl bg-white/[0.04] p-5 ring-1 ring-white/10">
@@ -92,7 +90,14 @@ function HomePage() {
               </li>
             ))}
           </ol>
+          </Reveal>
         </section>
+
+        <BentoSection />
+        <PricingSection />
+        <FaqSection />
+        <FinalCta />
+        <LandingFooter />
       </div>
     </div>
   );
