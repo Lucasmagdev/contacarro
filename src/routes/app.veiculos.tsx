@@ -54,8 +54,7 @@ function VehiclesPage() {
                   <button
                     type="button"
                     onClick={() => {
-                      actions.selectVehicle(vehicle.id);
-                      showToast(`${vehicle.nickname} selecionado`);
+                      void actions.selectVehicle(vehicle.id).then(() => showToast(`${vehicle.nickname} selecionado`)).catch(() => showToast("Não foi possível selecionar o carro."));
                     }}
                     className="flex min-w-0 flex-1 items-start gap-4 text-left"
                     aria-label={`Selecionar ${vehicle.nickname}`}
@@ -86,7 +85,7 @@ function VehiclesPage() {
                 {!active && (
                   <button
                     type="button"
-                    onClick={() => actions.selectVehicle(vehicle.id)}
+                    onClick={() => void actions.selectVehicle(vehicle.id).catch(() => showToast("Não foi possível selecionar o carro."))}
                     className="mt-4 flex w-full items-center justify-between border-t border-line pt-4 text-sm font-bold text-accent-ink"
                   >
                     Usar este carro <ChevronRight className="h-4 w-4" />
@@ -118,10 +117,11 @@ function defaults(): VehicleInput {
 function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehicle; canCancel: boolean; onCancel: () => void; onSaved: () => void }) {
   const [form, setForm] = useState<VehicleInput>(() => (vehicle ? { ...vehicle } : defaults()));
   const [errors, setErrors] = useState<Errors>({});
+  const [saving, setSaving] = useState(false);
   const currentYear = new Date().getFullYear();
   const set = <K extends keyof VehicleInput>(key: K, value: VehicleInput[K]) => setForm((current) => ({ ...current, [key]: value }));
 
-  const submit = (event: FormEvent<HTMLFormElement>) => {
+  const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const nextErrors: Errors = {};
     if (!form.nickname.trim()) nextErrors.nickname = "Dê um nome para identificar o carro.";
@@ -140,14 +140,21 @@ function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehi
       plate: form.plate.replace(/[^a-z0-9]/gi, "").toUpperCase(),
       odometerKm: Math.round(form.odometerKm),
     };
-    if (vehicle) {
-      actions.updateVehicle(vehicle.id, clean);
-      showToast("Dados do carro atualizados");
-    } else {
-      actions.addVehicle(clean);
-      showToast("Carro cadastrado e selecionado");
+    setSaving(true);
+    try {
+      if (vehicle) {
+        await actions.updateVehicle(vehicle.id, clean);
+        showToast("Dados do carro atualizados");
+      } else {
+        await actions.addVehicle(clean);
+        showToast("Carro cadastrado e selecionado");
+      }
+      onSaved();
+    } catch {
+      showToast("Não foi possível salvar o carro. Tente novamente.");
+    } finally {
+      setSaving(false);
     }
-    onSaved();
   };
 
   const input = "mt-1.5 w-full rounded-xl border border-line bg-surface-2 px-3.5 py-3 text-[15px] outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/15";
@@ -204,8 +211,8 @@ function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehi
               Cancelar
             </button>
           )}
-          <button type="submit" className="rounded-xl bg-accent px-5 py-3 text-sm font-bold text-white hover:brightness-110">
-            {vehicle ? "Salvar alterações" : "Cadastrar carro"}
+          <button type="submit" disabled={saving} className="rounded-xl bg-accent px-5 py-3 text-sm font-bold text-white hover:brightness-110 disabled:opacity-60">
+            {saving ? "Salvando…" : vehicle ? "Salvar alterações" : "Cadastrar carro"}
           </button>
         </div>
       </form>

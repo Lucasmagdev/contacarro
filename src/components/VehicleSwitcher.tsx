@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { actions, useAppState } from "@/data/store";
 import { currentOdometer } from "@/data/selectors";
 import { formatKm } from "@/lib/format";
+import { showToast } from "@/lib/toast";
 
 /** Compact car picker: "Meu T-Cross ▾ / BRA2E19 · 42.860 km". One car is active at a time. */
 export function VehicleSwitcher({ tone = "light" }: { tone?: "light" | "dark" }) {
@@ -76,7 +77,7 @@ export function VehicleSwitcher({ tone = "light" }: { tone?: "light" | "dark" })
                   role="option"
                   aria-selected={selected}
                   onClick={() => {
-                    actions.selectVehicle(vehicle.id);
+                    void actions.selectVehicle(vehicle.id).catch(() => showToast("Não foi possível selecionar o carro."));
                     setOpen(false);
                   }}
                   className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left ${selected ? "bg-accent/10" : "hover:bg-surface-2"}`}

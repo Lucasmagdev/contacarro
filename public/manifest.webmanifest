@@ -7,20 +7,20 @@
   "start_url": "/app",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#0B1B33",
-  "theme_color": "#0B1B33",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1769AA",
   "categories": ["finance", "utilities", "lifestyle"],
   "icons": [
     {
-      "src": "/brand/icones/icone-app.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "/brand/icones/icone-app-novo.png",
+      "sizes": "1536x1536",
+      "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/brand/icones/icone-app-claro.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "/brand/icones/icone-app-novo.png",
+      "sizes": "1536x1536",
+      "type": "image/png",
       "purpose": "maskable"
     }
   ],
@@ -31,9 +31,9 @@
       "url": "/app",
       "icons": [
         {
-          "src": "/brand/icones/icone-app.svg",
-          "sizes": "any",
-          "type": "image/svg+xml"
+          "src": "/brand/icones/icone-app-novo.png",
+          "sizes": "1536x1536",
+          "type": "image/png"
         }
       ]
     },

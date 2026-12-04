@@ -2,10 +2,8 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, BellRing, Gauge, QrCode } from "lucide-react";
 import { useMemo } from "react";
 import { BrandLogo } from "@/components/BrandLogo";
-import { SpendGauge } from "@/components/SpendGauge";
 import { buildSampleState } from "@/data/mock";
 import { buildDashboard } from "@/data/selectors";
-import { CATEGORIES } from "@/lib/categories";
 import { formatMoney } from "@/lib/format";
 
 export const Route = createFileRoute("/")({
@@ -26,9 +24,9 @@ function HomePage() {
     <div className="min-h-screen bg-night text-white">
       <div className="mx-auto max-w-6xl px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-16 sm:px-8">
         <header className="flex items-center justify-between gap-4">
-          <BrandLogo onDark className="h-8 w-auto sm:h-9" />
-          <Link to="/app" className="shrink-0 rounded-full px-4 py-2 text-sm font-bold whitespace-nowrap ring-1 ring-white/20 hover:bg-white/10">
-            Ver demonstração
+          <BrandLogo onDark className="h-10 w-auto sm:h-11" />
+          <Link to="/entrar" className="shrink-0 rounded-full px-4 py-2 text-sm font-bold whitespace-nowrap ring-1 ring-white/20 hover:bg-white/10">
+            Entrar
           </Link>
         </header>
 
@@ -42,36 +40,31 @@ function HomePage() {
               Combustível, manutenção, documentos, multas e pedágios num só painel, com o custo real por quilômetro.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link to="/app" className="inline-flex items-center gap-2 rounded-2xl bg-accent px-6 py-4 font-bold text-white transition hover:brightness-110">
-                Abrir painel de exemplo <ArrowRight className="h-5 w-5" />
+              <Link to="/entrar" search={{ modo: "cadastro" }} className="inline-flex items-center gap-2 rounded-2xl bg-accent px-6 py-4 font-bold text-white transition hover:brightness-110">
+                Criar conta grátis <ArrowRight className="h-5 w-5" />
               </Link>
-              <p className="text-sm text-slate-400">Sem cadastro. Os dados ficam no seu aparelho.</p>
+              <p className="text-sm text-slate-400">Grátis para começar. Seus dados ficam sincronizados.</p>
             </div>
           </div>
 
-          <div className="rounded-[2rem] bg-white/[0.04] p-5 ring-1 ring-white/10 sm:p-7">
-            <div className="mb-4 flex items-center justify-between text-sm">
-              <span className="font-bold">{sample.vehicle.nickname}</span>
-              <span className="num text-slate-400">{sample.vehicle.plate}</span>
+          <div className="relative min-h-[26rem] overflow-hidden rounded-2xl bg-[#071426] ring-1 ring-white/10">
+            <img
+              src="/brand/photos/landing-crossover.webp"
+              alt="Crossover azul circulando por uma avenida urbana"
+              className="absolute inset-0 h-full w-full object-cover object-[68%_center]"
+            />
+            <div className="absolute inset-y-0 left-0 flex w-[58%] flex-col justify-center bg-[#071426]/88 p-6 sm:p-8">
+              <p className="text-sm font-bold text-[#8eb0ff]">{sample.vehicle.nickname}</p>
+              <p className="num mt-1 text-xs text-slate-400">{sample.vehicle.plate}</p>
+              <p className="mt-10 text-sm text-slate-300">Gastos nos últimos 30 dias</p>
+              <p className="num mt-1 text-3xl font-bold tracking-[-0.02em]">{formatMoney(sample.total30)}</p>
+              {sample.costPerKm30 !== null && (
+                <div className="mt-6 border-t border-white/15 pt-4">
+                  <p className="text-xs text-slate-400">Custo por quilômetro</p>
+                  <p className="num mt-1 text-xl font-bold">{formatMoney(sample.costPerKm30)}</p>
+                </div>
+              )}
             </div>
-            <SpendGauge tone="dark" total={sample.total30} average={sample.averageMonthly} variation={sample.variation30} segments={sample.byCategory} />
-            <ul className="mt-6 grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
-              {sample.byCategory.map((c) => (
-                <li key={c.category} className="flex items-center justify-between gap-2 text-sm">
-                  <span className="flex min-w-0 items-center gap-2 text-slate-300">
-                    <span className={`h-2 w-2 shrink-0 rounded-full ${CATEGORIES[c.category].dot}`} />
-                    <span className="truncate">{CATEGORIES[c.category].label}</span>
-                  </span>
-                  <span className="num font-bold">{formatMoney(c.total)}</span>
-                </li>
-              ))}
-            </ul>
-            {sample.costPerKm30 !== null && (
-              <div className="mt-6 flex items-center justify-between rounded-2xl bg-white/[0.06] px-4 py-3">
-                <span className="text-sm text-slate-300">Custo por km</span>
-                <span className="num text-xl font-extrabold">{formatMoney(sample.costPerKm30)}</span>
-              </div>
-            )}
           </div>
         </section>
 

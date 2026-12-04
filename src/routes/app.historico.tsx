@@ -36,9 +36,16 @@ function HistoryPage() {
     }));
   }, [expenses, filter]);
 
-  const remove = (expense: Expense) => {
-    actions.removeExpense(expense.id);
-    showToast(`${expense.title} apagado`, { label: "Desfazer", run: () => actions.restoreExpense(expense) });
+  const remove = async (expense: Expense) => {
+    try {
+      await actions.removeExpense(expense.id);
+      showToast(`${expense.title} apagado`, {
+        label: "Desfazer",
+        run: () => void actions.restoreExpense(expense).catch(() => showToast("Não foi possível restaurar o gasto.")),
+      });
+    } catch {
+      showToast("Não foi possível apagar o gasto.");
+    }
   };
 
   const chips: { key: ExpenseCategory | "all"; label: string; dot?: string }[] = [
@@ -62,7 +69,7 @@ function HistoryPage() {
       <PageHeader title="Histórico" description={`Todos os gastos de ${vehicle.nickname}`} />
 
       <div
-        className="-mx-4 mb-5 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] sm:mx-0 sm:px-0 [&::-webkit-scrollbar]:hidden"
+        className="-mx-4 mb-5 flex overflow-x-auto border-b border-line px-4 [scrollbar-width:none] sm:mx-0 sm:px-0 [&::-webkit-scrollbar]:hidden"
         role="group"
         aria-label="Filtrar por categoria"
       >
@@ -74,8 +81,8 @@ function HistoryPage() {
               type="button"
               aria-pressed={active}
               onClick={() => setFilter(chip.key)}
-              className={`flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition ${
-                active ? "bg-night text-white" : "bg-surface text-ink ring-1 ring-line hover:bg-surface-2"
+              className={`flex shrink-0 items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-medium transition ${
+                active ? "border-accent font-bold text-accent-ink" : "border-transparent text-muted hover:text-ink"
               }`}
             >
               {chip.dot && <span className={`h-2 w-2 rounded-full ${chip.dot}`} />}
@@ -86,25 +93,25 @@ function HistoryPage() {
       </div>
 
       {groups.length ? (
-        <div className="grid grid-cols-1 gap-6 [&>*]:min-w-0">
+        <div className="grid grid-cols-1 gap-7 [&>*]:min-w-0">
           {groups.map((g) => (
             <section key={g.key} aria-labelledby={`m-${g.key}`}>
               <div className="mb-2 flex items-baseline justify-between px-1">
-                <h2 id={`m-${g.key}`} className="text-base font-bold">
+                <h2 id={`m-${g.key}`} className="text-xs font-bold tracking-[0.08em] text-muted uppercase">
                   {g.label}
                 </h2>
                 <p className="num text-sm font-bold text-muted">{formatMoney(g.total)}</p>
               </div>
-              <ul className="divide-y divide-line overflow-hidden rounded-3xl bg-surface shadow-card ring-1 ring-line">
+              <ul className="divide-y divide-line border-y border-line bg-surface sm:rounded-xl sm:border">
                 {g.items.map((e) => (
-                  <ExpenseRow key={e.id} expense={e} onRemove={remove} />
+                  <ExpenseRow key={e.id} expense={e} onRemove={(expense) => void remove(expense)} />
                 ))}
               </ul>
             </section>
           ))}
         </div>
       ) : (
-        <p className="rounded-3xl bg-surface p-8 text-center text-muted ring-1 ring-line">Nenhum gasto nesta categoria ainda.</p>
+        <p className="border-y border-line bg-surface p-8 text-center text-muted sm:rounded-xl sm:border">Nenhum gasto nesta categoria ainda.</p>
       )}
     </>
   );

@@ -1,4 +1,4 @@
-import { ArrowLeft, QrCode, X } from "lucide-react";
+import { ArrowLeft, ChevronRight, QrCode, X } from "lucide-react";
 import { createContext, useCallback, useContext, useId, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { actions, useAppState } from "@/data/store";
 import { currentOdometer } from "@/data/selectors";
@@ -76,21 +76,21 @@ function CategoryPicker({ onPick, onClose }: { onPick: (c: ExpenseCategory) => v
   return (
     <>
       <SheetHeader title="Novo gasto" onClose={onClose} />
-      <div className="flex w-full items-center gap-4 rounded-2xl bg-night p-4 text-white">
-        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-white/10">
-          <QrCode className="h-6 w-6" />
+      <div className="flex w-full items-center gap-3 border-y border-line py-3.5">
+        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-accent/10 text-accent-ink">
+          <QrCode className="h-5 w-5" />
         </span>
         <div className="min-w-0 flex-1">
-          <p className="flex flex-wrap items-center gap-2 text-[15px] font-bold text-white">
+          <p className="flex flex-wrap items-center gap-2 text-[15px] font-bold">
             Escanear nota fiscal
-            <span className="rounded-full bg-maintenance px-2 py-0.5 text-[11px] font-bold text-night">Em breve</span>
+            <span className="text-[11px] font-bold text-warn">Em breve</span>
           </p>
-          <p className="mt-0.5 text-sm text-slate-300">Aponte a câmera para o QR Code da NFC-e e o gasto entra sozinho.</p>
+          <p className="mt-0.5 text-sm text-muted">QR Code da NFC-e</p>
         </div>
       </div>
 
-      <p className="mt-5 mb-2 text-xs font-bold tracking-[0.08em] text-muted uppercase">Ou lance à mão</p>
-      <div className="grid grid-cols-2 gap-3">
+      <p className="mt-5 mb-2 text-xs font-bold tracking-[0.08em] text-muted uppercase">Categorias</p>
+      <div className="divide-y divide-line border-y border-line">
         {CATEGORY_ORDER.map((key) => {
           const meta = CATEGORIES[key];
           const Icon = meta.icon;
@@ -99,15 +99,16 @@ function CategoryPicker({ onPick, onClose }: { onPick: (c: ExpenseCategory) => v
               key={key}
               type="button"
               onClick={() => onPick(key)}
-              className="flex flex-col items-start gap-3 rounded-2xl p-4 text-left ring-1 ring-line transition hover:ring-accent active:scale-[.98]"
+              className="flex w-full items-center gap-3 py-3.5 text-left active:bg-surface-2"
             >
-              <span className={`grid h-10 w-10 place-items-center rounded-xl ${meta.soft}`}>
-                <Icon className="h-5 w-5" />
+              <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${meta.soft}`}>
+                <Icon className="h-[19px] w-[19px]" />
               </span>
-              <span>
+              <span className="min-w-0 flex-1">
                 <span className="block text-[15px] font-bold">{meta.label}</span>
                 <span className="mt-0.5 block text-xs leading-4 text-muted">{meta.hint}</span>
               </span>
+              <ChevronRight className="h-5 w-5 shrink-0 text-muted" />
             </button>
           );
         })}
@@ -137,8 +138,9 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
   const [liters, setLiters] = useState("");
   const [odometer, setOdometer] = useState("");
   const [errors, setErrors] = useState<FormErrors>({});
+  const [saving, setSaving] = useState(false);
 
-  function submit(event: FormEvent) {
+  async function submit(event: FormEvent) {
     event.preventDefault();
     const next: FormErrors = {};
     const value = parseDecimal(amount);
@@ -152,17 +154,24 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
     setErrors(next);
     if (Object.keys(next).length) return;
 
-    actions.addExpense({
-      category,
-      kind,
-      title: title.trim() || kind,
-      date,
-      amount: Math.round(value * 100) / 100,
-      ...(isFuel && litersValue ? { liters: litersValue } : {}),
-      ...(odoValue ? { odometerKm: odoValue } : {}),
-    });
-    showToast(`${formatMoney(value)} salvo em ${meta.label}`);
-    onDone();
+    setSaving(true);
+    try {
+      await actions.addExpense({
+        category,
+        kind,
+        title: title.trim() || kind,
+        date,
+        amount: Math.round(value * 100) / 100,
+        ...(isFuel && litersValue ? { liters: litersValue } : {}),
+        ...(odoValue ? { odometerKm: odoValue } : {}),
+      });
+      showToast(`${formatMoney(value)} salvo em ${meta.label}`);
+      onDone();
+    } catch {
+      showToast("Não foi possível salvar o gasto. Tente novamente.");
+    } finally {
+      setSaving(false);
+    }
   }
 
   const err = (key: keyof FormErrors) =>
@@ -256,8 +265,8 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
         </div>
       </div>
 
-      <button type="submit" className="mt-6 w-full rounded-2xl bg-accent px-5 py-4 text-base font-bold text-white transition hover:brightness-110 active:scale-[.99]">
-        Salvar gasto
+      <button type="submit" disabled={saving} className="mt-6 w-full rounded-2xl bg-accent px-5 py-4 text-base font-bold text-white transition hover:brightness-110 active:scale-[.99] disabled:opacity-60">
+        {saving ? "Salvando…" : "Salvar gasto"}
       </button>
     </form>
   );

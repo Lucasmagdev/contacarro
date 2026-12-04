@@ -131,7 +131,47 @@
 
 ### Próximo recorte sugerido
 
-- Criar e editar lembretes de manutenção e documentos vinculados ao carro ativo.
+- Criar o relatório mensal do carro com totais por categoria e opção de compartilhamento.
+
+## Marco 5 — criação e edição de lembretes
+
+### Feito
+
+- Novo lembrete vinculado automaticamente ao carro ativo.
+- Edição pelo card, com categorias de manutenção, pneus, seguro, imposto e documento.
+- Acompanhamento por quilometragem ou data, com validação e persistência no store local.
+- Ações `addReminder` e `updateReminder` isoladas no store para a futura troca por Supabase.
+
+### Validação
+
+- `npm run typecheck`: passou.
+- `npm run build`: passou e manteve `/app/lembretes` no prerender e no cache offline.
+
+## Marco 6 — homepage mais intuitiva
+
+- Lembretes prioritários aparecem logo após o resumo financeiro no mobile.
+- Abastecimentos ganharam timeline própria com data, posto, valor, litros, preço por litro e odômetro.
+- Estado sem carro mostra uma timeline demonstrativa, identificada como exemplo, para comunicar o valor antes do cadastro sem salvar dados fictícios.
+- Indicadores e gráfico mensal continuam abaixo como informação secundária.
+- `npm run typecheck` e `npm run build`: passaram.
+
+## Marco 7 — redesign mobile utilitário
+
+- Sistema visual migrado para Roboto, azul automotivo, tema claro padrão e tema escuro opcional.
+- Início com resumo financeiro compacto, indicadores calculados, lembretes e últimos registros.
+- Histórico em listas cronológicas por mês e lembretes compactos por urgência, sem barras de progresso.
+- Nova área de Relatórios com abas, períodos, métricas calculadas, evolução mensal e totais por categoria.
+- Navegação inferior reorganizada em Início, Histórico, Relatórios e Mais; botão central mantém o bottom sheet de registros.
+- Primeiro acesso e formulários preservam as regras existentes com linguagem visual mais nativa.
+- `npm run typecheck`: passou.
+- `npm run build`: passou, com 8 páginas prerenderizadas e 43 arquivos no cache PWA.
+
+## Marco 8 — nova identidade de marca
+
+- Novo símbolo do ContaCarro aplicado no cabeçalho mobile, assinatura completa, favicon, manifest PWA e ícones Android.
+- Assinatura completa usa símbolo + nome; espaços compactos usam somente o símbolo.
+- Cabeçalho mobile ganhou maior presença de marca; landing e painel usam fotografias automotivas locais otimizadas em WebP.
+- `npm run typecheck` e `npm run android:sync`: passaram.
 
 ### Regra permanente confirmada
 

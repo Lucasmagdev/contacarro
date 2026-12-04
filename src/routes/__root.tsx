@@ -19,10 +19,10 @@ export const Route = createRootRoute({
         name: "description",
         content: "Saiba quanto seu carro custa por mês e por quilômetro, sem complicação.",
       },
-      { name: "theme-color", content: "#0B1B33" },
+      { name: "theme-color", content: "#1769AA" },
       { name: "apple-mobile-web-app-title", content: "ContaCarro" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
-      { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },
+      { name: "apple-mobile-web-app-status-bar-style", content: "default" },
       { name: "mobile-web-app-capable", content: "yes" },
     ],
     links: [
@@ -30,12 +30,12 @@ export const Route = createRootRoute({
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap",
       },
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "icon", href: "/brand/icones/icone-app-novo.png", type: "image/png" },
       { rel: "manifest", href: "/manifest.webmanifest" },
-      { rel: "apple-touch-icon", href: "/brand/icones/icone-app-claro.svg" },
+      { rel: "apple-touch-icon", href: "/brand/icones/icone-app-novo.png" },
     ],
     scripts: [
       {

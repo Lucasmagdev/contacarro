@@ -12,11 +12,11 @@ export function ExpenseRow({ expense, onRemove }: Props) {
   const meta = CATEGORIES[expense.category];
   const Icon = meta.icon;
   return (
-    <li className="group flex items-center gap-3 px-4 py-3.5 lg:grid lg:grid-cols-[4.5rem_minmax(0,1fr)_12rem_8rem_auto] lg:gap-4">
+    <li className="group flex items-center gap-3 bg-surface px-4 py-3.5 lg:grid lg:grid-cols-[4.5rem_minmax(0,1fr)_10rem_8rem_auto] lg:gap-4">
       <span className="num hidden text-sm font-semibold text-muted lg:block">{formatDayMonth(expense.date)}</span>
       <div className="flex min-w-0 flex-1 items-center gap-3">
-        <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl ${meta.soft}`}>
-          <Icon className="h-5 w-5" />
+        <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-full ${meta.soft}`}>
+          <Icon className="h-[18px] w-[18px]" />
         </span>
         <div className="min-w-0">
           <p className="truncate text-[15px] font-semibold">{expense.title}</p>
@@ -39,7 +39,7 @@ export function ExpenseRow({ expense, onRemove }: Props) {
           type="button"
           onClick={() => onRemove(expense)}
           aria-label={`Apagar ${expense.title}`}
-          className="-mr-1 grid h-9 w-9 shrink-0 place-items-center rounded-lg text-muted hover:bg-danger/10 hover:text-danger"
+          className="-mr-1 grid h-9 w-9 shrink-0 place-items-center text-muted/70 hover:text-danger"
         >
           <Trash2 className="h-4 w-4" />
         </button>

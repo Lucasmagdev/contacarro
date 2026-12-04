@@ -8,6 +8,7 @@
     "build": "vite build && node scripts/generate-sw.mjs",
     "preview": "serve .output/public -s -l 4173",
     "typecheck": "tsc --noEmit",
+    "test:rls": "node scripts/test-supabase-isolation.mjs",
     "android:add": "cap add android",
     "android:sync": "npm run build && cap sync android",
     "android:open": "cap open android"
@@ -15,6 +16,7 @@
   "dependencies": {
     "@capacitor/android": "^9.0.0",
     "@capacitor/core": "^9.0.0",
+    "@supabase/supabase-js": "^2.120.0",
     "@tanstack/react-router": "1.170.41",
     "@tanstack/react-start": "1.168.60",
     "date-fns": "^4.1.0",

@@ -1,0 +1,1 @@
+-- Seeds locais serão adicionados quando o fluxo de autenticação estiver conectado.

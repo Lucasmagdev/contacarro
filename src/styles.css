@@ -6,19 +6,19 @@
  * Text and icons never use the raw fills on light surfaces (amber/green fail 3:1), they use the *-fg shades.
  */
 :root {
-  --bg: #eef2f7;
+  --bg: #f1f3f5;
   --surface: #ffffff;
-  --surface-2: #f4f7fb;
-  --ink: #0b1b33;
-  --muted: #56647d;
-  --line: #dfe5ee;
-  --accent: #2563eb;
-  --accent-ink: #1d4ed8;
-  --night: #0b1b33;
-  --night-2: #14284a;
+  --surface-2: #f6f7f8;
+  --ink: #20262d;
+  --muted: #66717c;
+  --line: #e3e6e8;
+  --accent: #1769aa;
+  --accent-ink: #155b94;
+  --night: #173e76;
+  --night-2: #1769aa;
 
-  --cat-fuel: #2563eb;
-  --cat-maintenance: #ffb020;
+  --cat-fuel: #1769aa;
+  --cat-maintenance: #ef9800;
   --cat-documents: #10b981;
   --cat-fines: #ff6b4a;
   --cat-fuel-fg: #1d4ed8;
@@ -29,44 +29,20 @@
   --ok: #047857;
   --warn: #a15c00;
   --danger: #c2410c;
-  --shadow: 0 1px 2px rgb(11 27 51 / 0.05), 0 8px 24px -12px rgb(11 27 51 / 0.12);
+  --shadow: 0 1px 2px rgb(32 38 45 / 0.06);
 
   color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #070f1d;
-    --surface: #0f1b30;
-    --surface-2: #15233d;
-    --ink: #e8eef7;
-    --muted: #97a5bc;
-    --line: #22324f;
-    --accent: #5b8cff;
-    --accent-ink: #8eb0ff;
-    --night: #0b1b33;
-    --night-2: #14284a;
-    --cat-fuel-fg: #8eb0ff;
-    --cat-maintenance-fg: #ffc555;
-    --cat-documents-fg: #34d399;
-    --cat-fines-fg: #ff8f75;
-    --ok: #34d399;
-    --warn: #ffc555;
-    --danger: #ff8f75;
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.3);
-    color-scheme: dark;
-  }
-}
-
 :root[data-theme="dark"] {
-  --bg: #070f1d;
-  --surface: #0f1b30;
-  --surface-2: #15233d;
-  --ink: #e8eef7;
-  --muted: #97a5bc;
-  --line: #22324f;
-  --accent: #5b8cff;
-  --accent-ink: #8eb0ff;
+  --bg: #15181d;
+  --surface: #22262d;
+  --surface-2: #292e36;
+  --ink: #f1f3f5;
+  --muted: #aeb6bf;
+  --line: #353b43;
+  --accent: #5795de;
+  --accent-ink: #7cafe9;
   --cat-fuel-fg: #8eb0ff;
   --cat-maintenance-fg: #ffc555;
   --cat-documents-fg: #34d399;
@@ -79,7 +55,7 @@
 }
 
 @theme inline {
-  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-sans: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --color-bg: var(--bg);
   --color-surface: var(--surface);
@@ -171,21 +147,20 @@ dialog.sheet {
   max-height: 92dvh;
   padding: 0;
   border: 0;
-  border-radius: 1.5rem 1.5rem 0 0;
+  border-radius: 1rem 1rem 0 0;
   background: var(--surface);
   color: var(--ink);
 }
 
 dialog.sheet::backdrop {
-  background: rgb(7 15 29 / 0.55);
-  backdrop-filter: blur(2px);
+  background: rgb(21 24 29 / 0.52);
 }
 
 @media (min-width: 640px) {
   dialog.sheet {
     margin: auto;
     max-width: 30rem;
-    border-radius: 1.5rem;
+    border-radius: 1rem;
   }
 }
 
