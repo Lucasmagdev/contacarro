@@ -13,6 +13,8 @@ let status: StoreStatus = serverStatus;
 let tenantId: string | null = null;
 let connectedUserId: string | null = null;
 let connectionSequence = 0;
+const freePlan: PlanStatus = { plan: "free", status: "free" };
+let planStatus: PlanStatus = freePlan;
 const listeners = new Set<() => void>();
 
 function notify() { listeners.forEach((listener) => listener()); }
@@ -22,6 +24,18 @@ function subscribe(listener: () => void) { listeners.add(listener); return () =>
 
 export function useAppState(): AppState {
   return useSyncExternalStore(subscribe, () => state, () => serverState);
+}
+
+/** Plano atual do tenant (free, personal, essential, plus, pro). Falha na leitura mantém o gratuito. */
+export type PlanStatus = { plan: string; status: string };
+
+export function usePlanStatus(): PlanStatus {
+  return useSyncExternalStore(subscribe, () => planStatus, () => freePlan);
+}
+
+async function loadPlanStatus(currentTenantId: string): Promise<PlanStatus> {
+  const { data, error } = await supabase.from("tenants").select("plan, subscription_status").eq("id", currentTenantId).maybeSingle();
+  return error || !data ? freePlan : { plan: data.plan, status: data.subscription_status };
 }
 
 export function useStoreStatus(): StoreStatus {
@@ -94,9 +108,10 @@ async function connect(userId: string, displayName?: string) {
       if (error) throw error;
       currentTenantId = data;
     }
-    const next = await loadTenantData(currentTenantId, userId);
+    const [next, plan] = await Promise.all([loadTenantData(currentTenantId, userId), loadPlanStatus(currentTenantId)]);
     if (sequence !== connectionSequence) return;
     tenantId = currentTenantId;
+    planStatus = plan;
     commit(next);
     setStatus({ phase: "ready", message: null });
   } catch (error) {
@@ -107,7 +122,7 @@ async function connect(userId: string, displayName?: string) {
 }
 
 function disconnect() {
-  connectionSequence += 1; connectedUserId = null; tenantId = null;
+  connectionSequence += 1; connectedUserId = null; tenantId = null; planStatus = freePlan;
   state = buildEmptyState(); status = { phase: "idle", message: null }; notify();
 }
 
@@ -118,7 +133,7 @@ export const actions = {
   async reload() {
     if (!tenantId || !connectedUserId) return;
     setStatus({ phase: "loading", message: null });
-    try { commit(await loadTenantData(tenantId, connectedUserId)); setStatus({ phase: "ready", message: null }); }
+    try { const [next, plan] = await Promise.all([loadTenantData(tenantId, connectedUserId), loadPlanStatus(tenantId)]); planStatus = plan; commit(next); setStatus({ phase: "ready", message: null }); }
     catch (error) { setStatus({ phase: "error", message: error instanceof Error ? error.message : "Não foi possível atualizar seus dados." }); throw error; }
   },
 

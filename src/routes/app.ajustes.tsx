@@ -1,9 +1,10 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { CarFront, ChevronRight, LogOut, Moon, Sun, UserRound } from "lucide-react";
+import { CarFront, ChevronRight, CreditCard, LogOut, Moon, Sun, UserRound } from "lucide-react";
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { authActions, useAuth } from "@/data/auth";
-import { useAppState } from "@/data/store";
+import { planName } from "@/data/plans";
+import { useAppState, usePlanStatus } from "@/data/store";
 import { showToast } from "@/lib/toast";
 
 export const Route = createFileRoute("/app/ajustes")({
@@ -29,6 +30,7 @@ const panel = "bg-surface p-4 sm:p-5 border-y border-line sm:border sm:rounded-x
 function SettingsPage() {
   const state = useAppState();
   const auth = useAuth();
+  const plan = usePlanStatus();
   const [theme, setTheme] = useState<Theme>("light");
 
   useEffect(() => {
@@ -52,12 +54,23 @@ function SettingsPage() {
           <div className="min-w-0 flex-1">
             <h2 id="account-title" className="text-base font-bold">Minha conta</h2>
             <p className="mt-0.5 truncate text-sm text-muted">{auth.user?.email}</p>
-            <p className="mt-1 text-xs font-bold text-accent-ink">Plano gratuito</p>
+            <p className="mt-1 text-xs font-bold text-accent-ink">{planName(plan.plan)}</p>
           </div>
           <button type="button" onClick={() => void authActions.signOut().catch(() => showToast("Não foi possível sair da conta."))} className="grid h-10 w-10 place-items-center rounded-xl text-muted hover:bg-surface-2 hover:text-danger" aria-label="Sair da conta">
             <LogOut className="h-5 w-5" />
           </button>
         </section>
+
+        <Link to="/app/planos" className={`${panel} flex items-center gap-4 transition hover:bg-surface-2`}>
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-accent/10 text-accent-ink">
+            <CreditCard className="h-5 w-5" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-base font-bold">Planos</span>
+            <span className="mt-0.5 block text-sm text-muted">Veja e assine um plano</span>
+          </span>
+          <ChevronRight className="h-5 w-5 shrink-0 text-muted" />
+        </Link>
 
         <Link to="/app/veiculos" className={`${panel} flex items-center gap-4 transition hover:bg-surface-2`}>
           <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-accent/10 text-accent-ink">
