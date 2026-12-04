@@ -6,6 +6,11 @@
   // working directory name when running `supabase init`.
   "project_id": "contacarro",
 
+  // O Mercado Pago não envia JWT; a função valida a assinatura x-signature por conta própria.
+  "functions": {
+    "mp-webhook": { "verify_jwt": false }
+  },
+
   "api": {
     "enabled": true,
     // Port to use for the API URL.
