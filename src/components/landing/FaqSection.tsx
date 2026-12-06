@@ -30,7 +30,7 @@ const FAQ = [
 
 export function FaqSection() {
   return (
-    <section id="perguntas" aria-labelledby="faq-title" className="scroll-mt-6 pt-16 sm:pt-24">
+    <section id="perguntas" aria-labelledby="faq-title" className="scroll-mt-20 pt-16 sm:pt-24">
       <div className="grid gap-8 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] lg:gap-14">
         <Reveal>
           <p className="text-sm font-bold text-[#8eb0ff]">Perguntas frequentes</p>

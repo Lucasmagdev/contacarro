@@ -303,3 +303,10 @@ dialog.sheet[open] {
     top: 90%;
   }
 }
+
+/* Landing: rolagem suave até as seções (respeita "reduzir movimento"). */
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.landing-root) {
+    scroll-behavior: smooth;
+  }
+}

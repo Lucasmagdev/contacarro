@@ -17,7 +17,7 @@ export function PricingSection() {
   const business = PLAN_TIERS.filter((tier) => tier.code !== "personal");
 
   return (
-    <section id="planos" aria-labelledby="pricing-title" className="scroll-mt-6 pt-16 sm:pt-24">
+    <section id="planos" aria-labelledby="pricing-title" className="scroll-mt-20 pt-16 sm:pt-24">
       <Reveal>
         <p className="text-sm font-bold text-[#8eb0ff]">Planos</p>
         <h2 id="pricing-title" className="mt-2 max-w-2xl text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl">

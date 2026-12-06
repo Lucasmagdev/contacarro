@@ -189,7 +189,7 @@ function Cell({ className, delay, children }: { className: string; delay: number
 
 export function BentoSection() {
   return (
-    <section id="recursos" aria-labelledby="bento-title" className="scroll-mt-6 pt-16 sm:pt-20">
+    <section id="recursos" aria-labelledby="bento-title" className="scroll-mt-20 pt-16 sm:pt-20">
       <Reveal>
         <p className="text-sm font-bold text-[#8eb0ff]">Tudo numa tela só</p>
         <h2 id="bento-title" className="mt-2 max-w-2xl text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl">
