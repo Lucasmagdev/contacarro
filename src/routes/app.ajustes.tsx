@@ -1,5 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { CarFront, ChevronRight, CreditCard, LogOut, Moon, Sun, UserRound } from "lucide-react";
+import { Car, CarFront, ChevronRight, CreditCard, LogOut, MapPin, Moon, Sun, UserRound } from "lucide-react";
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { authActions, useAuth } from "@/data/auth";
@@ -81,6 +81,28 @@ function SettingsPage() {
             <span className="mt-0.5 block text-sm text-muted">
               {state.vehicles.length ? `${state.vehicles.length} ${state.vehicles.length === 1 ? "carro cadastrado" : "carros cadastrados"}` : "Cadastre seu primeiro carro"}
             </span>
+          </span>
+          <ChevronRight className="h-5 w-5 shrink-0 text-muted" />
+        </Link>
+
+        <Link to="/app/avarias" className={`${panel} flex items-center gap-4 transition hover:bg-surface-2`}>
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-accent/14 text-accent">
+            <Car className="h-5 w-5" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-base font-bold">Avarias</span>
+            <span className="mt-0.5 block text-sm text-muted">Marque riscos e amassados no carro em 3D</span>
+          </span>
+          <ChevronRight className="h-5 w-5 shrink-0 text-muted" />
+        </Link>
+
+        <Link to="/app/postos" className={`${panel} flex items-center gap-4 transition hover:bg-surface-2`}>
+          <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-fuel/14 text-fuel-fg">
+            <MapPin className="h-5 w-5" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-base font-bold">Postos próximos</span>
+            <span className="mt-0.5 block text-sm text-muted">Encontre postos em um raio de 7 km</span>
           </span>
           <ChevronRight className="h-5 w-5 shrink-0 text-muted" />
         </Link>

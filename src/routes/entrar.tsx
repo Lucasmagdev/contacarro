@@ -1,15 +1,17 @@
 import { Link, Navigate, createFileRoute } from "@tanstack/react-router";
 import { ArrowLeft, CheckCircle2, Mail } from "lucide-react";
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { BrandLogo } from "@/components/BrandLogo";
-import { authActions, useAuth } from "@/data/auth";
+import { authActions, recallEmail, useAuth } from "@/data/auth";
 
-type Search = { modo?: "cadastro" | "recuperar"; recuperar?: boolean };
+type Search = { modo?: "cadastro" | "recuperar"; recuperar?: boolean; confirmado?: boolean; email?: string };
 
 export const Route = createFileRoute("/entrar")({
   validateSearch: (search: Record<string, unknown>): Search => ({
     modo: search["modo"] === "cadastro" || search["modo"] === "recuperar" ? search["modo"] : undefined,
     recuperar: search["recuperar"] === true || search["recuperar"] === "true" ? true : undefined,
+    confirmado: search["confirmado"] === true || search["confirmado"] === "true" ? true : undefined,
+    email: typeof search["email"] === "string" ? search["email"] : undefined,
   }),
   head: () => ({ meta: [{ title: "Entrar · ContaCarro" }] }),
   component: AuthPage,
@@ -32,11 +34,18 @@ function AuthPage() {
     recoverySession ? "new-password" : search.modo === "cadastro" ? "register" : search.modo === "recuperar" ? "forgot" : "login",
   );
   const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
+  const [email, setEmail] = useState(search.email ?? "");
+  const [confirmed, setConfirmed] = useState(Boolean(search.confirmado));
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
+
+  useEffect(() => {
+    if (!email) setEmail(recallEmail());
+    // só na primeira montagem: o e-mail lembrado não deve sobrescrever o que a pessoa digita
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   if (auth.status === "authenticated" && mode !== "new-password") return <Navigate to="/app" />;
 
@@ -80,6 +89,12 @@ function AuthPage() {
           <h1 className="text-2xl font-bold tracking-[-0.02em]">{title}</h1>
           <p className="mt-2 text-sm leading-6 text-muted">{description}</p>
 
+          {confirmed && !notice && auth.status !== "loading" && (
+            <p role="status" className="mt-5 flex items-start gap-2 rounded-xl bg-emerald-50 p-3 text-sm font-medium text-emerald-800 ring-1 ring-emerald-200">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" /> E-mail confirmado. Entre com sua senha para continuar.
+            </p>
+          )}
+
           {notice ? (
             <div className="mt-6 rounded-xl bg-emerald-50 p-4 text-sm text-emerald-800 ring-1 ring-emerald-200">
               <CheckCircle2 className="mb-2 h-5 w-5" />{notice}
@@ -93,12 +108,12 @@ function AuthPage() {
               )}
               {mode !== "new-password" && (
                 <label className="text-sm font-semibold">E-mail
-                  <input required type="email" value={email} onChange={(event) => setEmail(event.target.value)} className={input} autoComplete="email" autoFocus={mode !== "register"} inputMode="email" />
+                  <input required type="email" value={email} onChange={(event) => setEmail(event.target.value)} className={input} autoComplete="email" autoFocus={mode !== "register" && !email} inputMode="email" />
                 </label>
               )}
               {(mode === "login" || mode === "register" || mode === "new-password") && (
                 <label className="text-sm font-semibold">{mode === "new-password" ? "Nova senha" : "Senha"}
-                  <input required minLength={6} type="password" value={password} onChange={(event) => setPassword(event.target.value)} className={input} autoComplete={mode === "login" ? "current-password" : "new-password"} autoFocus={mode === "new-password"} />
+                  <input required minLength={6} type="password" value={password} onChange={(event) => setPassword(event.target.value)} className={input} autoComplete={mode === "login" ? "current-password" : "new-password"} autoFocus={mode === "new-password" || (mode === "login" && Boolean(email))} />
                   {mode !== "login" && <span className="mt-1 block text-xs font-normal text-muted">Mínimo de 6 caracteres.</span>}
                 </label>
               )}

@@ -54,20 +54,40 @@ export function useAuth(): AuthState {
   );
 }
 
+const EMAIL_KEY = "contacarro:ultimo-email";
+
+export function rememberEmail(email: string) {
+  try {
+    localStorage.setItem(EMAIL_KEY, email);
+  } catch {
+    /* sem armazenamento local */
+  }
+}
+
+export function recallEmail() {
+  try {
+    return localStorage.getItem(EMAIL_KEY) ?? "";
+  } catch {
+    return "";
+  }
+}
+
 export const authActions = {
   async signIn(email: string, password: string) {
     const { error } = await supabase.auth.signInWithPassword({ email, password });
     if (error) throw error;
+    rememberEmail(email);
   },
 
   async signUp(name: string, email: string, password: string) {
-    const emailRedirectTo = typeof window === "undefined" ? undefined : `${window.location.origin}/app`;
+    const emailRedirectTo = typeof window === "undefined" ? undefined : `${window.location.origin}/entrar?confirmado=true`;
     const { data, error } = await supabase.auth.signUp({
       email,
       password,
       options: { data: { name }, emailRedirectTo },
     });
     if (error) throw error;
+    rememberEmail(email);
     return { needsEmailConfirmation: !data.session };
   },
 

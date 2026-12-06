@@ -14,9 +14,11 @@ import { Route as AppRouteImport } from './routes/app'
 import { Route as EntrarRouteImport } from './routes/entrar'
 import { Route as AppIndexRouteImport } from './routes/app.index'
 import { Route as AppAjustesRouteImport } from './routes/app.ajustes'
+import { Route as AppAvariasRouteImport } from './routes/app.avarias'
 import { Route as AppHistoricoRouteImport } from './routes/app.historico'
 import { Route as AppLembretesRouteImport } from './routes/app.lembretes'
 import { Route as AppPlanosRouteImport } from './routes/app.planos'
+import { Route as AppPostosRouteImport } from './routes/app.postos'
 import { Route as AppRelatoriosRouteImport } from './routes/app.relatorios'
 import { Route as AppVeiculosRouteImport } from './routes/app.veiculos'
 
@@ -45,6 +47,11 @@ const AppAjustesRoute = AppAjustesRouteImport.update({
   path: '/ajustes',
   getParentRoute: () => AppRoute,
 } as any)
+const AppAvariasRoute = AppAvariasRouteImport.update({
+  id: '/avarias',
+  path: '/avarias',
+  getParentRoute: () => AppRoute,
+} as any)
 const AppHistoricoRoute = AppHistoricoRouteImport.update({
   id: '/historico',
   path: '/historico',
@@ -58,6 +65,11 @@ const AppLembretesRoute = AppLembretesRouteImport.update({
 const AppPlanosRoute = AppPlanosRouteImport.update({
   id: '/planos',
   path: '/planos',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppPostosRoute = AppPostosRouteImport.update({
+  id: '/postos',
+  path: '/postos',
   getParentRoute: () => AppRoute,
 } as any)
 const AppRelatoriosRoute = AppRelatoriosRouteImport.update({
@@ -76,9 +88,11 @@ export interface FileRoutesByFullPath {
   '/app': typeof AppRouteWithChildren
   '/entrar': typeof EntrarRoute
   '/app/ajustes': typeof AppAjustesRoute
+  '/app/avarias': typeof AppAvariasRoute
   '/app/historico': typeof AppHistoricoRoute
   '/app/lembretes': typeof AppLembretesRoute
   '/app/planos': typeof AppPlanosRoute
+  '/app/postos': typeof AppPostosRoute
   '/app/relatorios': typeof AppRelatoriosRoute
   '/app/veiculos': typeof AppVeiculosRoute
   '/app/': typeof AppIndexRoute
@@ -87,9 +101,11 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/entrar': typeof EntrarRoute
   '/app/ajustes': typeof AppAjustesRoute
+  '/app/avarias': typeof AppAvariasRoute
   '/app/historico': typeof AppHistoricoRoute
   '/app/lembretes': typeof AppLembretesRoute
   '/app/planos': typeof AppPlanosRoute
+  '/app/postos': typeof AppPostosRoute
   '/app/relatorios': typeof AppRelatoriosRoute
   '/app/veiculos': typeof AppVeiculosRoute
   '/app': typeof AppIndexRoute
@@ -100,9 +116,11 @@ export interface FileRoutesById {
   '/app': typeof AppRouteWithChildren
   '/entrar': typeof EntrarRoute
   '/app/ajustes': typeof AppAjustesRoute
+  '/app/avarias': typeof AppAvariasRoute
   '/app/historico': typeof AppHistoricoRoute
   '/app/lembretes': typeof AppLembretesRoute
   '/app/planos': typeof AppPlanosRoute
+  '/app/postos': typeof AppPostosRoute
   '/app/relatorios': typeof AppRelatoriosRoute
   '/app/veiculos': typeof AppVeiculosRoute
   '/app/': typeof AppIndexRoute
@@ -114,9 +132,11 @@ export interface FileRouteTypes {
     | '/app'
     | '/entrar'
     | '/app/ajustes'
+    | '/app/avarias'
     | '/app/historico'
     | '/app/lembretes'
     | '/app/planos'
+    | '/app/postos'
     | '/app/relatorios'
     | '/app/veiculos'
     | '/app/'
@@ -125,9 +145,11 @@ export interface FileRouteTypes {
     | '/'
     | '/entrar'
     | '/app/ajustes'
+    | '/app/avarias'
     | '/app/historico'
     | '/app/lembretes'
     | '/app/planos'
+    | '/app/postos'
     | '/app/relatorios'
     | '/app/veiculos'
     | '/app'
@@ -137,9 +159,11 @@ export interface FileRouteTypes {
     | '/app'
     | '/entrar'
     | '/app/ajustes'
+    | '/app/avarias'
     | '/app/historico'
     | '/app/lembretes'
     | '/app/planos'
+    | '/app/postos'
     | '/app/relatorios'
     | '/app/veiculos'
     | '/app/'
@@ -188,6 +212,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppAjustesRouteImport
       parentRoute: typeof AppRoute
     }
+    '/app/avarias': {
+      id: '/app/avarias'
+      path: '/avarias'
+      fullPath: '/app/avarias'
+      preLoaderRoute: typeof AppAvariasRouteImport
+      parentRoute: typeof AppRoute
+    }
     '/app/historico': {
       id: '/app/historico'
       path: '/historico'
@@ -209,6 +240,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppPlanosRouteImport
       parentRoute: typeof AppRoute
     }
+    '/app/postos': {
+      id: '/app/postos'
+      path: '/postos'
+      fullPath: '/app/postos'
+      preLoaderRoute: typeof AppPostosRouteImport
+      parentRoute: typeof AppRoute
+    }
     '/app/relatorios': {
       id: '/app/relatorios'
       path: '/relatorios'
@@ -228,9 +266,11 @@ declare module '@tanstack/react-router' {
 
 interface AppRouteChildren {
   AppAjustesRoute: typeof AppAjustesRoute
+  AppAvariasRoute: typeof AppAvariasRoute
   AppHistoricoRoute: typeof AppHistoricoRoute
   AppLembretesRoute: typeof AppLembretesRoute
   AppPlanosRoute: typeof AppPlanosRoute
+  AppPostosRoute: typeof AppPostosRoute
   AppRelatoriosRoute: typeof AppRelatoriosRoute
   AppVeiculosRoute: typeof AppVeiculosRoute
   AppIndexRoute: typeof AppIndexRoute
@@ -238,9 +278,11 @@ interface AppRouteChildren {
 
 const AppRouteChildren: AppRouteChildren = {
   AppAjustesRoute: AppAjustesRoute,
+  AppAvariasRoute: AppAvariasRoute,
   AppHistoricoRoute: AppHistoricoRoute,
   AppLembretesRoute: AppLembretesRoute,
   AppPlanosRoute: AppPlanosRoute,
+  AppPostosRoute: AppPostosRoute,
   AppRelatoriosRoute: AppRelatoriosRoute,
   AppVeiculosRoute: AppVeiculosRoute,
   AppIndexRoute: AppIndexRoute,

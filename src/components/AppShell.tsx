@@ -81,7 +81,7 @@ export function MobileHeader() {
     <header className="sticky top-0 z-30 border-b border-line bg-surface pt-[env(safe-area-inset-top)] lg:hidden">
       <div className="flex h-18 items-center gap-2 px-4">
         <Link to="/" aria-label="ContaCarro, página inicial" className="-ml-1 shrink-0">
-          <BrandLogo markOnly className="h-12 w-12" />
+          <BrandLogo markOnly className="h-16 w-16" />
         </Link>
         <div className="min-w-0 flex-1">
           <VehicleSwitcher />

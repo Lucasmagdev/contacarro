@@ -7,6 +7,8 @@ import { Reveal } from "./Reveal";
 
 const FREE_FEATURES = ["Gastos, abastecimentos e manutenções", "Documentos, multas e lembretes", "Custo por quilômetro e relatórios", "Seus carros sincronizados na conta"];
 
+const rail = "-mx-4 mt-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3 [scrollbar-width:none] md:mx-0 md:grid md:snap-none md:gap-4 md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden";
+const slide = "w-[82%] max-w-[21rem] shrink-0 snap-center md:w-auto md:max-w-none";
 const cta = "inline-flex w-full items-center justify-center gap-2 rounded-2xl px-5 py-3.5 text-sm font-bold transition";
 
 export function PricingSection() {
@@ -15,7 +17,7 @@ export function PricingSection() {
   const business = PLAN_TIERS.filter((tier) => tier.code !== "personal");
 
   return (
-    <section id="planos" aria-labelledby="pricing-title" className="scroll-mt-6 pt-24">
+    <section id="planos" aria-labelledby="pricing-title" className="scroll-mt-6 pt-16 sm:pt-24">
       <Reveal>
         <p className="text-sm font-bold text-[#8eb0ff]">Planos</p>
         <h2 id="pricing-title" className="mt-2 max-w-2xl text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl">
@@ -42,8 +44,8 @@ export function PricingSection() {
       </Reveal>
 
       <p className="mt-10 text-sm font-bold text-slate-300">Para você</p>
-      <div className="mt-3 grid gap-4 md:grid-cols-2">
-        <Reveal>
+      <div className={`${rail} md:grid-cols-2`}>
+        <Reveal className={slide}>
           <div className="flex h-full flex-col rounded-3xl bg-white/[0.045] p-6 ring-1 ring-white/10">
             <h3 className="text-lg font-bold">Gratuito</h3>
             <p className="mt-3 flex items-baseline gap-1">
@@ -63,16 +65,16 @@ export function PricingSection() {
           </div>
         </Reveal>
         {personal.map((tier) => (
-          <Reveal key={tier.code} delay={100}>
+          <Reveal key={tier.code} delay={100} className={slide}>
             <PaidCard tier={tier} billing={billing} blurb="Para o motorista que quer ir além do básico." />
           </Reveal>
         ))}
       </div>
 
       <p className="mt-10 text-sm font-bold text-slate-300">Para empresas e frotas</p>
-      <div className="mt-3 grid gap-4 md:grid-cols-3">
+      <div className={`${rail} md:grid-cols-3`}>
         {business.map((tier, i) => (
-          <Reveal key={tier.code} delay={i * 100}>
+          <Reveal key={tier.code} delay={i * 100} className={slide}>
             <PaidCard tier={tier} billing={billing} blurb={BUSINESS_BLURB[tier.code] ?? ""} />
           </Reveal>
         ))}

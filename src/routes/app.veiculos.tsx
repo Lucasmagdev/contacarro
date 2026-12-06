@@ -1,6 +1,6 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { Check, ChevronRight, Pencil, Plus } from "lucide-react";
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { actions, useAppState, type VehicleInput } from "@/data/store";
 import type { Vehicle } from "@/data/types";
@@ -118,13 +118,20 @@ function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehi
   const [form, setForm] = useState<VehicleInput>(() => (vehicle ? { ...vehicle } : defaults()));
   const [errors, setErrors] = useState<Errors>({});
   const [saving, setSaving] = useState(false);
+  const [catalog, setCatalog] = useState<{ make: string; model: string }[]>([]);
+  useEffect(() => {
+    let active = true;
+    actions.loadVehicleCatalog().then(rows => { if (active) setCatalog(rows); }).catch(() => {});
+    return () => { active = false; };
+  }, []);
+  const makes = [...new Set(catalog.map(row => row.make))];
+  const models = catalog.filter(row => row.make.toLocaleLowerCase("pt-BR") === form.make.trim().toLocaleLowerCase("pt-BR"));
   const currentYear = new Date().getFullYear();
   const set = <K extends keyof VehicleInput>(key: K, value: VehicleInput[K]) => setForm((current) => ({ ...current, [key]: value }));
 
   const submit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const nextErrors: Errors = {};
-    if (!form.nickname.trim()) nextErrors.nickname = "Dê um nome para identificar o carro.";
     if (!form.make.trim()) nextErrors.make = "Informe a marca.";
     if (!form.model.trim()) nextErrors.model = "Informe o modelo.";
     if (!Number.isInteger(form.year) || form.year < 1950 || form.year > currentYear + 1) nextErrors.year = `Use um ano entre 1950 e ${currentYear + 1}.`;
@@ -134,7 +141,7 @@ function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehi
 
     const clean: VehicleInput = {
       ...form,
-      nickname: form.nickname.trim(),
+      nickname: form.nickname.trim() || form.model.trim().slice(0, 60),
       make: form.make.trim(),
       model: form.model.trim(),
       plate: form.plate.replace(/[^a-z0-9]/gi, "").toUpperCase(),
@@ -165,23 +172,20 @@ function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehi
       <h2 className="text-xl font-bold">{vehicle ? "Editar carro" : "Qual é o seu carro?"}</h2>
       <p className="mt-1 text-sm text-muted">Esses dados ajudam a organizar gastos e acompanhar a quilometragem.</p>
       <form onSubmit={submit} className="mt-6 grid gap-4 sm:grid-cols-2" noValidate>
-        <label className="sm:col-span-2 text-sm font-semibold">
-          Como você chama este carro?
-          <input value={form.nickname} onChange={(e) => set("nickname", e.target.value)} className={input} placeholder="Ex.: Meu T-Cross" autoFocus />
-          {error(errors.nickname)}
-        </label>
         <label className="text-sm font-semibold">
           Marca
-          <input value={form.make} onChange={(e) => set("make", e.target.value)} className={input} placeholder="Volkswagen" autoComplete="off" />
+          <input list="vehicle-makes" maxLength={60} value={form.make} onChange={(e) => set("make", e.target.value)} className={input} placeholder="Escolha ou digite a marca" autoComplete="off" />
+          <datalist id="vehicle-makes">{makes.map(make => <option key={make} value={make} />)}</datalist>
           {error(errors.make)}
         </label>
         <label className="text-sm font-semibold">
           Modelo
-          <input value={form.model} onChange={(e) => set("model", e.target.value)} className={input} placeholder="T-Cross Comfortline" autoComplete="off" />
+          <input list="vehicle-models" maxLength={80} value={form.model} onChange={(e) => set("model", e.target.value)} className={input} placeholder="Escolha ou digite o modelo" autoComplete="off" />
+          <datalist id="vehicle-models">{models.map(({ model }) => <option key={model} value={model} />)}</datalist>
           {error(errors.model)}
         </label>
         <label className="text-sm font-semibold">
-          Ano
+          Ano-modelo
           <input type="number" min="1950" max={currentYear + 1} value={form.year} onChange={(e) => set("year", Number(e.target.value))} className={input} inputMode="numeric" />
           {error(errors.year)}
         </label>
@@ -204,6 +208,10 @@ function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehi
             <option>Híbrido</option>
             <option>Elétrico</option>
           </select>
+        </label>
+        <label className="text-sm font-semibold sm:col-span-2">
+          Apelido do carro <span className="font-normal text-muted">(opcional)</span>
+          <input maxLength={60} value={form.nickname} onChange={(e) => set("nickname", e.target.value)} className={input} placeholder={form.model || "Usar o nome do modelo"} />
         </label>
         <div className="mt-2 flex flex-col-reverse gap-2 sm:col-span-2 sm:flex-row sm:justify-end">
           {canCancel && (

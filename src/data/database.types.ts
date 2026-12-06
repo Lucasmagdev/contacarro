@@ -39,6 +39,12 @@ export type Database = {
   }
   public: {
     Tables: {
+      vehicle_catalog: {
+        Row: { make: string; model: string }
+        Insert: { make: string; model: string }
+        Update: { make?: string; model?: string }
+        Relationships: []
+      }
       billing_subscriptions: {
         Row: {
           cancel_at_period_end: boolean
@@ -102,6 +108,8 @@ export type Database = {
           category: string
           created_at: string
           created_by: string
+          fuel_type: string | null
+          full_tank: boolean | null
           id: string
           kind: string
           liters: number | null
@@ -120,6 +128,8 @@ export type Database = {
           category: string
           created_at?: string
           created_by?: string
+          fuel_type?: string | null
+          full_tank?: boolean | null
           id?: string
           kind: string
           liters?: number | null
@@ -137,6 +147,8 @@ export type Database = {
           category?: string
           created_at?: string
           created_by?: string
+          fuel_type?: string | null
+          full_tank?: boolean | null
           id?: string
           kind?: string
           liters?: number | null
@@ -390,6 +402,21 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      billing_apply_mp_subscription: {
+        Args: {
+          p_base_plan: string
+          p_event_id: string
+          p_event_type: string
+          p_external_customer_id: string
+          p_external_subscription_id: string
+          p_payer_email: string
+          p_payload: Json
+          p_period_ends_at: string
+          p_plan_code: string
+          p_status: string
+        }
+        Returns: string
+      }
       create_tenant: { Args: { p_name?: string }; Returns: string }
       is_tenant_member: { Args: { p_tenant_id: string }; Returns: boolean }
       is_tenant_owner: { Args: { p_tenant_id: string }; Returns: boolean }

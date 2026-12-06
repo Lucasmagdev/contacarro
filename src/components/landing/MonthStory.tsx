@@ -9,7 +9,7 @@ const EVENT_COUNT = STORY_EVENTS.length;
 /** Um passo por lançamento, mais o custo por km e uma pausa final. */
 const STEPS = EVENT_COUNT + 2;
 /** Quanto de rolagem cada passo consome, em % da altura da tela. */
-const SCROLL_PER_STEP = 34;
+const SCROLL_PER_STEP = 24;
 
 const ROW_REM = 3.9;
 const COST_PER_KM = STORY_TOTAL / STORY_KM;
@@ -18,12 +18,11 @@ const COST_PER_KM = STORY_TOTAL / STORY_KM;
 export function MonthStory() {
   const wrapper = useRef<HTMLElement>(null);
   const reduced = useReducedMotion();
-  const [enhanced, setEnhanced] = useState(false);
   const [step, setStep] = useState(STEPS);
   const [wide, setWide] = useState(false);
   const [tall, setTall] = useState(true);
 
-  useEffect(() => setEnhanced(!reduced), [reduced]);
+  const enhanced = wide && tall && !reduced;
 
   useEffect(() => {
     const widthQuery = window.matchMedia("(min-width: 1024px)");
@@ -51,15 +50,15 @@ export function MonthStory() {
     setStep((prev) => (prev === next ? prev : next));
   }, enhanced);
 
-  const shown = Math.min(step, EVENT_COUNT);
-  const done = step >= EVENT_COUNT + 1;
+  const shown = enhanced ? Math.min(step, EVENT_COUNT) : EVENT_COUNT;
+  const done = !enhanced || step >= EVENT_COUNT + 1;
   const visibleRows = wide ? 4 : tall ? 3 : 2;
 
   const totals = CATEGORY_ORDER.map((category) =>
     STORY_EVENTS.slice(0, shown).reduce((sum, e) => (e.category === category ? sum + e.amount : sum), 0),
   );
   const day = shown ? STORY_EVENTS[shown - 1]!.day : 0;
-  const [fuel = 0, maintenance = 0, documents = 0, fines = 0, dayValue = 0] = useSmooth([...totals, day], enhanced, 6.5);
+  const [fuel = 0, maintenance = 0, documents = 0, fines = 0, dayValue = 0] = useSmooth([...totals, day], enhanced, 8);
   const animated = [fuel, maintenance, documents, fines];
   const total = animated.reduce((a, b) => a + b, 0);
 
@@ -106,7 +105,7 @@ export function MonthStory() {
 
           <div className="min-w-0 lg:col-start-1 lg:row-start-2 lg:self-start">
             <DayTicker day={dayValue} shown={shown} />
-            <Feed shown={shown} visibleRows={visibleRows} animate={enhanced} />
+            <Feed shown={shown} visibleRows={enhanced ? visibleRows : EVENT_COUNT} animate={enhanced} />
           </div>
         </div>
       </div>

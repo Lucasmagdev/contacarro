@@ -1,4 +1,4 @@
-package br.com.contacarro.app;
+package com.contacarro.app;
 
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;

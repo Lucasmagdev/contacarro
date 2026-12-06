@@ -55,12 +55,14 @@ function vehicleFromRow(row: { id: string; nickname: string; make: string; model
   return { id: row.id, nickname: row.nickname, make: row.make, model: row.model, year: row.model_year, plate: row.plate, odometerKm: row.odometer_km, fuelType: row.fuel_type };
 }
 
-function expenseFromRow(row: { id: string; vehicle_id: string; category: string; kind: string; title: string; occurred_on: string; amount: number; odometer_km: number | null; liters: number | null }): Expense {
+function expenseFromRow(row: { id: string; vehicle_id: string; category: string; kind: string; title: string; occurred_on: string; amount: number; odometer_km: number | null; liters: number | null; fuel_type: string | null; full_tank: boolean | null }): Expense {
   return {
     id: row.id, vehicleId: row.vehicle_id, category: row.category as ExpenseCategory, kind: row.kind,
     title: row.title, date: row.occurred_on, amount: Number(row.amount),
     ...(row.odometer_km === null ? {} : { odometerKm: row.odometer_km }),
     ...(row.liters === null ? {} : { liters: Number(row.liters) }),
+    ...(row.fuel_type === null ? {} : { fuelType: row.fuel_type }),
+    ...(row.full_tank === null ? {} : { fullTank: row.full_tank }),
   };
 }
 
@@ -127,6 +129,11 @@ function disconnect() {
 }
 
 export const actions = {
+  async loadVehicleCatalog() {
+    const { data, error } = await supabase.from("vehicle_catalog").select("make, model").order("make").order("model");
+    if (error) throw error;
+    return data;
+  },
   connect,
   disconnect,
 
@@ -169,7 +176,7 @@ export const actions = {
     const currentTenantId = requireTenant();
     const vehicleId = state.activeVehicleId;
     if (!vehicleId) return null;
-    const { data, error } = await supabase.from("expense_records").insert({ tenant_id: currentTenantId, vehicle_id: vehicleId, category: input.category, kind: input.kind, title: input.title, occurred_on: input.date, amount: input.amount, odometer_km: input.odometerKm ?? null, liters: input.liters ?? null }).select().single();
+    const { data, error } = await supabase.from("expense_records").insert({ tenant_id: currentTenantId, vehicle_id: vehicleId, category: input.category, kind: input.kind, title: input.title, occurred_on: input.date, amount: input.amount, odometer_km: input.odometerKm ?? null, liters: input.liters ?? null, fuel_type: input.fuelType ?? null, full_tank: input.fullTank ?? null }).select().single();
     if (error) throw error;
     const expense = expenseFromRow(data);
     let vehicles = state.vehicles;

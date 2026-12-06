@@ -1,13 +1,16 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { ArrowDownRight, ArrowUpRight, ChevronRight, Gauge, Plus } from "lucide-react";
+import { useMemo, useState } from "react";
+import { ArrowDownRight, ArrowUpRight, ChevronRight, Coins, Fuel, Gauge, Leaf, Plus, Route as RouteIcon, type LucideIcon } from "lucide-react";
 import { useAddExpense } from "@/components/AddExpense";
 import { PageHeader } from "@/components/AppShell";
-import { ExpenseRow } from "@/components/ExpenseRow";
+import { HomeGauge } from "@/components/HomeGauge";
 import { NoVehicle } from "@/components/NoVehicle";
-import { ReminderItem } from "@/components/ReminderItem";
-import { useDashboard } from "@/data/selectors";
+import { STATUS_META } from "@/components/ReminderItem";
+import { useDashboard, type Dashboard } from "@/data/selectors";
+import type { Expense, ExpenseCategory } from "@/data/types";
 import { CATEGORIES } from "@/lib/categories";
-import { formatKm, formatKmPerLiter, formatMoney, formatMoneyWhole } from "@/lib/format";
+import { parseISODate } from "@/lib/dates";
+import { formatKm, formatKmPerLiter, formatMonthShort, formatMoney } from "@/lib/format";
 
 export const Route = createFileRoute("/app/")({
   head: () => ({ meta: [{ title: "Início · ContaCarro" }] }),
@@ -43,81 +46,222 @@ function DashboardPage() {
   if (!dashboard.expenses.length) return <EmptyDashboard name={dashboard.vehicle.nickname} plate={dashboard.vehicle.plate} odometerKm={dashboard.odometerKm} onAdd={() => open()} />;
 
   const variationDown = dashboard.variation30 !== null && dashboard.variation30 < 0;
-  const usefulReminders = dashboard.reminders.filter((reminder) => reminder.status !== "ok").slice(0, 3);
+  const usefulReminders = dashboard.reminders.filter((reminder) => reminder.status !== "ok").slice(0, 2);
   const reminders = usefulReminders.length ? usefulReminders : dashboard.reminders.slice(0, 2);
+
+  const metrics = buildMetrics(dashboard);
 
   return (
     <>
       <PageHeader title="Início" description={`${dashboard.vehicle.nickname} · últimos 30 dias`} hideTitleOnMobile />
       <VehiclePhoto name={dashboard.vehicle.nickname} plate={dashboard.vehicle.plate} odometerKm={dashboard.odometerKm} />
-      <div className="grid gap-6 lg:grid-cols-12 lg:gap-7">
-        <section className="border-y border-line bg-surface px-4 py-5 sm:rounded-xl sm:border lg:col-span-7" aria-labelledby="summary-title">
-          <p id="summary-title" className="text-sm font-medium text-muted">Gastos nos últimos 30 dias</p>
-          <div className="mt-1 flex flex-wrap items-end justify-between gap-3">
-            <p className="num text-[2rem] leading-tight font-bold tracking-[-0.025em]">{formatMoney(dashboard.total30)}</p>
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:gap-6">
+        <section className="flex items-center justify-between gap-3 rounded-2xl bg-night p-5 text-white lg:col-span-7" aria-labelledby="summary-title">
+          <div className="min-w-0">
+            <p id="summary-title" className="text-sm font-medium text-white/80">Gastos nos últimos 30 dias</p>
+            <p className="num mt-1 text-[2rem] leading-tight font-bold tracking-[-0.025em]">{formatMoney(dashboard.total30)}</p>
             {dashboard.variation30 !== null && (
-              <p className={`num flex items-center gap-1 text-sm font-medium ${variationDown ? "text-ok" : "text-danger"}`}>
-                {variationDown ? <ArrowDownRight className="h-4 w-4" /> : <ArrowUpRight className="h-4 w-4" />}
+              <p className="num mt-3 inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-1 text-xs font-bold">
+                {variationDown ? <ArrowDownRight className="h-3.5 w-3.5" /> : <ArrowUpRight className="h-3.5 w-3.5" />}
                 {Math.abs(Math.round(dashboard.variation30))}% vs. período anterior
               </p>
             )}
           </div>
-
-          <div className="mt-5 grid grid-cols-2 border-t border-line">
-            {dashboard.byCategory.map(({ category, total }) => {
-              const meta = CATEGORIES[category];
-              return (
-                <div key={category} className="flex items-center justify-between gap-2 border-b border-line py-3 odd:pr-3 even:border-l even:pl-3">
-                  <span className="flex min-w-0 items-center gap-2 text-sm text-muted">
-                    <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${meta.dot}`} />
-                    <span className="truncate">{meta.label}</span>
-                  </span>
-                  <span className="num shrink-0 text-sm font-bold">{formatMoney(total)}</span>
-                </div>
-              );
-            })}
+          <div className="h-28 w-28 shrink-0 sm:h-32 sm:w-32">
+            <HomeGauge total={dashboard.total30} average={dashboard.averageMonthly} segments={dashboard.byCategory} />
           </div>
         </section>
 
-        <section className="border-y border-line bg-surface sm:rounded-xl sm:border lg:col-span-5" aria-label="Indicadores de utilização">
-          <div className="grid grid-cols-2 divide-x divide-y divide-line">
-            <Metric label="Média mensal" value={formatMoneyWhole(dashboard.averageMonthly)} />
-            <Metric label="Odômetro" value={formatKm(dashboard.odometerKm)} />
-            <Metric label="Consumo médio" value={dashboard.kmPerLiter ? formatKmPerLiter(dashboard.kmPerLiter) : "Dados insuficientes"} />
-            <Metric label="Custo por km" value={dashboard.costPerKm30 !== null ? formatMoney(dashboard.costPerKm30) : "Dados insuficientes"} />
-          </div>
-          <Link to="/app/relatorios" className="flex items-center justify-between border-t border-line px-4 py-3 text-sm font-bold text-accent-ink">
-            Ver relatórios <ChevronRight className="h-4 w-4" />
-          </Link>
+        <section className="grid grid-cols-2 gap-3 lg:col-span-5" aria-label="Indicadores de utilização">
+          {metrics.map((metric) => <Metric key={metric.label} {...metric} />)}
+        </section>
+
+        <section className="lg:col-span-7">
+          <SectionHeader title="Timeline do carro" to="/app/historico" action="Ver histórico" />
+          <CarTimeline expenses={dashboard.expenses} />
         </section>
 
         <section className="lg:col-span-5">
           <SectionHeader title="Próximos lembretes" to="/app/lembretes" action="Ver todos" />
           {reminders.length ? (
-            <div className="divide-y divide-line border-y border-line bg-surface sm:rounded-xl sm:border">
-              {reminders.map((reminder) => <ReminderItem key={reminder.id} reminder={reminder} />)}
+            <div className="grid grid-cols-2 gap-3 lg:grid-cols-1">
+              {reminders.map((reminder) => (
+                <Link key={reminder.id} to="/app/lembretes" className="flex min-w-0 items-center gap-2 rounded-xl bg-surface p-3 ring-1 ring-line">
+                  <span className="min-w-0 flex-1">
+                    <span className="block truncate text-sm font-bold">{reminder.title}</span>
+                    <span className={`num block text-xs font-bold ${STATUS_META[reminder.status].chip}`}>{reminder.remainingLabel}</span>
+                  </span>
+                  <ChevronRight className="h-4 w-4 shrink-0 text-muted" />
+                </Link>
+              ))}
             </div>
           ) : (
-            <p className="border-y border-line bg-surface px-4 py-5 text-sm text-muted sm:rounded-xl sm:border">Nenhum lembrete cadastrado.</p>
+            <p className="rounded-xl bg-surface px-4 py-5 text-sm text-muted ring-1 ring-line">Nenhum lembrete cadastrado.</p>
           )}
-        </section>
-
-        <section className="lg:col-span-7">
-          <SectionHeader title="Últimos registros" to="/app/historico" action="Ver histórico" />
-          <ul className="divide-y divide-line border-y border-line bg-surface sm:rounded-xl sm:border">
-            {dashboard.expenses.slice(0, 5).map((expense) => <ExpenseRow key={expense.id} expense={expense} />)}
-          </ul>
         </section>
       </div>
     </>
   );
 }
 
-function Metric({ label, value }: { label: string; value: string }) {
+type Tone = "ok" | "bad" | "muted";
+type MetricData = { icon: LucideIcon; tone: string; label: string; value: string; hint: string; hintTone: Tone };
+const HINT_TONE: Record<Tone, string> = { ok: "text-ok", bad: "text-danger", muted: "text-muted" };
+
+const liters = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 });
+const monthLong = new Intl.DateTimeFormat("pt-BR", { month: "long" });
+
+/** km/l of each full-tank fill: km since the previous fill divided by the liters just put in. */
+function kmPerLiterByFill(expenses: Expense[]) {
+  const fills = expenses
+    .filter((e) => e.category === "fuel" && e.odometerKm && e.liters)
+    .sort((a, b) => (a.odometerKm ?? 0) - (b.odometerKm ?? 0));
+  const result = new Map<string, number>();
+  fills.forEach((fill, index) => {
+    const prev = fills[index - 1];
+    if (!prev || !fill.fullTank) return;
+    const km = (fill.odometerKm ?? 0) - (prev.odometerKm ?? 0);
+    if (km > 0 && fill.liters) result.set(fill.id, km / fill.liters);
+  });
+  return result;
+}
+
+const percentChange = (now: number, before: number) => Math.round(((now - before) / before) * 100);
+
+function buildMetrics(d: Dashboard): MetricData[] {
+  const fills = d.expenses
+    .filter((e) => e.category === "fuel" && e.liters)
+    .sort((a, b) => b.date.localeCompare(a.date) || (b.odometerKm ?? 0) - (a.odometerKm ?? 0));
+  const efficiency = kmPerLiterByFill(d.expenses);
+
+  const cost = d.costPerKm30;
+  const costChange = cost !== null && d.costPerKmPrev30 ? percentChange(cost, d.costPerKmPrev30) : null;
+  const costMetric: MetricData = {
+    icon: Coins, tone: "bg-maintenance/16 text-maintenance-fg", label: "Custo por km",
+    value: cost !== null ? formatMoney(cost) : "Sem dados",
+    hint: costChange === null ? "Gastos ÷ km rodados" : costChange === 0 ? "Igual aos 30 dias antes" : `${costChange < 0 ? "↓" : "↑"} ${Math.abs(costChange)}% vs. 30 dias antes`,
+    hintTone: costChange === null || costChange === 0 ? "muted" : costChange < 0 ? "ok" : "bad",
+  };
+
+  const lastKmL = fills.length ? efficiency.get(fills[0].id) : undefined;
+  const consumption: MetricData = {
+    icon: Leaf, tone: "bg-documents/14 text-documents-fg", label: "Consumo médio",
+    value: d.kmPerLiter ? formatKmPerLiter(d.kmPerLiter) : "Sem dados",
+    hint: lastKmL ? `Último tanque: ${formatKmPerLiter(lastKmL)}` : "Precisa de 2 abastecimentos",
+    hintTone: !lastKmL || !d.kmPerLiter ? "muted" : lastKmL >= d.kmPerLiter ? "ok" : "bad",
+  };
+
+  const driven: MetricData = {
+    icon: RouteIcon, tone: "bg-fuel/12 text-fuel-fg", label: "Rodados em 30 dias",
+    value: d.km30 ? formatKm(d.km30) : "Sem dados",
+    hint: d.km30 ? `≈ ${Math.round(d.km30 / 30)} km por dia` : "Registre o odômetro",
+    hintTone: "muted",
+  };
+
+  const price = (e: Expense) => e.amount / (e.liters ?? 1);
+  const diff = fills.length > 1 ? price(fills[0]) - price(fills[1]) : null;
+  const literPrice: MetricData = {
+    icon: Fuel, tone: "bg-fuel/12 text-fuel-fg", label: "Preço do litro",
+    value: fills.length ? formatMoney(price(fills[0])) : "Sem dados",
+    hint: diff === null ? "No último abastecimento" : Math.abs(diff) < 0.005 ? "Igual ao anterior" : `${diff < 0 ? "↓" : "↑"} ${formatMoney(Math.abs(diff))} vs. anterior`,
+    hintTone: diff === null || Math.abs(diff) < 0.005 ? "muted" : diff < 0 ? "ok" : "bad",
+  };
+
+  return [costMetric, consumption, driven, literPrice];
+}
+
+function Metric({ icon: Icon, tone, label, value, hint, hintTone }: MetricData) {
   return (
-    <div className="min-h-24 p-4">
-      <p className="text-xs font-medium text-muted">{label}</p>
-      <p className="num mt-2 text-lg font-bold">{value}</p>
+    <div className="min-w-0 rounded-2xl bg-surface p-3.5 ring-1 ring-line">
+      <div className="flex items-center gap-2 text-xs font-medium text-muted">
+        <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full ${tone}`}>
+          <Icon className="h-4 w-4" />
+        </span>
+        <span className="truncate">{label}</span>
+      </div>
+      <p className="num mt-2.5 truncate text-xl font-bold">{value}</p>
+      <p className={`num mt-0.5 truncate text-xs font-semibold ${HINT_TONE[hintTone]}`}>{hint}</p>
+    </div>
+  );
+}
+
+type Filter = "all" | ExpenseCategory;
+const FILTERS: { id: Filter; label: string }[] = [
+  { id: "all", label: "Todos" },
+  { id: "fuel", label: "Abastecimentos" },
+  { id: "maintenance", label: "Manutenção" },
+  { id: "documents", label: "Documentos" },
+  { id: "fines", label: "Multas" },
+];
+const TIMELINE_LIMIT = 7;
+
+function CarTimeline({ expenses }: { expenses: Expense[] }) {
+  const [filter, setFilter] = useState<Filter>("all");
+  const efficiency = useMemo(() => kmPerLiterByFill(expenses), [expenses]);
+  const groups = useMemo(() => {
+    const items = [...expenses]
+      .filter((e) => filter === "all" || e.category === filter)
+      .sort((a, b) => b.date.localeCompare(a.date))
+      .slice(0, TIMELINE_LIMIT);
+    const byMonth = new Map<string, Expense[]>();
+    items.forEach((e) => byMonth.set(e.date.slice(0, 7), [...(byMonth.get(e.date.slice(0, 7)) ?? []), e]));
+    return [...byMonth.entries()].map(([key, list]) => ({ key, label: monthLong.format(parseISODate(`${key}-01`)), list }));
+  }, [expenses, filter]);
+
+  return (
+    <div>
+      <div role="group" aria-label="Filtrar por categoria" className="-mx-4 flex gap-2 overflow-x-auto px-4 py-1 [scrollbar-width:none] sm:mx-0 sm:px-0 [&::-webkit-scrollbar]:hidden">
+        {FILTERS.map((f) => (
+          <button
+            key={f.id}
+            type="button"
+            aria-pressed={filter === f.id}
+            onClick={() => setFilter(f.id)}
+            className={`h-10 shrink-0 rounded-full px-4 text-sm font-semibold ${filter === f.id ? "bg-night text-white" : "bg-surface text-ink ring-1 ring-line"}`}
+          >
+            {f.label}
+          </button>
+        ))}
+      </div>
+
+      {groups.length ? (
+        groups.map((group) => (
+          <div key={group.key} className="mt-4">
+            <h3 className="mb-1.5 px-1 text-xs font-bold tracking-wide text-muted uppercase">{group.label}</h3>
+            <ul className="divide-y divide-line overflow-hidden rounded-2xl bg-surface ring-1 ring-line">
+              {group.list.map((expense) => {
+                const meta = CATEGORIES[expense.category];
+                const Icon = meta.icon;
+                const kmL = efficiency.get(expense.id);
+                const sub = expense.liters
+                  ? `${liters.format(expense.liters)} L · ${formatMoney(expense.amount / expense.liters)}/L`
+                  : expense.kind;
+                return (
+                  <li key={expense.id} className="flex items-center gap-3 px-3 py-3">
+                    <span className="w-8 shrink-0 text-center leading-none">
+                      <span className="num block text-base font-bold">{expense.date.slice(8, 10)}</span>
+                      <span className="mt-1 block text-[10px] font-semibold text-muted uppercase">{formatMonthShort(parseISODate(expense.date))}</span>
+                    </span>
+                    <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${meta.soft}`}>
+                      <Icon className="h-5 w-5" />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-[15px] font-bold">{expense.title}</span>
+                      <span className="num block truncate text-xs text-muted">{sub}</span>
+                    </span>
+                    <span className="shrink-0 text-right">
+                      <span className="num block text-[15px] font-bold">{formatMoney(expense.amount)}</span>
+                      {kmL && <span className="num block text-xs font-semibold text-ok">{formatKmPerLiter(kmL)}</span>}
+                    </span>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ))
+      ) : (
+        <p className="mt-4 rounded-2xl bg-surface px-4 py-8 text-center text-sm text-muted ring-1 ring-line">Nenhum registro nessa categoria.</p>
+      )}
     </div>
   );
 }

@@ -1,4 +1,4 @@
-import { ArrowLeft, ChevronRight, QrCode, X } from "lucide-react";
+import { ArrowLeft, Calculator, ChevronRight, MapPin, QrCode, X } from "lucide-react";
 import { createContext, useCallback, useContext, useId, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { actions, useAppState } from "@/data/store";
 import { currentOdometer } from "@/data/selectors";
@@ -137,8 +137,13 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
   const [date, setDate] = useState(toISODate(today()));
   const [liters, setLiters] = useState("");
   const [odometer, setOdometer] = useState("");
+  const [fuelType, setFuelType] = useState(vehicle.fuelType === "Etanol" ? "Etanol" : vehicle.fuelType === "Diesel" ? "Diesel" : "Gasolina comum");
+  const [fullTank, setFullTank] = useState(true);
   const [errors, setErrors] = useState<FormErrors>({});
   const [saving, setSaving] = useState(false);
+  const previewAmount = parseDecimal(amount);
+  const previewLiters = parseDecimal(liters);
+  const pricePerLiter = previewAmount > 0 && previewLiters > 0 ? previewAmount / previewLiters : null;
 
   async function submit(event: FormEvent) {
     event.preventDefault();
@@ -146,11 +151,13 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
     const value = parseDecimal(amount);
     if (!(value > 0)) next.amount = "Informe o valor pago, por exemplo 287,40.";
     const litersValue = liters ? parseDecimal(liters) : undefined;
-    if (isFuel && liters && !(litersValue! > 0)) next.liters = "Use só números, por exemplo 42,5.";
+    if (isFuel && !(litersValue! > 0)) next.liters = "Informe os litros, por exemplo 42,5.";
     const odoValue = odometer ? Number(odometer.replace(/\D/g, "")) : undefined;
+    if (isFuel && odoValue === undefined) next.odometer = "Informe a quilometragem mostrada no painel.";
     if (odoValue !== undefined && odoValue < lastOdometer)
       next.odometer = `O último registro foi ${formatInt(lastOdometer)} km. Confira o painel do carro.`;
     if (!date) next.date = "Escolha a data do gasto.";
+    else if (date > toISODate(today())) next.date = "Use a data de hoje ou uma data anterior.";
     setErrors(next);
     if (Object.keys(next).length) return;
 
@@ -163,7 +170,8 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
         date,
         amount: Math.round(value * 100) / 100,
         ...(isFuel && litersValue ? { liters: litersValue } : {}),
-        ...(odoValue ? { odometerKm: odoValue } : {}),
+        ...(odoValue !== undefined ? { odometerKm: odoValue } : {}),
+        ...(isFuel ? { fuelType, fullTank } : {}),
       });
       showToast(`${formatMoney(value)} salvo em ${meta.label}`);
       onDone();
@@ -222,7 +230,20 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
       )}
 
       {isFuel && (
-        <div className="mt-4 grid grid-cols-2 gap-3">
+        <div className="mt-4 grid grid-cols-2 gap-3 border-y border-line py-4">
+          <label htmlFor={`${id}-fuel-type`} className="col-span-2 text-sm font-semibold">
+            Combustível
+            <select id={`${id}-fuel-type`} value={fuelType} onChange={(e) => setFuelType(e.target.value)} className={`${field} mt-1.5`}>
+              <option>Gasolina comum</option>
+              <option>Gasolina aditivada</option>
+              <option>Gasolina premium</option>
+              <option>Etanol</option>
+              <option>Diesel S10</option>
+              <option>Diesel S500</option>
+              <option>GNV</option>
+              <option>Eletricidade</option>
+            </select>
+          </label>
           <div>
             <label htmlFor={`${id}-liters`} className="text-sm font-semibold">
               Litros
@@ -237,22 +258,33 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
             <input
               id={`${id}-odo`}
               inputMode="numeric"
-              placeholder={lastOdometer ? formatInt(lastOdometer + 300) : "42.860"}
+              placeholder="Ex.: 42.860"
               value={odometer}
               onChange={(e) => setOdometer(e.target.value)}
               className={`${field} num mt-1.5`}
               aria-invalid={!!errors.odometer}
+              aria-describedby={errors.odometer ? `${id}-odometer-err` : undefined}
             />
+            {err("odometer")}
+            {lastOdometer > 0 && <p className="mt-1 text-xs text-muted">Último registro: {formatInt(lastOdometer)} km</p>}
+          </div>
+          <div className="col-span-2 rounded-xl bg-accent/8 px-3.5 py-3 ring-1 ring-accent/15">
+            <span className="flex items-center gap-1.5 text-xs font-semibold text-muted"><Calculator className="h-3.5 w-3.5" /> Preço por litro</span>
+            <strong className="num mt-1 block text-lg">{pricePerLiter ? `${formatMoney(pricePerLiter)}/L` : "—"}</strong>
           </div>
           <p className="col-span-2 -mt-1 text-xs text-muted">Com tanque cheio, litros e km calculam o consumo e o custo por km.</p>
-          <div className="col-span-2">{err("odometer")}</div>
+          <label className="col-span-2 flex cursor-pointer items-center justify-between rounded-xl bg-surface-2 px-3.5 py-3 text-sm font-semibold">
+            Completou o tanque?
+            <input type="checkbox" checked={fullTank} onChange={(e) => setFullTank(e.target.checked)} className="peer sr-only" />
+            <span className="relative h-7 w-12 rounded-full bg-line transition peer-checked:bg-accent after:absolute after:top-1 after:left-1 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:after:translate-x-5" />
+          </label>
         </div>
       )}
 
-      <div className="mt-4 grid grid-cols-[minmax(0,1fr)_9.5rem] gap-3">
+      <div className="mt-4 grid gap-3 sm:grid-cols-[minmax(0,1fr)_9.5rem]">
         <div>
           <label htmlFor={`${id}-title`} className="text-sm font-semibold">
-            Onde ou o quê <span className="font-normal text-muted">(opcional)</span>
+            <span className="flex items-center gap-1.5">{isFuel && <MapPin className="h-4 w-4 text-accent-ink" />}{isFuel ? "Posto de combustível" : "Onde ou o quê"} <span className="font-normal text-muted">(opcional)</span></span>
           </label>
           <input id={`${id}-title`} placeholder={meta.titlePlaceholder} value={title} onChange={(e) => setTitle(e.target.value)} className={`${field} mt-1.5`} />
         </div>

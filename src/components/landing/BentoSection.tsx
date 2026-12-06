@@ -181,15 +181,15 @@ function ScanDemo() {
 
 function Cell({ className, delay, children }: { className: string; delay: number; children: ReactNode }) {
   return (
-    <Reveal className={className} delay={delay}>
-      <div className={card}>{children}</div>
+    <Reveal className={`w-[84%] max-w-[22rem] shrink-0 snap-center md:w-auto md:max-w-none ${className}`} delay={delay}>
+      <div className={`${card} h-full`}>{children}</div>
     </Reveal>
   );
 }
 
 export function BentoSection() {
   return (
-    <section id="recursos" aria-labelledby="bento-title" className="scroll-mt-6 pt-20">
+    <section id="recursos" aria-labelledby="bento-title" className="scroll-mt-6 pt-16 sm:pt-20">
       <Reveal>
         <p className="text-sm font-bold text-[#8eb0ff]">Tudo numa tela só</p>
         <h2 id="bento-title" className="mt-2 max-w-2xl text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl">
@@ -198,7 +198,7 @@ export function BentoSection() {
         <p className="mt-3 text-sm text-slate-400">Dados de exemplo, só para ilustrar.</p>
       </Reveal>
 
-      <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-6">
+      <div className="-mx-4 mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3 [scrollbar-width:none] md:mx-0 md:grid md:snap-none md:grid-cols-2 md:gap-4 md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-6 [&::-webkit-scrollbar]:hidden">
         <Cell className="md:col-span-2 lg:col-span-4" delay={0}>
           <CardHead icon={Fuel} title="Custo por quilômetro, mês a mês" text="Tudo o que o carro gasta dividido pelos km rodados. Veja se está ficando mais barato rodar." />
           <CostChart />

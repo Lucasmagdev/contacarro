@@ -1,21 +1,18 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { BrandLogo } from "@/components/BrandLogo";
+import { PhoneVideo } from "./DemoVideo";
 import { Reveal } from "./Reveal";
 
-/** Banner largo com foto escura e chamada final, como o "Save up to 30%" da referência. */
+/** Banner largo com o app à direita e a chamada final. */
 export function FinalCta() {
   return (
-    <section aria-labelledby="cta-title" className="pt-24">
+    <section aria-labelledby="cta-title" className="pt-16 sm:pt-24">
       <Reveal>
         <div className="relative overflow-hidden rounded-[2rem] bg-[#071426] px-6 py-14 ring-1 ring-white/15 sm:px-12 sm:py-20">
-          <img
-            src="/brand/photos/landing-crossover.webp"
-            alt=""
-            loading="lazy"
-            className="absolute inset-0 h-full w-full object-cover object-[85%_center] opacity-70"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#071426] via-[#071426]/80 to-[#071426]/10" aria-hidden="true" />
+          <div className="pointer-events-none absolute -top-10 right-6 hidden w-60 lg:block" aria-hidden="true">
+            <PhoneVideo name="t09" alt="" className="max-w-none" />
+          </div>
           <div className="relative max-w-xl">
             <p className="text-sm font-bold text-[#8eb0ff]">Grátis para começar</p>
             <h2 id="cta-title" className="mt-2 text-3xl leading-[1.08] font-extrabold tracking-[-0.03em] text-balance sm:text-5xl">
@@ -40,7 +37,7 @@ const linkClass = "text-sm text-slate-300 hover:text-white";
 
 export function LandingFooter() {
   return (
-    <footer className="mt-20 rounded-[2rem] bg-[#071426] px-6 py-10 ring-1 ring-white/10 sm:px-10">
+    <footer className="mt-12 sm:mt-20 rounded-[2rem] bg-[#071426] px-6 py-10 ring-1 ring-white/10 sm:px-10">
       <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <BrandLogo onDark className="h-9 w-auto" />

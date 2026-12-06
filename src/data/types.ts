@@ -27,6 +27,8 @@ export type Expense = {
   /** Fuel entries only: odometer at the pump and liters (full tank). */
   odometerKm?: number;
   liters?: number;
+  fuelType?: string;
+  fullTank?: boolean;
 };
 
 export type ReminderKind = "service" | "insurance" | "tax" | "tires" | "license";

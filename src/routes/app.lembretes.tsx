@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Plus } from "lucide-react";
+import { FileText, Plus, Wrench } from "lucide-react";
 import { useState, type FormEvent } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { NoVehicle } from "@/components/NoVehicle";
@@ -25,9 +25,27 @@ const KIND_OPTIONS: { value: ReminderKind; label: string }[] = [
   { value: "license", label: "Documento" },
 ];
 
+type ReminderPreset = {
+  title: string;
+  kind: ReminderKind;
+  dueType: DueType;
+  interval: number;
+  firstIn: number;
+};
+
+const PRESETS: ReminderPreset[] = [
+  { title: "Troca de óleo", kind: "service", dueType: "km", interval: 10000, firstIn: 10000 },
+  { title: "Revisão periódica", kind: "service", dueType: "km", interval: 10000, firstIn: 10000 },
+  { title: "Rodízio dos pneus", kind: "tires", dueType: "km", interval: 10000, firstIn: 10000 },
+  { title: "Renovar o seguro", kind: "insurance", dueType: "date", interval: 365, firstIn: 365 },
+  { title: "Pagar IPVA", kind: "tax", dueType: "date", interval: 365, firstIn: 365 },
+  { title: "Renovar licenciamento", kind: "license", dueType: "date", interval: 365, firstIn: 365 },
+];
+
 function RemindersPage() {
   const dashboard = useDashboard();
   const [editing, setEditing] = useState<Reminder | "new" | null>(null);
+  const [preset, setPreset] = useState<ReminderPreset | undefined>();
   if (!dashboard) {
     return (
       <>
@@ -44,9 +62,10 @@ function RemindersPage() {
         <ReminderForm
           key={editing === "new" ? "new" : editing.id}
           reminder={editing === "new" ? undefined : editing}
+          preset={editing === "new" ? preset : undefined}
           odometerKm={odometerKm}
-          onCancel={() => setEditing(null)}
-          onSaved={() => setEditing(null)}
+          onCancel={() => { setEditing(null); setPreset(undefined); }}
+          onSaved={() => { setEditing(null); setPreset(undefined); }}
         />
       </>
     );
@@ -56,12 +75,19 @@ function RemindersPage() {
       <PageHeader title="Lembretes" description={`Manutenção e documentos de ${vehicle.nickname}, por km ou por data`}>
         <button
           type="button"
-          onClick={() => setEditing("new")}
+          onClick={() => { setPreset(undefined); setEditing("new"); }}
           className="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-bold text-white hover:brightness-105"
         >
           <Plus className="h-4 w-4" /> Novo lembrete
         </button>
       </PageHeader>
+      <ReminderSuggestions
+        reminders={reminders}
+        onConfigure={(nextPreset) => {
+          setPreset(nextPreset);
+          setEditing("new");
+        }}
+      />
       {reminders.length ? (
         <div className="grid grid-cols-1 gap-7 lg:grid-cols-3 lg:gap-5 [&>*]:min-w-0">
           {ORDER.map((status) => {
@@ -91,18 +117,46 @@ function RemindersPage() {
   );
 }
 
+function ReminderSuggestions({ reminders, onConfigure }: { reminders: Reminder[]; onConfigure: (preset: ReminderPreset) => void }) {
+  const available = PRESETS.filter((preset) => !reminders.some((reminder) => reminder.title.toLocaleLowerCase() === preset.title.toLocaleLowerCase()));
+  if (!available.length) return null;
+  return (
+    <section className="mb-7" aria-labelledby="suggestions-title">
+      <h2 id="suggestions-title" className="text-base font-bold">Lembretes úteis para todo motorista</h2>
+      <p className="mt-1 text-sm text-muted">Escolha um modelo e ajuste a data ou quilometragem.</p>
+      <div className="mt-3 grid divide-y divide-line border-y border-line bg-surface sm:grid-cols-2 sm:gap-2 sm:divide-y-0 sm:border-0 sm:bg-transparent lg:grid-cols-3">
+        {available.map((preset) => {
+          const Icon = preset.dueType === "km" ? Wrench : FileText;
+          return (
+            <button key={preset.title} type="button" onClick={() => onConfigure(preset)} className="flex items-center gap-3 py-3.5 text-left sm:rounded-xl sm:border sm:border-line sm:bg-surface sm:px-4 sm:hover:bg-surface-2">
+              <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${preset.dueType === "km" ? "bg-maintenance/16 text-maintenance-fg" : "bg-documents/14 text-documents-fg"}`}>
+                <Icon className="h-5 w-5" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm font-bold">{preset.title}</span>
+                <span className="mt-0.5 block text-xs text-muted">Por {preset.dueType === "km" ? "quilometragem" : "data"}</span>
+              </span>
+              <span className="text-xs font-bold text-accent-ink">Configurar</span>
+            </button>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
+
 type DueType = "km" | "date";
 type Errors = Partial<Record<"title" | "target" | "interval", string>>;
 
-function ReminderForm({ reminder, odometerKm, onCancel, onSaved }: { reminder?: Reminder; odometerKm: number; onCancel: () => void; onSaved: () => void }) {
-  const initialType: DueType = reminder?.due.type ?? "km";
-  const [title, setTitle] = useState(reminder?.title ?? "");
-  const [kind, setKind] = useState<ReminderKind>(reminder?.kind ?? "service");
+function ReminderForm({ reminder, preset, odometerKm, onCancel, onSaved }: { reminder?: Reminder; preset?: ReminderPreset; odometerKm: number; onCancel: () => void; onSaved: () => void }) {
+  const initialType: DueType = reminder?.due.type ?? preset?.dueType ?? "km";
+  const [title, setTitle] = useState(reminder?.title ?? preset?.title ?? "");
+  const [kind, setKind] = useState<ReminderKind>(reminder?.kind ?? preset?.kind ?? "service");
   const [dueType, setDueType] = useState<DueType>(initialType);
-  const [targetKm, setTargetKm] = useState(reminder?.due.type === "km" ? reminder.due.targetKm : Math.ceil((odometerKm + 5000) / 1000) * 1000);
-  const [intervalKm, setIntervalKm] = useState(reminder?.due.type === "km" ? reminder.due.intervalKm : 10000);
-  const [date, setDate] = useState(reminder?.due.type === "date" ? reminder.due.date : toISODate(addDays(today(), 30)));
-  const [intervalDays, setIntervalDays] = useState(reminder?.due.type === "date" ? reminder.due.intervalDays : 365);
+  const [targetKm, setTargetKm] = useState(reminder?.due.type === "km" ? reminder.due.targetKm : Math.ceil((odometerKm + (preset?.dueType === "km" ? preset.firstIn : 5000)) / 1000) * 1000);
+  const [intervalKm, setIntervalKm] = useState(reminder?.due.type === "km" ? reminder.due.intervalKm : preset?.dueType === "km" ? preset.interval : 10000);
+  const [date, setDate] = useState(reminder?.due.type === "date" ? reminder.due.date : toISODate(addDays(today(), preset?.dueType === "date" ? preset.firstIn : 30)));
+  const [intervalDays, setIntervalDays] = useState(reminder?.due.type === "date" ? reminder.due.intervalDays : preset?.dueType === "date" ? preset.interval : 365);
   const [errors, setErrors] = useState<Errors>({});
   const [saving, setSaving] = useState(false);
 

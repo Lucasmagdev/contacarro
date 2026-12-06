@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
-  appId: "br.com.contacarro.app",
+  appId: "com.contacarro.app",
   appName: "ContaCarro",
   webDir: ".output/public",
   server: {

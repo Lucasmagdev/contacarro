@@ -1,4 +1,5 @@
 import { BellRing, CarFront, Gauge } from "lucide-react";
+import { PhoneVideo } from "./DemoVideo";
 import { Reveal } from "./Reveal";
 
 const POINTS = [
@@ -7,19 +8,14 @@ const POINTS = [
   { icon: CarFront, title: "Mais de um carro na conta", text: "Cadastre todos e alterne com um toque. Cada um com seus gastos." },
 ];
 
-/** "Sobre": foto à esquerda, texto e três benefícios à direita. */
+/** "Sobre": gravação do app à esquerda, texto e três benefícios à direita. */
 export function AboutSection() {
   return (
-    <section aria-labelledby="about-title" className="grid items-center gap-8 pt-24 lg:grid-cols-[minmax(0,.95fr)_minmax(0,1.05fr)] lg:gap-14">
-      <Reveal>
+    <section id="sobre" aria-labelledby="about-title" className="grid items-center gap-8 pt-16 sm:pt-24 lg:grid-cols-[minmax(0,.95fr)_minmax(0,1.05fr)] lg:gap-14">
+      <Reveal className="hidden lg:block">
         <div className="relative">
           <div className="pointer-events-none absolute -bottom-6 -left-6 h-40 w-40 rounded-full bg-accent/40 blur-[70px]" aria-hidden="true" />
-          <img
-            src="/brand/photos/app-veiculo.webp"
-            alt="SUV azul estacionado em uma garagem"
-            loading="lazy"
-            className="relative aspect-[4/3] w-full rounded-[2rem] object-cover object-[72%_center] ring-1 ring-white/10"
-          />
+          <PhoneVideo name="t09" alt="Gravação do app: Início, Histórico, Relatórios e Lembretes passando em sequência." className="relative max-w-[16rem] sm:max-w-[19rem]" />
         </div>
       </Reveal>
       <Reveal delay={100}>
