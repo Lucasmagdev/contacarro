@@ -239,6 +239,10 @@ button:disabled {
 }
 
 /* Bottom sheet on phones, centered dialog from sm up */
+html:has(dialog.add-expense-sheet[open]) {
+  overflow: hidden;
+}
+
 dialog.sheet {
   margin: auto auto 0;
   width: 100%;

@@ -35,20 +35,20 @@ export function AddExpenseProvider({ children }: { children: ReactNode }) {
       {children}
       <dialog
         ref={dialog}
-        className="sheet"
+        className={category ? "sheet add-expense-sheet overflow-clip" : "sheet add-expense-sheet"}
         aria-labelledby="add-expense-title"
         onClick={(event) => {
           if (event.target === event.currentTarget) close();
         }}
       >
-        <div className="px-5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-6 sm:pt-5">
-          <div className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-line sm:hidden" aria-hidden="true" />
-          {category ? (
-            <ExpenseForm key={`${session}-${category}`} category={category} onBack={() => setCategory(null)} onDone={close} />
-          ) : (
+        {category ? (
+          <ExpenseForm key={`${session}-${category}`} category={category} onBack={() => setCategory(null)} onDone={close} />
+        ) : (
+          <div className="px-5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-6 sm:pt-5">
+            <div className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-line sm:hidden" aria-hidden="true" />
             <CategoryPicker onPick={setCategory} onClose={close} />
-          )}
-        </div>
+          </div>
+        )}
       </dialog>
     </AddExpenseContext.Provider>
   );
@@ -198,122 +198,129 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
     ) : null;
 
   return (
-    <form onSubmit={submit} noValidate>
-      <SheetHeader title={meta.label} onBack={onBack} onClose={onDone} />
-
-      <label htmlFor={`${id}-amount`} className="text-sm font-semibold">
-        Valor pago
-      </label>
-      <div className="relative mt-1.5">
-        <span className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-xl font-bold text-muted">R$</span>
-        <input
-          id={`${id}-amount`}
-          inputMode="decimal"
-          autoComplete="off"
-          autoFocus
-          placeholder="0,00"
-          value={amount}
-          onChange={(e) => setAmount(e.target.value)}
-          onBlur={() => validateNumericField("amount")}
-          aria-invalid={!!errors.amount}
-          aria-describedby={errors.amount ? `${id}-amount-err` : undefined}
-          className={`${fieldBase} num py-4 pl-14 text-2xl font-extrabold`}
-        />
+    <form onSubmit={submit} noValidate className="flex max-h-[inherit] flex-col">
+      <div className="shrink-0 px-5 pt-3 sm:px-6 sm:pt-5">
+        <div className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-line sm:hidden" aria-hidden="true" />
+        <SheetHeader title={meta.label} onBack={onBack} onClose={onDone} />
       </div>
-      {err("amount")}
 
-      {meta.kinds.length > 1 && (
-        <fieldset className="mt-4">
-          <legend className="text-sm font-semibold">Tipo</legend>
-          <div className="mt-1.5 flex flex-wrap gap-2">
-            {meta.kinds.map((k) => (
-              <label key={k} className="cursor-pointer">
-                <input type="radio" name={`${id}-kind`} value={k} checked={kind === k} onChange={() => setKind(k)} className="peer sr-only" />
-                <span className="inline-block rounded-full px-3.5 py-2 text-sm font-semibold ring-1 ring-line transition peer-checked:bg-night peer-checked:text-white peer-checked:ring-night peer-focus-visible:outline-2 peer-focus-visible:outline-accent">
-                  {k}
-                </span>
+      <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-3 sm:px-6">
+        <label htmlFor={`${id}-amount`} className="text-sm font-semibold">
+          Valor pago
+        </label>
+        <div className="relative mt-1.5">
+          <span className="pointer-events-none absolute top-1/2 left-4 -translate-y-1/2 text-xl font-bold text-muted">R$</span>
+          <input
+            id={`${id}-amount`}
+            inputMode="decimal"
+            autoComplete="off"
+            autoFocus
+            placeholder="0,00"
+            value={amount}
+            onChange={(e) => setAmount(e.target.value)}
+            onBlur={() => validateNumericField("amount")}
+            aria-invalid={!!errors.amount}
+            aria-describedby={errors.amount ? `${id}-amount-err` : undefined}
+            className={`${fieldBase} num py-4 pl-14 text-2xl font-extrabold`}
+          />
+        </div>
+        {err("amount")}
+
+        {meta.kinds.length > 1 && (
+          <fieldset className="mt-4">
+            <legend className="text-sm font-semibold">Tipo</legend>
+            <div className="mt-1.5 flex flex-wrap gap-2">
+              {meta.kinds.map((k) => (
+                <label key={k} className="cursor-pointer">
+                  <input type="radio" name={`${id}-kind`} value={k} checked={kind === k} onChange={() => setKind(k)} className="peer sr-only" />
+                  <span className="inline-block rounded-full px-3.5 py-2 text-sm font-semibold ring-1 ring-line transition peer-checked:bg-night peer-checked:text-white peer-checked:ring-night peer-focus-visible:outline-2 peer-focus-visible:outline-accent">
+                    {k}
+                  </span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        )}
+
+        {isFuel && (
+          <div className="mt-4 grid grid-cols-2 gap-3 border-y border-line py-4">
+            <label htmlFor={`${id}-fuel-type`} className="col-span-2 text-sm font-semibold">
+              Combustível
+              <select id={`${id}-fuel-type`} value={fuelType} onChange={(e) => setFuelType(e.target.value)} className={`${field} mt-1.5`}>
+                <option>Gasolina comum</option>
+                <option>Gasolina aditivada</option>
+                <option>Gasolina premium</option>
+                <option>Etanol</option>
+                <option>Diesel S10</option>
+                <option>Diesel S500</option>
+                <option>GNV</option>
+                <option>Eletricidade</option>
+              </select>
+            </label>
+            <div>
+              <label htmlFor={`${id}-liters`} className="text-sm font-semibold">
+                Litros
               </label>
-            ))}
-          </div>
-        </fieldset>
-      )}
-
-      {isFuel && (
-        <div className="mt-4 grid grid-cols-2 gap-3 border-y border-line py-4">
-          <label htmlFor={`${id}-fuel-type`} className="col-span-2 text-sm font-semibold">
-            Combustível
-            <select id={`${id}-fuel-type`} value={fuelType} onChange={(e) => setFuelType(e.target.value)} className={`${field} mt-1.5`}>
-              <option>Gasolina comum</option>
-              <option>Gasolina aditivada</option>
-              <option>Gasolina premium</option>
-              <option>Etanol</option>
-              <option>Diesel S10</option>
-              <option>Diesel S500</option>
-              <option>GNV</option>
-              <option>Eletricidade</option>
-            </select>
-          </label>
-          <div>
-            <label htmlFor={`${id}-liters`} className="text-sm font-semibold">
-              Litros
+              <input id={`${id}-liters`} inputMode="decimal" placeholder="42,5" value={liters} onChange={(e) => setLiters(e.target.value)} onBlur={() => validateNumericField("liters")} className={`${field} num mt-1.5`} aria-invalid={!!errors.liters} aria-describedby={errors.liters ? `${id}-liters-err` : undefined} />
+              {err("liters")}
+            </div>
+            <div>
+              <label htmlFor={`${id}-odo`} className="text-sm font-semibold">
+                Km no painel
+              </label>
+              <input
+                id={`${id}-odo`}
+                inputMode="numeric"
+                placeholder="Ex.: 42.860"
+                value={odometer}
+                onChange={(e) => setOdometer(e.target.value)}
+                onBlur={() => validateNumericField("odometer")}
+                className={`${field} num mt-1.5`}
+                aria-invalid={!!errors.odometer}
+                aria-describedby={errors.odometer ? `${id}-odometer-err` : lastOdometer > 0 ? `${id}-odometer-hint` : undefined}
+              />
+              {err("odometer")}
+              {!errors.odometer && lastOdometer > 0 && (
+                <p id={`${id}-odometer-hint`} className="mt-1 text-xs text-muted">
+                  Último registro: {formatInt(lastOdometer)} km
+                </p>
+              )}
+            </div>
+            <div className="col-span-2 rounded-xl bg-accent/8 px-3.5 py-3 ring-1 ring-accent/15">
+              <span className="flex items-center gap-1.5 text-xs font-semibold text-muted"><Calculator className="h-3.5 w-3.5" /> Preço por litro</span>
+              <strong className="num mt-1 block text-lg">{pricePerLiter ? `${formatMoney(pricePerLiter)}/L` : "—"}</strong>
+            </div>
+            <p className="col-span-2 -mt-1 text-xs text-muted">Com tanque cheio, litros e km calculam o consumo e o custo por km.</p>
+            <label className="col-span-2 flex cursor-pointer items-center justify-between rounded-xl bg-surface-2 px-3.5 py-3 text-sm font-semibold">
+              Completou o tanque?
+              <input type="checkbox" checked={fullTank} onChange={(e) => setFullTank(e.target.checked)} className="peer sr-only" />
+              <span className="relative h-7 w-12 rounded-full bg-line transition peer-checked:bg-accent after:absolute after:top-1 after:left-1 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:after:translate-x-5" />
             </label>
-            <input id={`${id}-liters`} inputMode="decimal" placeholder="42,5" value={liters} onChange={(e) => setLiters(e.target.value)} onBlur={() => validateNumericField("liters")} className={`${field} num mt-1.5`} aria-invalid={!!errors.liters} aria-describedby={errors.liters ? `${id}-liters-err` : undefined} />
-            {err("liters")}
+          </div>
+        )}
+
+        <div className="mt-4 grid gap-3 sm:grid-cols-[minmax(0,1fr)_9.5rem]">
+          <div>
+            <label htmlFor={`${id}-title`} className="text-sm font-semibold">
+              <span className="flex items-center gap-1.5">{isFuel && <MapPin className="h-4 w-4 text-accent-ink" />}{isFuel ? "Posto de combustível" : "Onde ou o quê"} <span className="font-normal text-muted">(opcional)</span></span>
+            </label>
+            <input id={`${id}-title`} placeholder={meta.titlePlaceholder} value={title} onChange={(e) => setTitle(e.target.value)} className={`${field} mt-1.5`} />
           </div>
           <div>
-            <label htmlFor={`${id}-odo`} className="text-sm font-semibold">
-              Km no painel
+            <label htmlFor={`${id}-date`} className="text-sm font-semibold">
+              Data
             </label>
-            <input
-              id={`${id}-odo`}
-              inputMode="numeric"
-              placeholder="Ex.: 42.860"
-              value={odometer}
-              onChange={(e) => setOdometer(e.target.value)}
-              onBlur={() => validateNumericField("odometer")}
-              className={`${field} num mt-1.5`}
-              aria-invalid={!!errors.odometer}
-              aria-describedby={errors.odometer ? `${id}-odometer-err` : lastOdometer > 0 ? `${id}-odometer-hint` : undefined}
-            />
-            {err("odometer")}
-            {!errors.odometer && lastOdometer > 0 && (
-              <p id={`${id}-odometer-hint`} className="mt-1 text-xs text-muted">
-                Último registro: {formatInt(lastOdometer)} km
-              </p>
-            )}
+            <input id={`${id}-date`} type="date" max={toISODate(today())} value={date} onChange={(e) => setDate(e.target.value)} className={`${field} num mt-1.5 px-3`} />
+            {err("date")}
           </div>
-          <div className="col-span-2 rounded-xl bg-accent/8 px-3.5 py-3 ring-1 ring-accent/15">
-            <span className="flex items-center gap-1.5 text-xs font-semibold text-muted"><Calculator className="h-3.5 w-3.5" /> Preço por litro</span>
-            <strong className="num mt-1 block text-lg">{pricePerLiter ? `${formatMoney(pricePerLiter)}/L` : "—"}</strong>
-          </div>
-          <p className="col-span-2 -mt-1 text-xs text-muted">Com tanque cheio, litros e km calculam o consumo e o custo por km.</p>
-          <label className="col-span-2 flex cursor-pointer items-center justify-between rounded-xl bg-surface-2 px-3.5 py-3 text-sm font-semibold">
-            Completou o tanque?
-            <input type="checkbox" checked={fullTank} onChange={(e) => setFullTank(e.target.checked)} className="peer sr-only" />
-            <span className="relative h-7 w-12 rounded-full bg-line transition peer-checked:bg-accent after:absolute after:top-1 after:left-1 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:after:translate-x-5" />
-          </label>
-        </div>
-      )}
-
-      <div className="mt-4 grid gap-3 sm:grid-cols-[minmax(0,1fr)_9.5rem]">
-        <div>
-          <label htmlFor={`${id}-title`} className="text-sm font-semibold">
-            <span className="flex items-center gap-1.5">{isFuel && <MapPin className="h-4 w-4 text-accent-ink" />}{isFuel ? "Posto de combustível" : "Onde ou o quê"} <span className="font-normal text-muted">(opcional)</span></span>
-          </label>
-          <input id={`${id}-title`} placeholder={meta.titlePlaceholder} value={title} onChange={(e) => setTitle(e.target.value)} className={`${field} mt-1.5`} />
-        </div>
-        <div>
-          <label htmlFor={`${id}-date`} className="text-sm font-semibold">
-            Data
-          </label>
-          <input id={`${id}-date`} type="date" max={toISODate(today())} value={date} onChange={(e) => setDate(e.target.value)} className={`${field} num mt-1.5 px-3`} />
-          {err("date")}
         </div>
       </div>
 
-      <button type="submit" disabled={saving} className="mt-6 w-full rounded-2xl bg-accent px-5 py-4 text-base font-bold text-white transition hover:brightness-110 active:scale-[.99] disabled:opacity-60">
-        {saving ? "Salvando…" : "Salvar gasto"}
-      </button>
+      <div className="shrink-0 px-5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-6">
+        <button type="submit" disabled={saving} className="w-full rounded-2xl bg-accent px-5 py-4 text-base font-bold text-white transition hover:brightness-110 active:scale-[.99] disabled:opacity-60">
+          {saving ? "Salvando…" : "Salvar gasto"}
+        </button>
+      </div>
     </form>
   );
 }
