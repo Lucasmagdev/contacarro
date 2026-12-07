@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { BarChart3, Bell, History, House, Menu, Plus, type LucideIcon } from "lucide-react";
+import { BarChart3, Bell, History, House, Menu, Plus, type AppIcon } from "@/lib/icons";
 import { useMemo, type ReactNode } from "react";
 import { BrandLogo } from "@/components/BrandLogo";
 import { useAddExpense } from "@/components/AddExpense";
@@ -7,7 +7,7 @@ import { VehicleSwitcher } from "@/components/VehicleSwitcher";
 import { buildDashboard } from "@/data/selectors";
 import { useAppState } from "@/data/store";
 
-type NavItem = { to: "/app" | "/app/historico" | "/app/relatorios" | "/app/ajustes"; label: string; icon: LucideIcon; exact?: boolean };
+type NavItem = { to: "/app" | "/app/historico" | "/app/relatorios" | "/app/ajustes"; label: string; icon: AppIcon; exact?: boolean };
 
 export const NAV: NavItem[] = [
   { to: "/app", label: "Início", icon: House, exact: true },

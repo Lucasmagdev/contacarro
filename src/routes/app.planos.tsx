@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Check, ExternalLink, RefreshCw } from "lucide-react";
+import { Check, ExternalLink, RefreshCw } from "@/lib/icons";
 import { useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { useAuth } from "@/data/auth";

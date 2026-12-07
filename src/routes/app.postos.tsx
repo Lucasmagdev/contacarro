@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ExternalLink, Fuel, LocateFixed, MapPin, RefreshCw } from "lucide-react";
+import { ExternalLink, Fuel, LocateFixed, MapPin, RefreshCw } from "@/lib/icons";
 import { useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { findNearbyFuelStations, type FuelStation } from "@/data/stations";

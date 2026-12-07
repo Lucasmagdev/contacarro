@@ -310,3 +310,10 @@ dialog.sheet[open] {
     scroll-behavior: smooth;
   }
 }
+
+@keyframes landing-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}

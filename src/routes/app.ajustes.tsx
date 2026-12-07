@@ -1,5 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { Car, CarFront, ChevronRight, CreditCard, LogOut, MapPin, Moon, Sun, UserRound } from "lucide-react";
+import { Car, CarFront, ChevronRight, CreditCard, LogOut, MapPin, Moon, Sun, UserRound } from "@/lib/icons";
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { authActions, useAuth } from "@/data/auth";

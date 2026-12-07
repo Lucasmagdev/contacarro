@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/lib/icons";
 import { BrandLogo } from "@/components/BrandLogo";
 import { PhoneVideo } from "./DemoVideo";
 import { Reveal } from "./Reveal";
@@ -7,7 +7,7 @@ import { Reveal } from "./Reveal";
 /** Banner largo com o app à direita e a chamada final. */
 export function FinalCta() {
   return (
-    <section aria-labelledby="cta-title" className="pt-16 sm:pt-24">
+    <section aria-labelledby="cta-title" className="pt-10 sm:pt-24">
       <Reveal>
         <div className="relative overflow-hidden rounded-[2rem] bg-[#071426] px-6 py-14 ring-1 ring-white/15 sm:px-12 sm:py-20">
           <div className="pointer-events-none absolute -top-10 right-6 hidden w-60 lg:block" aria-hidden="true">
@@ -37,7 +37,7 @@ const linkClass = "text-sm text-slate-300 hover:text-white";
 
 export function LandingFooter() {
   return (
-    <footer className="mt-12 sm:mt-20 rounded-[2rem] bg-[#071426] px-6 py-10 ring-1 ring-white/10 sm:px-10">
+    <footer className="mt-8 sm:mt-20 rounded-[2rem] bg-[#071426] px-6 py-10 ring-1 ring-white/10 sm:px-10">
       <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <BrandLogo onDark className="h-9 w-auto" />

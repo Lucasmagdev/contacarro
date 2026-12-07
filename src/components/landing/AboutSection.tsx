@@ -1,4 +1,4 @@
-import { BellRing, CarFront, Gauge } from "lucide-react";
+import { BellRing, CarFront, Gauge } from "@/lib/icons";
 import { PhoneVideo } from "./DemoVideo";
 import { Reveal } from "./Reveal";
 
@@ -11,7 +11,7 @@ const POINTS = [
 /** "Sobre": gravação do app à esquerda, texto e três benefícios à direita. */
 export function AboutSection() {
   return (
-    <section id="sobre" aria-labelledby="about-title" className="grid items-center gap-8 pt-16 sm:pt-24 lg:grid-cols-[minmax(0,.95fr)_minmax(0,1.05fr)] lg:gap-14">
+    <section id="sobre" aria-labelledby="about-title" className="grid items-center gap-8 pt-10 sm:pt-24 lg:grid-cols-[minmax(0,.95fr)_minmax(0,1.05fr)] lg:gap-14">
       <Reveal className="hidden lg:block">
         <div className="relative">
           <div className="pointer-events-none absolute -bottom-6 -left-6 h-40 w-40 rounded-full bg-accent/40 blur-[70px]" aria-hidden="true" />

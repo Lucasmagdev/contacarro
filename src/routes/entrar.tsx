@@ -1,5 +1,5 @@
 import { Link, Navigate, createFileRoute } from "@tanstack/react-router";
-import { ArrowLeft, CheckCircle2, Mail } from "lucide-react";
+import { ArrowLeft, CheckCircle2, Mail } from "@/lib/icons";
 import { useEffect, useState, type FormEvent } from "react";
 import { BrandLogo } from "@/components/BrandLogo";
 import { authActions, recallEmail, useAuth } from "@/data/auth";

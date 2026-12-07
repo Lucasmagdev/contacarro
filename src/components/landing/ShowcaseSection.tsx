@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { Check } from "@/lib/icons";
 import { PhoneVideo, WideVideo } from "./DemoVideo";
 import { Reveal } from "./Reveal";
 
@@ -60,7 +60,7 @@ function Row({ reverse = false, phone, children }: { reverse?: boolean; phone: R
 /** O app funcionando: gravações de tela com uma explicação curta ao lado. */
 export function ShowcaseSection() {
   return (
-    <section id="demo" aria-labelledby="demo-title" className="scroll-mt-20 pt-16 sm:pt-24">
+    <section id="demo" aria-labelledby="demo-title" className="scroll-mt-20 pt-10 sm:pt-24">
       <Reveal>
         <p className="text-sm font-bold text-[#8eb0ff]">O app por dentro</p>
         <h2 id="demo-title" className="mt-2 max-w-2xl text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl">

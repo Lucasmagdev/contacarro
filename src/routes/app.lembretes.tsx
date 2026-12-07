@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { FileText, Plus, Wrench } from "lucide-react";
+import { FileText, Plus, Wrench } from "@/lib/icons";
 import { useState, type FormEvent } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { NoVehicle } from "@/components/NoVehicle";

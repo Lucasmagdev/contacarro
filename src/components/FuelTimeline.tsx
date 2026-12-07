@@ -1,4 +1,4 @@
-import { Fuel } from "lucide-react";
+import { Fuel } from "@/lib/icons";
 import type { Expense } from "@/data/types";
 import { formatDayMonth, formatKm, formatMoney } from "@/lib/format";
 

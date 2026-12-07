@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Check, ChevronDown, Plus } from "lucide-react";
+import { Check, ChevronDown, Plus } from "@/lib/icons";
 import { useEffect, useRef, useState } from "react";
 import { actions, useAppState } from "@/data/store";
 import { currentOdometer } from "@/data/selectors";

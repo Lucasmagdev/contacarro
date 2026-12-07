@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
-import { CarFront, FileText, Fuel, Plus, Wrench, type LucideIcon } from "lucide-react";
+import { CarFront, FileText, Fuel, Plus, Wrench, type AppIcon } from "@/lib/icons";
 
-const DEMO_EVENTS: { icon: LucideIcon; iconClass: string; when: string; title: string; detail: string }[] = [
+const DEMO_EVENTS: { icon: AppIcon; iconClass: string; when: string; title: string; detail: string }[] = [
   { icon: Fuel, iconClass: "bg-fuel/12 text-fuel-fg", when: "Hoje", title: "Abastecimento", detail: "R$ 238,40 · 42,5 L" },
   { icon: Wrench, iconClass: "bg-maintenance/16 text-maintenance-fg", when: "Em 2.500 km", title: "Troca de óleo", detail: "Lembrete automático" },
   { icon: FileText, iconClass: "bg-documents/14 text-documents-fg", when: "18 de jan.", title: "Licenciamento", detail: "Vencimento organizado" },

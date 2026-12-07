@@ -1,10 +1,10 @@
-import { AlertTriangle, BellRing, CarFront, Check, FileText, Fuel, QrCode, type LucideIcon } from "lucide-react";
+import { AlertTriangle, BellRing, CarFront, Check, FileText, Fuel, QrCode, type AppIcon } from "@/lib/icons";
 import type { ReactNode } from "react";
 import { Reveal, useInView } from "./Reveal";
 
 const card = "relative h-full overflow-hidden rounded-3xl bg-white/[0.045] p-5 ring-1 ring-white/10 sm:p-6";
 
-function CardHead({ icon: Icon, title, text, badge }: { icon: LucideIcon; title: string; text: string; badge?: string }) {
+function CardHead({ icon: Icon, title, text, badge }: { icon: AppIcon; title: string; text: string; badge?: string }) {
   return (
     <div>
       <div className="flex items-center gap-2.5">
@@ -189,7 +189,7 @@ function Cell({ className, delay, children }: { className: string; delay: number
 
 export function BentoSection() {
   return (
-    <section id="recursos" aria-labelledby="bento-title" className="scroll-mt-20 pt-16 sm:pt-20">
+    <section id="recursos" aria-labelledby="bento-title" className="scroll-mt-20 pt-10 sm:pt-20">
       <Reveal>
         <p className="text-sm font-bold text-[#8eb0ff]">Tudo numa tela só</p>
         <h2 id="bento-title" className="mt-2 max-w-2xl text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl">

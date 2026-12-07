@@ -1,8 +1,8 @@
-import { CircleDot, FileText, Landmark, Pencil, ShieldCheck, Wrench, type LucideIcon } from "lucide-react";
+import { CircleDot, FileText, Landmark, Pencil, ShieldCheck, Wrench, type AppIcon } from "@/lib/icons";
 import type { ReminderStatus, ReminderView } from "@/data/selectors";
 import type { ReminderKind } from "@/data/types";
 
-const KIND_ICON: Record<ReminderKind, LucideIcon> = {
+const KIND_ICON: Record<ReminderKind, AppIcon> = {
   service: Wrench,
   tires: CircleDot,
   insurance: ShieldCheck,

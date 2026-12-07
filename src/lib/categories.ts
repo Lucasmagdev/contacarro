@@ -1,4 +1,4 @@
-import { CircleParking, FileText, Fuel, Wrench, type LucideIcon } from "lucide-react";
+import { CircleParking, FileText, Fuel, Wrench, type AppIcon } from "@/lib/icons";
 import type { ExpenseCategory } from "@/data/types";
 
 export const CATEGORY_ORDER: ExpenseCategory[] = ["fuel", "maintenance", "documents", "fines"];
@@ -7,7 +7,7 @@ type CategoryMeta = {
   label: string;
   /** What falls in the group, shown as helper text. */
   hint: string;
-  icon: LucideIcon;
+  icon: AppIcon;
   /** CSS variable of the brand fill, for SVG strokes and bars. */
   fill: string;
   /** Full Tailwind class strings (kept literal so Tailwind can see them). */

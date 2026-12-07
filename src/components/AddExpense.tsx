@@ -1,4 +1,4 @@
-import { ArrowLeft, Calculator, ChevronRight, MapPin, QrCode, X } from "lucide-react";
+import { ArrowLeft, Calculator, ChevronRight, MapPin, QrCode, X } from "@/lib/icons";
 import { createContext, useCallback, useContext, useId, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { actions, useAppState } from "@/data/store";
 import { currentOdometer } from "@/data/selectors";

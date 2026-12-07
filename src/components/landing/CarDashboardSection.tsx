@@ -46,7 +46,7 @@ export function CarDashboardSection() {
   const [ref, active] = useInView<HTMLDivElement>(0.3);
   const total = useCountUp(STORY_TOTAL, active, 1800, 1500);
   return (
-    <section id="painel" aria-labelledby="painel-title" className="pt-16 sm:pt-24">
+    <section id="painel" aria-labelledby="painel-title" className="pt-10 sm:pt-24">
       <Reveal className="mx-auto max-w-2xl text-center">
         <p className="text-sm font-bold text-[#8eb0ff]">Seu carro, seu painel</p>
         <h2 id="painel-title" className="mt-2 text-3xl leading-[1.08] font-extrabold tracking-[-0.03em] text-balance sm:text-5xl">
@@ -55,7 +55,7 @@ export function CarDashboardSection() {
         <p className="mt-4 text-base leading-7 text-slate-300">Combustível, manutenção, documentos e multas somados sozinhos, com o custo real por quilômetro.</p>
       </Reveal>
 
-      <div ref={ref} className="mt-10">
+      <div ref={ref} className="mt-6 sm:mt-10">
         <div className="relative -mx-4 overflow-hidden bg-[#06101c] sm:mx-0 sm:rounded-[2rem] sm:ring-1 sm:ring-white/10">
           <div className="relative aspect-[5/4] sm:aspect-[16/9]">
             <img

@@ -1,6 +1,6 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
-import { ArrowDownRight, ArrowUpRight, ChevronRight, Coins, Fuel, Gauge, Leaf, Plus, Route as RouteIcon, type LucideIcon } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, ChevronRight, Coins, Fuel, Gauge, Leaf, Plus, Route as RouteIcon, type AppIcon } from "@/lib/icons";
 import { useAddExpense } from "@/components/AddExpense";
 import { PageHeader } from "@/components/AppShell";
 import { HomeGauge } from "@/components/HomeGauge";
@@ -105,7 +105,7 @@ function DashboardPage() {
 }
 
 type Tone = "ok" | "bad" | "muted";
-type MetricData = { icon: LucideIcon; tone: string; label: string; value: string; hint: string; hintTone: Tone };
+type MetricData = { icon: AppIcon; tone: string; label: string; value: string; hint: string; hintTone: Tone };
 const HINT_TONE: Record<Tone, string> = { ok: "text-ok", bad: "text-danger", muted: "text-muted" };
 
 const liters = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 });

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fundos · ContaCarro</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafbfc;color:#182333;font:16px Roboto,Arial,sans-serif}main{max-width:1100px;margin:auto;padding:24px}.preview{position:relative;isolation:isolate;overflow:hidden;background:var(--base);color:var(--ink);border:1px solid #8190a333;border-radius:16px;padding:clamp(24px,5vw,64px)}.art{position:absolute;inset:0;z-index:-1;pointer-events:none;background-color:var(--base)}.art:after{content:"";position:absolute;inset:-3%;background:var(--pattern);background-size:var(--size,auto);mask-image:var(--mask,none)}.moving .art:after{animation:drift 10s ease-in-out infinite alternate}@keyframes drift{to{transform:translate(1.3%,1%)}}@media(prefers-reduced-motion:reduce){.moving .art:after{animation:none}}img{width:145px;height:44px;object-fit:contain;object-position:left}.copy{padding:clamp(40px,7vw,86px) 0 26px;max-width:590px}h1{font-size:clamp(40px,6vw,72px);letter-spacing:-.055em;line-height:1.02;margin:0}h1 span{color:var(--accent)}p{max-width:450px;line-height:1.55}.cta{display:inline-block;background:#1668a9;color:white;font-weight:700;padding:14px 20px;border-radius:10px;text-decoration:none}.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0 12px}h2{font-size:18px;margin:0}label{font-size:14px}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:7px}button{display:flex;align-items:center;gap:9px;min-height:44px;text-align:left;border:1px solid #dce2e9;border-radius:8px;background:white;color:#273549;padding:8px;cursor:pointer;font:inherit;font-size:14px}button[aria-pressed=true]{border-color:#1668a9;box-shadow:inset 0 0 0 1px #1668a9}i{width:26px;height:26px;border-radius:5px;border:1px solid #8190a344;flex:none}@media(max-width:540px){main{padding:12px}.preview{padding:22px}.copy{padding:40px 0 16px}.choices{grid-template-columns:1fr 1fr}}
+</style>
+<main>
+<section class="preview" id="preview"><div class="art" aria-hidden="true"></div>
+<img id="logo" alt="ContaCarro"><div class="copy"><h1>Quanto seu carro <span>gastou</span> este mês?</h1>
+<p>Combustível, manutenção, documentos, multas e pedágios num só painel, com o custo real por quilômetro.</p>
+<a class="cta" href="/entrar?modo=cadastro">Criar conta grátis →</a></div></section>
+<div class="controls"><h2 id="current" aria-live="polite"></h2><label><input id="motion" type="checkbox"> Movimento</label></div>
+<nav class="choices" aria-label="Escolha o fundo"></nav>
+</main>
+<script>
+const options=[
+ ['Papel técnico','#f6f8fb','linear-gradient(#7894ac26 1px,transparent 1px),linear-gradient(90deg,#7894ac26 1px,transparent 1px)','32px 32px'],
+ ['Matriz de pontos','#0d1d33','radial-gradient(#82b8e788 1px,transparent 1.5px)','15px 15px'],
+ ['Horizonte polar','#eff5fa','linear-gradient(175deg,transparent 49%,#c4d8e8 57%,#e4edf5 60%,transparent 78%)'],
+ ['Órbitas','#102338','repeating-radial-gradient(circle at 106% 23%,transparent 0 36px,#92c6f347 37px,transparent 38px 66px)'],
+ ['Dobras de papel','#f8f9fa','linear-gradient(125deg,transparent 58%,#dbe2e8 58.2%,#f4f6f8 68%,transparent 68.2%),linear-gradient(125deg,transparent 72%,#d8e0e6 72.2%,transparent 86%)'],
+ ['Azul cobalto','#123b86','radial-gradient(ellipse at 90% 35%,#326ad2,transparent 65%)'],
+ ['Vidro canelado','#edf4f4','repeating-linear-gradient(90deg,#90b2b633 0px,transparent 3px,#ffffff99 8px,transparent 12px)','auto','linear-gradient(90deg,transparent,#000 90%)'],
+ ['Feixe de luz','#101a28','linear-gradient(116deg,transparent 46%,#5386ac33 53%,#a1d5ff50 54%,transparent 65%)'],
+ ['Retícula editorial','#fcfaf6','radial-gradient(ellipse 5px 1px,#999484 95%,transparent),radial-gradient(ellipse 1px 5px,#999484 95%,transparent)','52px 52px','linear-gradient(110deg,transparent 12%,#000 100%)'],
+ ['Topografia','#112d34','repeating-radial-gradient(ellipse at 105% 135%,transparent 0 16px,#83b9bb42 17px,transparent 18px 27px)']
+];
+const panel=document.querySelector('#preview'),buttons=[],motion=document.querySelector('#motion');
+options.forEach(([name,base,pattern,size],i)=>{const b=document.createElement('button'),swatch=document.createElement('i');swatch.style.background=pattern+','+base;if(size)swatch.style.backgroundSize=size;b.append(swatch,name);b.onclick=()=>{location.hash=String(i+1);select(i)};document.querySelector('nav').append(b);buttons.push(b)});
+function select(i){const [name,base,pattern,size,mask]=options[i],dark=i%2===1;
+for(const [key,value] of Object.entries({base,pattern,size:size||'auto',mask:mask||'none',ink:dark?'#f6f9ff':'#122339',accent:dark?'#a8ccff':'#1767a4'}))panel.style.setProperty('--'+key,value);
+document.querySelector('#logo').src='/brand/logo/contacarro-horizontal'+(dark?'-negativa':'')+'.svg';document.querySelector('#current').textContent=(i+1)+' / 10 · '+name;buttons.forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)))}
+function fromHash(){const i=Number(location.hash.slice(1))-1;select(options[i]?i:0)}window.addEventListener('hashchange',fromHash);fromHash();motion.onchange=()=>panel.classList.toggle('moving',motion.checked);
+</script>
+</html>

@@ -6,7 +6,7 @@ import {
   Cloud,
   Infinity as InfinityIcon,
   Smartphone,
-} from "lucide-react";
+} from "@/lib/icons";
 import { BrandLogo } from "@/components/BrandLogo";
 import { AboutSection } from "@/components/landing/AboutSection";
 import { CarDashboardSection } from "@/components/landing/CarDashboardSection";
@@ -15,6 +15,7 @@ import { BentoSection } from "@/components/landing/BentoSection";
 import { FaqSection } from "@/components/landing/FaqSection";
 import { FinalCta, LandingFooter } from "@/components/landing/FinalCta";
 import { PhoneVideo } from "@/components/landing/DemoVideo";
+import { MobileHero } from "@/components/landing/MobileHero";
 import { MonthStory } from "@/components/landing/MonthStory";
 import { PricingSection } from "@/components/landing/PricingSection";
 import { ShowcaseSection } from "@/components/landing/ShowcaseSection";
@@ -116,59 +117,7 @@ function HomePage() {
         </header>
 
         <main id="conteudo">
-          {/* Celular (iPhone e similares): hero de uma tela. Painel do carro à noite como fundo (estilo A), texto por cima e o app subindo da base. */}
-          <section className="relative left-1/2 mt-1 flex min-h-[calc(100svh-4.5rem)] w-screen -translate-x-1/2 flex-col overflow-hidden lg:hidden">
-            <img
-              src="/brand/photos/ia-interior.webp"
-              alt="Painel digital de um carro à noite, visto do banco do motorista, com gráficos de gastos na tela central."
-              loading="lazy"
-              className="pointer-events-none absolute inset-x-0 top-0 h-[74%] w-full object-cover object-[50%_60%] [mask-image:linear-gradient(to_bottom,transparent,black_14%,black_62%,transparent)]"
-            />
-            <div className="relative z-10 w-full max-w-xl self-center px-5 pt-5 text-center sm:pt-8">
-              <p className="text-xs font-bold tracking-wide text-[#8eb0ff] uppercase">
-                Seu carro na conta
-              </p>
-              <h1 className="mt-2 text-[2.15rem] leading-[1.06] font-extrabold tracking-[-0.035em] text-balance sm:text-5xl">
-                Quanto seu carro <span className="text-[#8eb0ff]">gastou</span>{" "}
-                este mês?
-              </h1>
-              <p className="mx-auto mt-3 max-w-sm text-[15px] leading-6 text-slate-300">
-                Todos os gastos do carro num só painel, com o custo real por
-                quilômetro.
-              </p>
-              <Link
-                to="/entrar"
-                search={{ modo: "cadastro" }}
-                className="mx-auto mt-5 flex w-full max-w-sm items-center justify-center gap-2 rounded-2xl bg-accent px-6 py-3.5 font-bold text-white transition active:brightness-95"
-              >
-                Criar conta grátis <ArrowRight className="h-5 w-5" />
-              </Link>
-              <p className="mt-3 flex items-center justify-center gap-x-4 text-xs font-semibold text-slate-300">
-                <span className="flex items-center gap-1.5">
-                  <InfinityIcon className="h-3.5 w-3.5 text-[#8eb0ff]" /> Grátis
-                  para sempre
-                </span>
-                <a
-                  href="#demo"
-                  className="-my-2 inline-flex min-h-11 items-center underline underline-offset-4"
-                >
-                  Ver o app por dentro
-                </a>
-              </p>
-            </div>
-
-            {/* O app sobe da base, na frente do carro: só a parte de cima do celular aparece. */}
-            <div className="relative z-10 mt-6 min-h-[18rem] flex-1 overflow-hidden">
-              <div className="absolute top-0 left-1/2 w-48 -translate-x-1/2 sm:w-56">
-                <PhoneVideo
-                  name="t01"
-                  cropTop={0.09}
-                  alt="Gravação do app: painel do mês com gastos, custo por km, consumo e linha do tempo."
-                  className="max-w-none"
-                />
-              </div>
-            </div>
-          </section>
+          <MobileHero />
 
           {/* Faixa de borda a borda da página: o carro em raio-X ocupa toda a largura. */}
           <section className="relative left-1/2 mt-2 hidden w-screen -translate-x-1/2 overflow-hidden bg-[#03060d] lg:block [mask-image:linear-gradient(to_bottom,transparent,black_5%,black_88%,transparent)] sm:mt-4">

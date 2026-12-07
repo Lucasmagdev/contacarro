@@ -1,4 +1,4 @@
-import { Trash2 } from "lucide-react";
+import { Trash2 } from "@/lib/icons";
 import { CATEGORIES } from "@/lib/categories";
 import { formatDayMonth, formatMoney } from "@/lib/format";
 import type { Expense } from "@/data/types";

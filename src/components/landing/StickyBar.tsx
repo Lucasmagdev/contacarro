@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/lib/icons";
 import { useEffect, useState } from "react";
 import { BrandLogo } from "@/components/BrandLogo";
 

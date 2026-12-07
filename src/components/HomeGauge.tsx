@@ -1,4 +1,4 @@
-import { Fuel } from "lucide-react";
+import { Fuel } from "@/lib/icons";
 import { CATEGORIES } from "@/lib/categories";
 import type { ExpenseCategory } from "@/data/types";
 

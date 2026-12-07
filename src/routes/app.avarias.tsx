@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Crosshair, DoorOpen, Eye, LocateFixed, RotateCcw, Trash2 } from "lucide-react";
+import { Crosshair, DoorOpen, Eye, LocateFixed, RotateCcw, Trash2 } from "@/lib/icons";
 import { Suspense, lazy, useEffect, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { MOVABLE, SEVERITY, loadPins, savePins, type DamagePin, type PartKey, type Severity } from "@/components/damage/damage";

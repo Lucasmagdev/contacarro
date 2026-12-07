@@ -1,5 +1,5 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
-import { Check, ChevronRight, Pencil, Plus } from "lucide-react";
+import { Check, ChevronRight, Pencil, Plus } from "@/lib/icons";
 import { useEffect, useState, type FormEvent } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { actions, useAppState, type VehicleInput } from "@/data/store";
