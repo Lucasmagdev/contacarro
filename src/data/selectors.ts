@@ -88,15 +88,35 @@ export function sortReminders(list: ReminderView[]) {
   return [...list].sort((a, b) => STATUS_RANK[a.status] - STATUS_RANK[b.status] || b.progress - a.progress);
 }
 
+function utcTimestampKey(timestamp = "") {
+  return timestamp.replace(/(?:\.(\d{1,6}))?(?:Z|\+00:00)$/, (_, fraction: string = "") =>
+    `.${fraction.padEnd(6, "0")}`,
+  );
+}
+
 export function averageFuelConsumption(expenses: Expense[], ref: Date = today()): number | null {
   const cutoff = toISODate(addDays(ref, -120));
   const fuel = expenses
     .filter((e) => e.category === "fuel" && e.odometerKm && e.liters && e.date >= cutoff)
-    .sort((a, b) => (a.odometerKm ?? 0) - (b.odometerKm ?? 0));
-  if (fuel.length < 2) return null;
+    .sort((a, b) => {
+      const order = (a.odometerKm ?? 0) - (b.odometerKm ?? 0) || a.date.localeCompare(b.date);
+      if (order) return order;
 
-  const km = (fuel[fuel.length - 1].odometerKm ?? 0) - (fuel[0].odometerKm ?? 0);
-  const liters = fuel.slice(1).reduce((a, e) => a + (e.liters ?? 0), 0);
+      const aTime = utcTimestampKey(a.createdAt);
+      const bTime = utcTimestampKey(b.createdAt);
+      if (aTime < bTime) return -1;
+      if (aTime > bTime) return 1;
+      return a.id.localeCompare(b.id);
+    });
+  const firstFull = fuel.findIndex((fill) => fill.fullTank !== false);
+  if (firstFull < 0) return null;
+
+  let lastFull = fuel.length - 1;
+  while (lastFull > firstFull && fuel[lastFull].fullTank === false) lastFull--;
+  if (lastFull === firstFull) return null;
+
+  const km = (fuel[lastFull].odometerKm ?? 0) - (fuel[firstFull].odometerKm ?? 0);
+  const liters = fuel.slice(firstFull + 1, lastFull + 1).reduce((a, e) => a + (e.liters ?? 0), 0);
   return liters > 0 && km > 0 ? km / liters : null;
 }
 

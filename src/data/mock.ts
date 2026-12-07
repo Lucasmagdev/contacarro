@@ -73,7 +73,7 @@ export function buildSampleState(reference: Date = today()): AppState {
   const todayKey = toISODate(reference);
   const push = (e: Omit<Expense, "id">) => {
     if (e.date > todayKey || e.date < toISODate(start)) return;
-    expenses.push({ ...e, id: `sample-${++n}` });
+    expenses.push({ ...e, id: `sample-${++n}`, createdAt: `${e.date}T00:00:00+00:00` });
   };
   const dateAt = (d: Date) => toISODate(d);
   const daysAgo = (days: number) => addDays(reference, -days);

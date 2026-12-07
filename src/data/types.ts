@@ -23,6 +23,8 @@ export type Expense = {
   title: string;
   /** Local calendar date, YYYY-MM-DD. */
   date: string;
+  /** Persisted UTC creation timestamp. */
+  createdAt?: string;
   amount: number;
   /** Fuel entries only: odometer at the pump and liters (full tank). */
   odometerKm?: number;

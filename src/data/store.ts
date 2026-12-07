@@ -42,7 +42,7 @@ export function useStoreStatus(): StoreStatus {
   return useSyncExternalStore(subscribe, () => status, () => serverStatus);
 }
 
-export type NewExpense = Omit<Expense, "id" | "vehicleId">;
+export type NewExpense = Omit<Expense, "id" | "vehicleId" | "createdAt">;
 export type VehicleInput = Omit<Vehicle, "id">;
 export type ReminderInput = Omit<Reminder, "id" | "vehicleId">;
 
@@ -55,10 +55,10 @@ function vehicleFromRow(row: { id: string; nickname: string; make: string; model
   return { id: row.id, nickname: row.nickname, make: row.make, model: row.model, year: row.model_year, plate: row.plate, odometerKm: row.odometer_km, fuelType: row.fuel_type };
 }
 
-function expenseFromRow(row: { id: string; vehicle_id: string; category: string; kind: string; title: string; occurred_on: string; amount: number; odometer_km: number | null; liters: number | null; fuel_type: string | null; full_tank: boolean | null }): Expense {
+function expenseFromRow(row: { id: string; vehicle_id: string; category: string; kind: string; title: string; occurred_on: string; created_at: string; amount: number; odometer_km: number | null; liters: number | null; fuel_type: string | null; full_tank: boolean | null }): Expense {
   return {
     id: row.id, vehicleId: row.vehicle_id, category: row.category as ExpenseCategory, kind: row.kind,
-    title: row.title, date: row.occurred_on, amount: Number(row.amount),
+    title: row.title, date: row.occurred_on, createdAt: row.created_at, amount: Number(row.amount),
     ...(row.odometer_km === null ? {} : { odometerKm: row.odometer_km }),
     ...(row.liters === null ? {} : { liters: Number(row.liters) }),
     ...(row.fuel_type === null ? {} : { fuelType: row.fuel_type }),
