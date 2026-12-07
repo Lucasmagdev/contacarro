@@ -10,7 +10,7 @@ import { showToast } from "@/lib/toast";
 
 /**
  * The one way to log an expense: the "+" button opens this sheet.
- * Step 1 picks the group (with NFC-e scanning on top), step 2 is a short form.
+ * Step 1 picks the group, step 2 is a short form.
  */
 
 type Ctx = { open: (category?: ExpenseCategory) => void };
@@ -76,19 +76,6 @@ function CategoryPicker({ onPick, onClose }: { onPick: (c: ExpenseCategory) => v
   return (
     <>
       <SheetHeader title="Novo gasto" onClose={onClose} />
-      <div className="flex w-full items-center gap-3 border-y border-line py-3.5">
-        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-accent/10 text-accent-ink">
-          <QrCode className="h-5 w-5" />
-        </span>
-        <div className="min-w-0 flex-1">
-          <p className="flex flex-wrap items-center gap-2 text-[15px] font-bold">
-            Escanear nota fiscal
-            <span className="text-[11px] font-bold text-warn">Em breve</span>
-          </p>
-          <p className="mt-0.5 text-sm text-muted">QR Code da NFC-e</p>
-        </div>
-      </div>
-
       <p className="mt-5 mb-2 text-xs font-bold tracking-[0.08em] text-muted uppercase">Categorias</p>
       <div className="divide-y divide-line border-y border-line">
         {CATEGORY_ORDER.map((key) => {
@@ -112,6 +99,18 @@ function CategoryPicker({ onPick, onClose }: { onPick: (c: ExpenseCategory) => v
             </button>
           );
         })}
+        <div aria-disabled="true" className="flex w-full cursor-not-allowed items-center gap-3 py-3.5 opacity-60">
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-accent/10 text-accent-ink">
+            <QrCode className="h-5 w-5" />
+          </span>
+          <div className="min-w-0 flex-1">
+            <p className="flex flex-wrap items-center gap-2 text-[15px] font-bold">
+              Escanear nota fiscal
+              <span className="text-[11px] font-bold text-warn">Em breve</span>
+            </p>
+            <p className="mt-0.5 text-sm text-muted">QR Code da NFC-e</p>
+          </div>
+        </div>
       </div>
     </>
   );
@@ -144,22 +143,31 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
   const previewAmount = parseDecimal(amount);
   const previewLiters = parseDecimal(liters);
   const pricePerLiter = previewAmount > 0 && previewLiters > 0 ? previewAmount / previewLiters : null;
+  const odoValue = odometer ? Number(odometer.replace(/\D/g, "")) : undefined;
+  const numericErrors = {
+    amount: previewAmount > 0 ? undefined : "Informe o valor pago, por exemplo 287,40.",
+    liters: isFuel && !(previewLiters > 0) ? "Informe os litros, por exemplo 42,5." : undefined,
+    odometer:
+      isFuel && odoValue === undefined
+        ? "Informe a quilometragem mostrada no painel."
+        : odoValue !== undefined && odoValue < lastOdometer
+          ? `O último registro foi ${formatInt(lastOdometer)} km. Confira o painel do carro.`
+          : undefined,
+  };
+
+  function validateNumericField(key: keyof typeof numericErrors) {
+    setErrors((previous) => ({ ...previous, [key]: numericErrors[key] }));
+  }
 
   async function submit(event: FormEvent) {
     event.preventDefault();
-    const next: FormErrors = {};
-    const value = parseDecimal(amount);
-    if (!(value > 0)) next.amount = "Informe o valor pago, por exemplo 287,40.";
-    const litersValue = liters ? parseDecimal(liters) : undefined;
-    if (isFuel && !(litersValue! > 0)) next.liters = "Informe os litros, por exemplo 42,5.";
-    const odoValue = odometer ? Number(odometer.replace(/\D/g, "")) : undefined;
-    if (isFuel && odoValue === undefined) next.odometer = "Informe a quilometragem mostrada no painel.";
-    if (odoValue !== undefined && odoValue < lastOdometer)
-      next.odometer = `O último registro foi ${formatInt(lastOdometer)} km. Confira o painel do carro.`;
+    const next: FormErrors = { ...numericErrors };
+    const value = previewAmount;
+    const litersValue = previewLiters;
     if (!date) next.date = "Escolha a data do gasto.";
     else if (date > toISODate(today())) next.date = "Use a data de hoje ou uma data anterior.";
     setErrors(next);
-    if (Object.keys(next).length) return;
+    if (Object.values(next).some(Boolean)) return;
 
     setSaving(true);
     try {
@@ -206,6 +214,7 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
           placeholder="0,00"
           value={amount}
           onChange={(e) => setAmount(e.target.value)}
+          onBlur={() => validateNumericField("amount")}
           aria-invalid={!!errors.amount}
           aria-describedby={errors.amount ? `${id}-amount-err` : undefined}
           className={`${fieldBase} num py-4 pl-14 text-2xl font-extrabold`}
@@ -248,7 +257,7 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
             <label htmlFor={`${id}-liters`} className="text-sm font-semibold">
               Litros
             </label>
-            <input id={`${id}-liters`} inputMode="decimal" placeholder="42,5" value={liters} onChange={(e) => setLiters(e.target.value)} className={`${field} num mt-1.5`} aria-invalid={!!errors.liters} />
+            <input id={`${id}-liters`} inputMode="decimal" placeholder="42,5" value={liters} onChange={(e) => setLiters(e.target.value)} onBlur={() => validateNumericField("liters")} className={`${field} num mt-1.5`} aria-invalid={!!errors.liters} aria-describedby={errors.liters ? `${id}-liters-err` : undefined} />
             {err("liters")}
           </div>
           <div>
@@ -261,12 +270,17 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
               placeholder="Ex.: 42.860"
               value={odometer}
               onChange={(e) => setOdometer(e.target.value)}
+              onBlur={() => validateNumericField("odometer")}
               className={`${field} num mt-1.5`}
               aria-invalid={!!errors.odometer}
-              aria-describedby={errors.odometer ? `${id}-odometer-err` : undefined}
+              aria-describedby={errors.odometer ? `${id}-odometer-err` : lastOdometer > 0 ? `${id}-odometer-hint` : undefined}
             />
             {err("odometer")}
-            {lastOdometer > 0 && <p className="mt-1 text-xs text-muted">Último registro: {formatInt(lastOdometer)} km</p>}
+            {!errors.odometer && lastOdometer > 0 && (
+              <p id={`${id}-odometer-hint`} className="mt-1 text-xs text-muted">
+                Último registro: {formatInt(lastOdometer)} km
+              </p>
+            )}
           </div>
           <div className="col-span-2 rounded-xl bg-accent/8 px-3.5 py-3 ring-1 ring-accent/15">
             <span className="flex items-center gap-1.5 text-xs font-semibold text-muted"><Calculator className="h-3.5 w-3.5" /> Preço por litro</span>
