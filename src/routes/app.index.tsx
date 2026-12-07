@@ -6,7 +6,7 @@ import { PageHeader } from "@/components/AppShell";
 import { HomeGauge } from "@/components/HomeGauge";
 import { NoVehicle } from "@/components/NoVehicle";
 import { STATUS_META } from "@/components/ReminderItem";
-import { useDashboard, type Dashboard } from "@/data/selectors";
+import { kmPerLiterByFill, useDashboard, type Dashboard } from "@/data/selectors";
 import type { Expense, ExpenseCategory } from "@/data/types";
 import { CATEGORIES } from "@/lib/categories";
 import { parseISODate } from "@/lib/dates";
@@ -111,21 +111,6 @@ const HINT_TONE: Record<Tone, string> = { ok: "text-ok", bad: "text-danger", mut
 const liters = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 });
 const monthLong = new Intl.DateTimeFormat("pt-BR", { month: "long" });
 
-/** km/l of each full-tank fill: km since the previous fill divided by the liters just put in. */
-function kmPerLiterByFill(expenses: Expense[]) {
-  const fills = expenses
-    .filter((e) => e.category === "fuel" && e.odometerKm && e.liters)
-    .sort((a, b) => (a.odometerKm ?? 0) - (b.odometerKm ?? 0));
-  const result = new Map<string, number>();
-  fills.forEach((fill, index) => {
-    const prev = fills[index - 1];
-    if (!prev || !fill.fullTank) return;
-    const km = (fill.odometerKm ?? 0) - (prev.odometerKm ?? 0);
-    if (km > 0 && fill.liters) result.set(fill.id, km / fill.liters);
-  });
-  return result;
-}
-
 const percentChange = (now: number, before: number) => Math.round(((now - before) / before) * 100);
 
 function buildMetrics(d: Dashboard): MetricData[] {
@@ -146,8 +131,10 @@ function buildMetrics(d: Dashboard): MetricData[] {
   const lastKmL = fills.length ? efficiency.get(fills[0].id) : undefined;
   const consumption: MetricData = {
     icon: Leaf, tone: "bg-documents/14 text-documents-fg", label: "Consumo médio",
-    value: d.kmPerLiter ? formatKmPerLiter(d.kmPerLiter) : "Sem dados",
-    hint: lastKmL ? `Último tanque: ${formatKmPerLiter(lastKmL)}` : "Precisa de 2 abastecimentos",
+    value: d.kmPerLiter !== null ? formatKmPerLiter(d.kmPerLiter) : "Sem dados",
+    hint: d.kmPerLiter === null
+      ? "Sem abastecimentos nos últimos 120 dias"
+      : lastKmL ? `Último tanque: ${formatKmPerLiter(lastKmL)}` : "Precisa de 2 abastecimentos",
     hintTone: !lastKmL || !d.kmPerLiter ? "muted" : lastKmL >= d.kmPerLiter ? "ok" : "bad",
   };
 

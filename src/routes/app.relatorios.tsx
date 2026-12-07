@@ -40,7 +40,7 @@ function ReportsPage() {
     const from = period === "all" ? null : toISODate(addDays(end, -Number(period) + 1));
     const inPeriod = dashboard.expenses.filter((expense) => !from || expense.date >= from);
     const list = tab === "fuel" ? inPeriod.filter((expense) => expense.category === "fuel") : tab === "expenses" ? inPeriod.filter((expense) => expense.category !== "fuel") : inPeriod;
-    return buildReport(list, inPeriod, period);
+    return buildReport(list, inPeriod, period, dashboard.kmPerLiter);
   }, [dashboard, period, tab]);
 
   if (!dashboard || !report) {
@@ -135,22 +135,18 @@ function ReportsPage() {
   );
 }
 
-function buildReport(list: Expense[], allInPeriod: Expense[], period: Period) {
+function buildReport(list: Expense[], allInPeriod: Expense[], period: Period, consumption: number | null) {
   const total = list.reduce((sum, expense) => sum + expense.amount, 0);
   const fuel = allInPeriod.filter((expense) => expense.category === "fuel" && expense.liters);
   const volume = fuel.reduce((sum, expense) => sum + (expense.liters ?? 0), 0);
   const fuelTotal = fuel.reduce((sum, expense) => sum + expense.amount, 0);
-  const orderedFuel = [...fuel].filter((expense) => expense.odometerKm).sort((a, b) => (a.odometerKm ?? 0) - (b.odometerKm ?? 0));
-  const distance = orderedFuel.length >= 2 ? (orderedFuel.at(-1)?.odometerKm ?? 0) - (orderedFuel[0].odometerKm ?? 0) : 0;
-  const consumedLiters = orderedFuel.slice(1).reduce((sum, expense) => sum + (expense.liters ?? 0), 0);
-  const consumption = distance > 0 && consumedLiters > 0 ? distance / consumedLiters : null;
   const days = period === "all" && list.length ? Math.max(1, daysBetween(parseISODate(list.at(-1)!.date), today()) + 1) : period === "all" ? 1 : Number(period);
 
   const metrics = [
     { label: "Custo total", value: formatMoney(total), note: `${formatMoney(total / days)} por dia` },
     { label: "Volume abastecido", value: volume ? `${volume.toLocaleString("pt-BR", { maximumFractionDigits: 1 })} L` : "—", note: volume ? "No período" : "Dados insuficientes" },
     { label: "Preço médio", value: volume ? `${formatMoney(fuelTotal / volume)}/L` : "—", note: "Combustível" },
-    { label: "Consumo médio", value: consumption ? formatKmPerLiter(consumption) : "—", note: consumption ? "Calculado entre abastecimentos" : "Dados insuficientes" },
+    { label: "Consumo médio", value: consumption !== null ? formatKmPerLiter(consumption) : "—", note: consumption !== null ? "Últimos 120 dias" : "Dados insuficientes" },
   ];
 
   const monthMap = new Map<string, number>();

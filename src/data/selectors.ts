@@ -88,6 +88,33 @@ export function sortReminders(list: ReminderView[]) {
   return [...list].sort((a, b) => STATUS_RANK[a.status] - STATUS_RANK[b.status] || b.progress - a.progress);
 }
 
+export function averageFuelConsumption(expenses: Expense[], ref: Date = today()): number | null {
+  const cutoff = toISODate(addDays(ref, -120));
+  const fuel = expenses
+    .filter((e) => e.category === "fuel" && e.odometerKm && e.liters && e.date >= cutoff)
+    .sort((a, b) => (a.odometerKm ?? 0) - (b.odometerKm ?? 0));
+  if (fuel.length < 2) return null;
+
+  const km = (fuel[fuel.length - 1].odometerKm ?? 0) - (fuel[0].odometerKm ?? 0);
+  const liters = fuel.slice(1).reduce((a, e) => a + (e.liters ?? 0), 0);
+  return liters > 0 && km > 0 ? km / liters : null;
+}
+
+/** km/l of each full-tank fill: km since the previous fill divided by the liters just put in. */
+export function kmPerLiterByFill(expenses: Expense[]) {
+  const fills = expenses
+    .filter((e) => e.category === "fuel" && e.odometerKm && e.liters)
+    .sort((a, b) => (a.odometerKm ?? 0) - (b.odometerKm ?? 0));
+  const result = new Map<string, number>();
+  fills.forEach((fill, index) => {
+    const prev = fills[index - 1];
+    if (!prev || fill.fullTank === false) return;
+    const km = (fill.odometerKm ?? 0) - (prev.odometerKm ?? 0);
+    if (km > 0 && fill.liters) result.set(fill.id, km / fill.liters);
+  });
+  return result;
+}
+
 export function buildDashboard(state: AppState, ref: Date = today()): Dashboard | null {
   const vehicle = state.vehicles.find((v) => v.id === state.activeVehicleId) ?? state.vehicles[0];
   if (!vehicle) return null;
@@ -127,16 +154,6 @@ export function buildDashboard(state: AppState, ref: Date = today()): Dashboard 
   const prevStart = readingBefore(expenses, toISODate(addDays(ref, -60)));
   const kmPrev = startReading !== null && prevStart !== null && startReading > prevStart ? startReading - prevStart : null;
 
-  const fuel = expenses
-    .filter((e) => e.category === "fuel" && e.odometerKm && e.liters && e.date >= toISODate(addDays(ref, -120)))
-    .sort((a, b) => (a.odometerKm ?? 0) - (b.odometerKm ?? 0));
-  let kmPerLiter: number | null = null;
-  if (fuel.length >= 2) {
-    const km = (fuel[fuel.length - 1].odometerKm ?? 0) - (fuel[0].odometerKm ?? 0);
-    const liters = fuel.slice(1).reduce((a, e) => a + (e.liters ?? 0), 0);
-    kmPerLiter = liters > 0 ? km / liters : null;
-  }
-
   const reminders = sortReminders(
     state.reminders.filter((r) => r.vehicleId === vehicle.id).map((r) => reminderView(r, odometerKm, ref)),
   );
@@ -154,7 +171,7 @@ export function buildDashboard(state: AppState, ref: Date = today()): Dashboard 
     km30,
     costPerKm30: km30 ? total30 / km30 : null,
     costPerKmPrev30: kmPrev ? totalPrev30 / kmPrev : null,
-    kmPerLiter,
+    kmPerLiter: averageFuelConsumption(expenses, ref),
     reminders,
   };
 }
