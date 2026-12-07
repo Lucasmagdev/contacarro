@@ -13,12 +13,15 @@ let status: StoreStatus = serverStatus;
 let tenantId: string | null = null;
 let connectedUserId: string | null = null;
 let connectionSequence = 0;
+let stateRevision = 0;
+let reloadSequence = 0;
+let mutationRefresh = Promise.resolve();
 const freePlan: PlanStatus = { plan: "free", status: "free" };
 let planStatus: PlanStatus = freePlan;
 const listeners = new Set<() => void>();
 
 function notify() { listeners.forEach((listener) => listener()); }
-function commit(next: AppState) { state = next; notify(); }
+function commit(next: AppState) { stateRevision += 1; state = next; notify(); }
 function setStatus(next: StoreStatus) { status = next; notify(); }
 function subscribe(listener: () => void) { listeners.add(listener); return () => listeners.delete(listener); }
 
@@ -43,7 +46,9 @@ export function useStoreStatus(): StoreStatus {
 }
 
 export type NewExpense = Omit<Expense, "id" | "vehicleId" | "createdAt">;
-export type VehicleInput = Omit<Vehicle, "id">;
+export type ExpenseEdit = Omit<NewExpense, "category">;
+export type VehicleInput = Omit<Vehicle, "id" | "odometerKm">;
+type VehicleEdit = Omit<VehicleInput, "manualOdometerKm"> & Pick<Partial<VehicleInput>, "manualOdometerKm">;
 export type ReminderInput = Omit<Reminder, "id" | "vehicleId">;
 
 function requireTenant() {
@@ -51,8 +56,68 @@ function requireTenant() {
   return tenantId;
 }
 
-function vehicleFromRow(row: { id: string; nickname: string; make: string; model: string; model_year: number; plate: string; odometer_km: number; fuel_type: string }): Vehicle {
-  return { id: row.id, nickname: row.nickname, make: row.make, model: row.model, year: row.model_year, plate: row.plate, odometerKm: row.odometer_km, fuelType: row.fuel_type };
+function isCurrentSession(currentTenantId: string, session: number) {
+  return session === connectionSequence && currentTenantId === tenantId;
+}
+
+function vehicleFromRow(row: { id: string; nickname: string; make: string; model: string; model_year: number; plate: string; odometer_km: number; manual_odometer_km: number; fuel_type: string }): Vehicle {
+  return { id: row.id, nickname: row.nickname, make: row.make, model: row.model, year: row.model_year, plate: row.plate, odometerKm: row.odometer_km, manualOdometerKm: row.manual_odometer_km, fuelType: row.fuel_type };
+}
+
+function vehicleRpcArgs(currentTenantId: string, input: VehicleEdit) {
+  return {
+    p_tenant_id: currentTenantId, p_nickname: input.nickname, p_make: input.make,
+    p_model: input.model, p_model_year: input.year, p_plate: input.plate,
+    p_fuel_type: input.fuelType,
+  };
+}
+
+function expenseRpcArgs(currentTenantId: string, input: ExpenseEdit) {
+  return {
+    p_tenant_id: currentTenantId, p_kind: input.kind, p_title: input.title, p_date: input.date,
+    p_amount: input.amount, p_odometer_km: input.odometerKm ?? null, p_liters: input.liters ?? null,
+    p_fuel_type: input.fuelType ?? null, p_full_tank: input.fullTank ?? null,
+  };
+}
+
+function commitVehicle(vehicle: Vehicle, expenses = state.expenses) {
+  const vehicles = state.vehicles.map((item) => item.id === vehicle.id ? vehicle : item);
+  commit({ ...state, vehicles, expenses });
+}
+
+function refreshMutation(currentTenantId: string, session: number, target: { expenseId: string } | { vehicleId: string }) {
+  if (!isCurrentSession(currentTenantId, session)) return Promise.resolve();
+  // Invalidate reloads immediately after the write, even if this read is queued.
+  stateRevision += 1;
+  // Preserve database read order even when multiple mutation responses arrive together.
+  mutationRefresh = mutationRefresh.then(async () => {
+    if (!isCurrentSession(currentTenantId, session)) return;
+    if ("expenseId" in target) {
+      const { data, error } = await supabase.from("expense_records")
+        .select("*, vehicle:vehicles!expense_records_vehicle_fk(*)")
+        .eq("tenant_id", currentTenantId).eq("id", target.expenseId).single();
+      if (error) throw error;
+      if (!data.vehicle) throw new Error("Veículo não encontrado.");
+      if (!isCurrentSession(currentTenantId, session)) return;
+
+      const expenses = state.expenses.filter((expense) => expense.id !== target.expenseId);
+      if (!data.voided_at) {
+        expenses.unshift(expenseFromRow(data));
+        expenses.sort((a, b) => b.date.localeCompare(a.date));
+      }
+      commitVehicle(vehicleFromRow(data.vehicle), expenses);
+    } else {
+      const { data, error } = await supabase.from("vehicles").select("*")
+        .eq("tenant_id", currentTenantId).eq("id", target.vehicleId).single();
+      if (error) throw error;
+      if (isCurrentSession(currentTenantId, session)) commitVehicle(vehicleFromRow(data));
+    }
+  }).catch(() => {
+    if (isCurrentSession(currentTenantId, session)) {
+      setStatus({ phase: "error", message: "Alteração salva. Atualize seus dados para ver o resultado." });
+    }
+  });
+  return mutationRefresh;
 }
 
 function expenseFromRow(row: { id: string; vehicle_id: string; category: string; kind: string; title: string; occurred_on: string; created_at: string; amount: number; odometer_km: number | null; liters: number | null; fuel_type: string | null; full_tank: boolean | null }): Expense {
@@ -138,29 +203,51 @@ export const actions = {
   disconnect,
 
   async reload() {
-    if (!tenantId || !connectedUserId) return;
-    setStatus({ phase: "loading", message: null });
-    try { const [next, plan] = await Promise.all([loadTenantData(tenantId, connectedUserId), loadPlanStatus(tenantId)]); planStatus = plan; commit(next); setStatus({ phase: "ready", message: null }); }
-    catch (error) { setStatus({ phase: "error", message: error instanceof Error ? error.message : "Não foi possível atualizar seus dados." }); throw error; }
+    const currentTenantId = tenantId;
+    const userId = connectedUserId;
+    if (!currentTenantId || !userId || status.phase === "loading") return;
+    const session = connectionSequence;
+    const revision = stateRevision;
+    const request = ++reloadSequence;
+    const isCurrent = () => isCurrentSession(currentTenantId, session) &&
+      revision === stateRevision && request === reloadSequence;
+    try {
+      const [next, plan] = await Promise.all([loadTenantData(currentTenantId, userId), loadPlanStatus(currentTenantId)]);
+      if (!isCurrent()) return;
+      planStatus = plan;
+      commit(next);
+      setStatus({ phase: "ready", message: null });
+    } catch (error) {
+      if (!isCurrent()) return;
+      setStatus({ phase: "error", message: error instanceof Error ? error.message : "Não foi possível atualizar seus dados." });
+      throw error;
+    }
   },
 
   async addVehicle(input: VehicleInput) {
     const currentTenantId = requireTenant();
-    const { data, error } = await supabase.from("vehicles").insert({ tenant_id: currentTenantId, nickname: input.nickname, make: input.make, model: input.model, model_year: input.year, plate: input.plate, odometer_km: input.odometerKm, fuel_type: input.fuelType }).select().single();
+    const session = connectionSequence;
+    const { data, error } = await supabase.rpc("create_vehicle", {
+      ...vehicleRpcArgs(currentTenantId, input), p_manual_odometer_km: input.manualOdometerKm,
+    }).single();
     if (error) throw error;
     const vehicle = vehicleFromRow(data);
-    commit({ ...state, activeVehicleId: vehicle.id, vehicles: [...state.vehicles, vehicle] });
-    await actions.selectVehicle(vehicle.id);
+    if (isCurrentSession(currentTenantId, session)) {
+      commit({ ...state, activeVehicleId: vehicle.id, vehicles: [...state.vehicles, vehicle] });
+      await actions.selectVehicle(vehicle.id);
+    }
     return vehicle;
   },
 
-  async updateVehicle(vehicleId: string, input: VehicleInput) {
+  async updateVehicle(vehicleId: string, input: VehicleEdit) {
     const currentTenantId = requireTenant();
-    const { data, error } = await supabase.from("vehicles").update({ nickname: input.nickname, make: input.make, model: input.model, model_year: input.year, plate: input.plate, odometer_km: input.odometerKm, fuel_type: input.fuelType }).eq("tenant_id", currentTenantId).eq("id", vehicleId).select().single();
+    const session = connectionSequence;
+    const { data, error } = await supabase.rpc("update_vehicle", {
+      ...vehicleRpcArgs(currentTenantId, input), p_vehicle_id: vehicleId, p_manual_odometer_km: input.manualOdometerKm ?? null,
+    }).single();
     if (error) throw error;
-    const vehicle = vehicleFromRow(data);
-    commit({ ...state, vehicles: state.vehicles.map((item) => item.id === vehicle.id ? vehicle : item) });
-    return vehicle;
+    await refreshMutation(currentTenantId, session, { vehicleId });
+    return vehicleFromRow(data);
   },
 
   async selectVehicle(vehicleId: string) {
@@ -172,37 +259,45 @@ export const actions = {
     if (error) { commit({ ...state, activeVehicleId: previous }); throw error; }
   },
 
-  async addExpense(input: NewExpense) {
+  async addExpense(input: NewExpense, vehicleId = state.activeVehicleId) {
     const currentTenantId = requireTenant();
-    const vehicleId = state.activeVehicleId;
+    const session = connectionSequence;
     if (!vehicleId) return null;
-    const { data, error } = await supabase.from("expense_records").insert({ tenant_id: currentTenantId, vehicle_id: vehicleId, category: input.category, kind: input.kind, title: input.title, occurred_on: input.date, amount: input.amount, odometer_km: input.odometerKm ?? null, liters: input.liters ?? null, fuel_type: input.fuelType ?? null, full_tank: input.fullTank ?? null }).select().single();
+    const { data, error } = await supabase.rpc("add_expense", {
+      ...expenseRpcArgs(currentTenantId, input), p_vehicle_id: vehicleId, p_category: input.category,
+    }).single();
     if (error) throw error;
     const expense = expenseFromRow(data);
-    let vehicles = state.vehicles;
-    const currentVehicle = vehicles.find((vehicle) => vehicle.id === vehicleId);
-    if (input.odometerKm && currentVehicle && input.odometerKm > currentVehicle.odometerKm) {
-      const { error: odometerError } = await supabase.from("vehicles").update({ odometer_km: input.odometerKm }).eq("tenant_id", currentTenantId).eq("id", vehicleId);
-      if (odometerError) throw odometerError;
-      vehicles = vehicles.map((vehicle) => vehicle.id === vehicleId ? { ...vehicle, odometerKm: input.odometerKm! } : vehicle);
-    }
-    const expenses = [expense, ...state.expenses].sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : 0);
-    commit({ ...state, vehicles, expenses });
+    await refreshMutation(currentTenantId, session, { expenseId: expense.id });
+    return expense;
+  },
+
+  async updateExpense(id: string, input: ExpenseEdit) {
+    const currentTenantId = requireTenant();
+    const session = connectionSequence;
+    const { data, error } = await supabase.rpc("update_expense", {
+      ...expenseRpcArgs(currentTenantId, input), p_expense_id: id,
+    }).single();
+    if (error) throw error;
+    const expense = expenseFromRow(data);
+    await refreshMutation(currentTenantId, session, { expenseId: id });
     return expense;
   },
 
   async removeExpense(id: string) {
-    const { data, error } = await supabase.rpc("void_expense", { p_tenant_id: requireTenant(), p_expense_id: id });
+    const currentTenantId = requireTenant();
+    const session = connectionSequence;
+    const { data, error } = await supabase.rpc("void_expense", { p_tenant_id: currentTenantId, p_expense_id: id });
     if (error) throw error;
-    if (data) commit({ ...state, expenses: state.expenses.filter((expense) => expense.id !== id) });
+    if (data) await refreshMutation(currentTenantId, session, { expenseId: id });
   },
 
   async restoreExpense(expense: Expense) {
-    const { data, error } = await supabase.rpc("restore_expense", { p_tenant_id: requireTenant(), p_expense_id: expense.id });
+    const currentTenantId = requireTenant();
+    const session = connectionSequence;
+    const { data, error } = await supabase.rpc("restore_expense", { p_tenant_id: currentTenantId, p_expense_id: expense.id });
     if (error) throw error;
-    if (!data || state.expenses.some((item) => item.id === expense.id)) return;
-    const expenses = [expense, ...state.expenses].sort((a, b) => a.date < b.date ? 1 : a.date > b.date ? -1 : 0);
-    commit({ ...state, expenses });
+    if (data) await refreshMutation(currentTenantId, session, { expenseId: expense.id });
   },
 
   async addReminder(input: ReminderInput) {

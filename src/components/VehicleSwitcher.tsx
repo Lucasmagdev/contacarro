@@ -14,7 +14,7 @@ export function VehicleSwitcher({ tone = "light" }: { tone?: "light" | "dark" })
   const active = state.vehicles.find((v) => v.id === state.activeVehicleId) ?? state.vehicles[0];
   const odometer = (id: string) => {
     const vehicle = state.vehicles.find((v) => v.id === id)!;
-    return currentOdometer(vehicle, state.expenses.filter((e) => e.vehicleId === id));
+    return currentOdometer(vehicle);
   };
 
   useEffect(() => {

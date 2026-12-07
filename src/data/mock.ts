@@ -38,6 +38,7 @@ const PROFILES: CarProfile[] = [
       year: 2022,
       plate: "BRA2E19",
       odometerKm: 42860,
+      manualOdometerKm: 42860,
       fuelType: "Flex",
     },
     kmPerDay: 33,
@@ -55,6 +56,7 @@ const PROFILES: CarProfile[] = [
       year: 2020,
       plate: "CAR4R20",
       odometerKm: 61420,
+      manualOdometerKm: 61420,
       fuelType: "Flex",
     },
     kmPerDay: 21,
@@ -155,7 +157,11 @@ export function buildSampleState(reference: Date = today()): AppState {
     version: 2,
     isSample: true,
     activeVehicleId: PROFILES[0].vehicle.id,
-    vehicles: PROFILES.map((p) => p.vehicle),
+    vehicles: PROFILES.map(({ vehicle }) => ({
+      ...vehicle,
+      odometerKm: expenses.reduce((max, expense) =>
+        expense.vehicleId === vehicle.id ? Math.max(max, expense.odometerKm ?? 0) : max, vehicle.manualOdometerKm),
+    })),
     expenses,
     reminders,
   };

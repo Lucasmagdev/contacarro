@@ -8,8 +8,9 @@ export type Vehicle = {
   model: string;
   year: number;
   plate: string;
-  /** Odometer typed when the car was registered; the latest fuel entry wins when it is higher. */
+  /** Maximum of the manual reading and active expense readings. */
   odometerKm: number;
+  manualOdometerKm: number;
   fuelType: string;
 };
 

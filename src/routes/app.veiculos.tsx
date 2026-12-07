@@ -102,7 +102,7 @@ function VehiclesPage() {
   );
 }
 
-type Errors = Partial<Record<"nickname" | "make" | "model" | "year" | "odometerKm", string>>;
+type Errors = Partial<Record<"nickname" | "make" | "model" | "year" | "manualOdometerKm", string>>;
 
 function defaults(): VehicleInput {
   return {
@@ -111,13 +111,17 @@ function defaults(): VehicleInput {
     model: "",
     year: new Date().getFullYear(),
     plate: "",
-    odometerKm: 0,
+    manualOdometerKm: 0,
     fuelType: "Flex",
   };
 }
 
 function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehicle; canCancel: boolean; onCancel: () => void; onSaved: () => void }) {
-  const [form, setForm] = useState<VehicleInput>(() => (vehicle ? { ...vehicle } : defaults()));
+  const [initialManualOdometerKm] = useState(vehicle?.manualOdometerKm);
+  const [form, setForm] = useState<VehicleInput>(() => vehicle ? {
+    nickname: vehicle.nickname, make: vehicle.make, model: vehicle.model, year: vehicle.year,
+    plate: vehicle.plate, fuelType: vehicle.fuelType, manualOdometerKm: vehicle.manualOdometerKm,
+  } : defaults());
   const [errors, setErrors] = useState<Errors>({});
   const [saving, setSaving] = useState(false);
   const [catalog, setCatalog] = useState<{ make: string; model: string }[]>([]);
@@ -137,7 +141,7 @@ function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehi
     if (!form.make.trim()) nextErrors.make = "Informe a marca.";
     if (!form.model.trim()) nextErrors.model = "Informe o modelo.";
     if (!Number.isInteger(form.year) || form.year < 1950 || form.year > currentYear + 1) nextErrors.year = `Use um ano entre 1950 e ${currentYear + 1}.`;
-    if (!Number.isFinite(form.odometerKm) || form.odometerKm < 0) nextErrors.odometerKm = "Informe uma quilometragem válida.";
+    if (!Number.isFinite(form.manualOdometerKm) || form.manualOdometerKm < 0) nextErrors.manualOdometerKm = "Informe uma quilometragem válida.";
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length) return;
 
@@ -147,12 +151,16 @@ function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehi
       make: form.make.trim(),
       model: form.model.trim(),
       plate: form.plate.replace(/[^a-z0-9]/gi, "").toUpperCase(),
-      odometerKm: Math.round(form.odometerKm),
+      manualOdometerKm: Math.round(form.manualOdometerKm),
     };
     setSaving(true);
     try {
       if (vehicle) {
-        await actions.updateVehicle(vehicle.id, clean);
+        const { manualOdometerKm, ...details } = clean;
+        await actions.updateVehicle(vehicle.id, {
+          ...details,
+          ...(manualOdometerKm !== initialManualOdometerKm ? { manualOdometerKm } : {}),
+        });
         showToast("Dados do carro atualizados");
       } else {
         await actions.addVehicle(clean);
@@ -197,8 +205,8 @@ function VehicleForm({ vehicle, canCancel, onCancel, onSaved }: { vehicle?: Vehi
         </label>
         <label className="text-sm font-semibold">
           Quilometragem atual
-          <input type="number" min="0" step="1" value={form.odometerKm} onChange={(e) => set("odometerKm", Number(e.target.value))} className={input} inputMode="numeric" />
-          {error(errors.odometerKm)}
+          <input type="number" min="0" step="1" value={form.manualOdometerKm} onChange={(e) => set("manualOdometerKm", Number(e.target.value))} className={input} inputMode="numeric" />
+          {error(errors.manualOdometerKm)}
         </label>
         <label className="text-sm font-semibold">
           Combustível

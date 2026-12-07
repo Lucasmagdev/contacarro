@@ -45,8 +45,8 @@ export type Dashboard = {
 const sum = (list: Expense[]) => list.reduce((acc, e) => acc + e.amount, 0);
 const inRange = (e: Expense, from: string, to: string) => e.date >= from && e.date <= to;
 
-export function currentOdometer(vehicle: Vehicle, expenses: Expense[]) {
-  return expenses.reduce((max, e) => (e.odometerKm && e.odometerKm > max ? e.odometerKm : max), vehicle.odometerKm);
+export function currentOdometer(vehicle: Vehicle) {
+  return vehicle.odometerKm;
 }
 
 /** Latest odometer reading on or before a date, from fuel entries. */
@@ -139,7 +139,7 @@ export function buildDashboard(state: AppState, ref: Date = today()): Dashboard 
   const vehicle = state.vehicles.find((v) => v.id === state.activeVehicleId) ?? state.vehicles[0];
   if (!vehicle) return null;
   const expenses = state.expenses.filter((e) => e.vehicleId === vehicle.id);
-  const odometerKm = currentOdometer(vehicle, expenses);
+  const odometerKm = currentOdometer(vehicle);
 
   const to = toISODate(ref);
   const from = toISODate(addDays(ref, -29));

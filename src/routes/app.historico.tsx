@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { ExpenseRow } from "@/components/ExpenseRow";
+import { useAddExpense } from "@/components/AddExpense";
 import { NoVehicle } from "@/components/NoVehicle";
 import { useDashboard } from "@/data/selectors";
 import { actions } from "@/data/store";
@@ -18,6 +19,7 @@ export const Route = createFileRoute("/app/historico")({
 
 function HistoryPage() {
   const dashboard = useDashboard();
+  const { edit } = useAddExpense();
   const expenses = dashboard?.expenses ?? [];
   const [filter, setFilter] = useState<ExpenseCategory | "all">("all");
 
@@ -104,7 +106,7 @@ function HistoryPage() {
               </div>
               <ul className="divide-y divide-line border-y border-line bg-surface sm:rounded-xl sm:border">
                 {g.items.map((e) => (
-                  <ExpenseRow key={e.id} expense={e} onRemove={(expense) => void remove(expense)} />
+                  <ExpenseRow key={e.id} expense={e} onEdit={edit} onRemove={(expense) => void remove(expense)} />
                 ))}
               </ul>
             </section>

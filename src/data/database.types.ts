@@ -352,6 +352,7 @@ export type Database = {
           fuel_type: string
           id: string
           make: string
+          manual_odometer_km: number
           model: string
           model_year: number
           nickname: string
@@ -366,6 +367,7 @@ export type Database = {
           fuel_type?: string
           id?: string
           make: string
+          manual_odometer_km?: number
           model: string
           model_year: number
           nickname: string
@@ -379,6 +381,7 @@ export type Database = {
           fuel_type?: string
           id?: string
           make?: string
+          manual_odometer_km?: number
           model?: string
           model_year?: number
           nickname?: string
@@ -418,6 +421,13 @@ export type Database = {
         Returns: string
       }
       create_tenant: { Args: { p_name?: string }; Returns: string }
+      create_vehicle: { Args: VehicleRpcArgs; Returns: Database["public"]["Tables"]["vehicles"]["Row"][] }
+      update_vehicle: {
+        Args: Omit<VehicleRpcArgs, "p_manual_odometer_km"> & { p_vehicle_id: string; p_manual_odometer_km: number | null }
+        Returns: Database["public"]["Tables"]["vehicles"]["Row"][]
+      }
+      add_expense: { Args: ExpenseRpcArgs & { p_vehicle_id: string; p_category: string }; Returns: Database["public"]["Tables"]["expense_records"]["Row"][] }
+      update_expense: { Args: ExpenseRpcArgs & { p_expense_id: string }; Returns: Database["public"]["Tables"]["expense_records"]["Row"][] }
       is_tenant_member: { Args: { p_tenant_id: string }; Returns: boolean }
       is_tenant_owner: { Args: { p_tenant_id: string }; Returns: boolean }
       restore_expense: {
@@ -437,6 +447,29 @@ export type Database = {
       [_ in never]: never
     }
   }
+}
+
+type VehicleRpcArgs = {
+  p_tenant_id: string
+  p_nickname: string
+  p_make: string
+  p_model: string
+  p_model_year: number
+  p_plate: string
+  p_manual_odometer_km: number
+  p_fuel_type: string
+}
+
+type ExpenseRpcArgs = {
+  p_tenant_id: string
+  p_kind: string
+  p_title: string
+  p_date: string
+  p_amount: number
+  p_odometer_km: number | null
+  p_liters: number | null
+  p_fuel_type: string | null
+  p_full_tank: boolean | null
 }
 
 type DatabaseWithoutInternals = Omit<Database, "__InternalSupabase">

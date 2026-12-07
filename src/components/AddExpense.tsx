@@ -1,8 +1,8 @@
 import { ArrowLeft, Calculator, ChevronRight, MapPin, QrCode, X } from "@/lib/icons";
 import { createContext, useCallback, useContext, useId, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
-import { actions, useAppState } from "@/data/store";
+import { actions, useAppState, type ExpenseEdit } from "@/data/store";
 import { currentOdometer } from "@/data/selectors";
-import type { ExpenseCategory } from "@/data/types";
+import type { Expense, ExpenseCategory } from "@/data/types";
 import { CATEGORIES, CATEGORY_ORDER } from "@/lib/categories";
 import { toISODate, today } from "@/lib/dates";
 import { formatInt, formatMoney, parseDecimal } from "@/lib/format";
@@ -13,22 +13,30 @@ import { showToast } from "@/lib/toast";
  * Step 1 picks the group, step 2 is a short form.
  */
 
-type Ctx = { open: (category?: ExpenseCategory) => void };
-const AddExpenseContext = createContext<Ctx>({ open: () => {} });
+type Ctx = { open: (category?: ExpenseCategory) => void; edit: (expense: Expense) => void };
+const AddExpenseContext = createContext<Ctx>({ open: () => {}, edit: () => {} });
 export const useAddExpense = () => useContext(AddExpenseContext);
 
 export function AddExpenseProvider({ children }: { children: ReactNode }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [category, setCategory] = useState<ExpenseCategory | null>(null);
+  const [editing, setEditing] = useState<Expense>();
   const [session, setSession] = useState(0);
 
   const open = useCallback((initial?: ExpenseCategory) => {
+    setEditing(undefined);
     setCategory(initial ?? null);
     setSession((s) => s + 1);
     dialog.current?.showModal();
   }, []);
+  const edit = useCallback((expense: Expense) => {
+    setEditing(expense);
+    setCategory(expense.category);
+    setSession((s) => s + 1);
+    dialog.current?.showModal();
+  }, []);
   const close = useCallback(() => dialog.current?.close(), []);
-  const value = useMemo(() => ({ open }), [open]);
+  const value = useMemo(() => ({ open, edit }), [open, edit]);
 
   return (
     <AddExpenseContext.Provider value={value}>
@@ -42,7 +50,7 @@ export function AddExpenseProvider({ children }: { children: ReactNode }) {
         }}
       >
         {category ? (
-          <ExpenseForm key={`${session}-${category}`} category={category} onBack={() => setCategory(null)} onDone={close} />
+          <ExpenseForm key={`${session}-${category}`} category={category} expense={editing} onBack={editing ? undefined : () => setCategory(null)} onDone={close} />
         ) : (
           <div className="px-5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-6 sm:pt-5">
             <div className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-line sm:hidden" aria-hidden="true" />
@@ -122,36 +130,41 @@ const fieldBase =
   "w-full rounded-xl border border-line bg-surface-2 px-3.5 outline-none transition placeholder:text-muted/70 focus:border-accent focus:bg-surface";
 const field = `${fieldBase} py-3 text-[15px]`;
 
-function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; onBack: () => void; onDone: () => void }) {
+const fuelTypes = ["Gasolina comum", "Gasolina aditivada", "Gasolina premium", "Etanol", "Diesel S10", "Diesel S500", "GNV", "Eletricidade"];
+
+function ExpenseForm({ category, expense, onBack, onDone }: { category: ExpenseCategory; expense?: Expense; onBack?: () => void; onDone: () => void }) {
   const state = useAppState();
   const meta = CATEGORIES[category];
   const id = useId();
   const isFuel = category === "fuel";
-  const vehicle = state.vehicles.find((v) => v.id === state.activeVehicleId) ?? state.vehicles[0];
-  const lastOdometer = currentOdometer(vehicle, state.expenses.filter((e) => e.vehicleId === vehicle.id));
+  const [vehicleId] = useState(expense?.vehicleId ?? state.activeVehicleId ?? state.vehicles[0]?.id);
+  const vehicle = state.vehicles.find((v) => v.id === vehicleId);
+  const lastOdometer = vehicle ? currentOdometer(vehicle) : 0;
 
-  const [amount, setAmount] = useState("");
-  const [kind, setKind] = useState(meta.kinds[0]);
-  const [title, setTitle] = useState("");
-  const [date, setDate] = useState(toISODate(today()));
-  const [liters, setLiters] = useState("");
-  const [odometer, setOdometer] = useState("");
-  const [fuelType, setFuelType] = useState(vehicle.fuelType === "Etanol" ? "Etanol" : vehicle.fuelType === "Diesel" ? "Diesel" : "Gasolina comum");
-  const [fullTank, setFullTank] = useState(true);
+  const [amount, setAmount] = useState(expense ? String(expense.amount).replace(".", ",") : "");
+  const [kind, setKind] = useState(expense?.kind ?? meta.kinds[0]);
+  const [title, setTitle] = useState(expense?.title ?? "");
+  const [date, setDate] = useState(expense?.date ?? toISODate(today()));
+  const [liters, setLiters] = useState(expense?.liters?.toString().replace(".", ",") ?? "");
+  const [odometer, setOdometer] = useState(expense?.odometerKm?.toString() ?? "");
+  const [fuelType, setFuelType] = useState(expense ? expense.fuelType ?? "" : vehicle?.fuelType === "Etanol" ? "Etanol" : vehicle?.fuelType === "Diesel" ? "Diesel" : "Gasolina comum");
+  const [fullTank, setFullTank] = useState(expense ? expense.fullTank : true);
   const [errors, setErrors] = useState<FormErrors>({});
   const [saving, setSaving] = useState(false);
   const previewAmount = parseDecimal(amount);
   const previewLiters = parseDecimal(liters);
   const pricePerLiter = previewAmount > 0 && previewLiters > 0 ? previewAmount / previewLiters : null;
-  const odoValue = odometer ? Number(odometer.replace(/\D/g, "")) : undefined;
+  const odoText = odometer.trim();
+  const odoValue = odoText ? Number(odoText.replace(/\./g, "")) : undefined;
+  const kinds = expense && !meta.kinds.includes(expense.kind) ? [...meta.kinds, expense.kind] : meta.kinds;
   const numericErrors = {
-    amount: previewAmount > 0 ? undefined : "Informe o valor pago, por exemplo 287,40.",
-    liters: isFuel && !(previewLiters > 0) ? "Informe os litros, por exemplo 42,5." : undefined,
+    amount: Number.isFinite(previewAmount) && (previewAmount > 0 || previewAmount === expense?.amount) ? undefined : "Informe o valor pago, por exemplo 287,40.",
+    liters: isFuel && !(Number.isFinite(previewLiters) && previewLiters > 0) ? "Informe os litros, por exemplo 42,5." : undefined,
     odometer:
       isFuel && odoValue === undefined
         ? "Informe a quilometragem mostrada no painel."
-        : odoValue !== undefined && odoValue < lastOdometer
-          ? `O último registro foi ${formatInt(lastOdometer)} km. Confira o painel do carro.`
+        : odoValue !== undefined && (!/^\d+(?:\.\d{3})*$/.test(odoText) || odoValue > 2147483647)
+          ? "Informe uma quilometragem válida."
           : undefined,
   };
 
@@ -165,26 +178,37 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
     const value = previewAmount;
     const litersValue = previewLiters;
     if (!date) next.date = "Escolha a data do gasto.";
-    else if (date > toISODate(today())) next.date = "Use a data de hoje ou uma data anterior.";
+    else if (date > toISODate(today()) && date !== expense?.date) next.date = "Use a data de hoje ou uma data anterior.";
     setErrors(next);
     if (Object.values(next).some(Boolean)) return;
 
     setSaving(true);
     try {
-      await actions.addExpense({
-        category,
+      const input: ExpenseEdit = {
         kind,
         title: title.trim() || kind,
         date,
         amount: Math.round(value * 100) / 100,
-        ...(isFuel && litersValue ? { liters: litersValue } : {}),
+        liters: isFuel ? litersValue : expense?.liters,
         ...(odoValue !== undefined ? { odometerKm: odoValue } : {}),
-        ...(isFuel ? { fuelType, fullTank } : {}),
-      });
-      showToast(`${formatMoney(value)} salvo em ${meta.label}`);
+        ...(isFuel ? { fuelType: fuelType || undefined, fullTank } : {}),
+      };
+      if (expense) {
+        await actions.updateExpense(expense.id, input);
+      } else {
+        if (!vehicleId) throw new Error("Veículo não encontrado.");
+        await actions.addExpense({ ...input, category }, vehicleId);
+      }
+      showToast(expense ? "Gasto atualizado" : `${formatMoney(value)} salvo em ${meta.label}`);
       onDone();
-    } catch {
-      showToast("Não foi possível salvar o gasto. Tente novamente.");
+    } catch (error) {
+      if (error && typeof error === "object" && "message" in error && typeof error.message === "string" && error.message.startsWith("A quilometragem")) {
+        const message = error.message;
+        setErrors((previous) => ({ ...previous, odometer: message }));
+        showToast(message);
+      } else {
+        showToast("Não foi possível salvar o gasto. Tente novamente.");
+      }
     } finally {
       setSaving(false);
     }
@@ -201,7 +225,7 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
     <form onSubmit={submit} noValidate className="flex max-h-[inherit] flex-col">
       <div className="shrink-0 px-5 pt-3 sm:px-6 sm:pt-5">
         <div className="mx-auto mb-3 h-1.5 w-10 rounded-full bg-line sm:hidden" aria-hidden="true" />
-        <SheetHeader title={meta.label} onBack={onBack} onClose={onDone} />
+        <SheetHeader title={expense ? `Editar gasto · ${meta.label}` : meta.label} onBack={onBack} onClose={onDone} />
       </div>
 
       <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pb-3 sm:px-6">
@@ -226,11 +250,11 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
         </div>
         {err("amount")}
 
-        {meta.kinds.length > 1 && (
+        {kinds.length > 1 && (
           <fieldset className="mt-4">
             <legend className="text-sm font-semibold">Tipo</legend>
             <div className="mt-1.5 flex flex-wrap gap-2">
-              {meta.kinds.map((k) => (
+              {kinds.map((k) => (
                 <label key={k} className="cursor-pointer">
                   <input type="radio" name={`${id}-kind`} value={k} checked={kind === k} onChange={() => setKind(k)} className="peer sr-only" />
                   <span className="inline-block rounded-full px-3.5 py-2 text-sm font-semibold ring-1 ring-line transition peer-checked:bg-night peer-checked:text-white peer-checked:ring-night peer-focus-visible:outline-2 peer-focus-visible:outline-accent">
@@ -247,14 +271,9 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
             <label htmlFor={`${id}-fuel-type`} className="col-span-2 text-sm font-semibold">
               Combustível
               <select id={`${id}-fuel-type`} value={fuelType} onChange={(e) => setFuelType(e.target.value)} className={`${field} mt-1.5`}>
-                <option>Gasolina comum</option>
-                <option>Gasolina aditivada</option>
-                <option>Gasolina premium</option>
-                <option>Etanol</option>
-                <option>Diesel S10</option>
-                <option>Diesel S500</option>
-                <option>GNV</option>
-                <option>Eletricidade</option>
+                {expense && <option value="">Não informado</option>}
+                {expense?.fuelType && !fuelTypes.includes(expense.fuelType) && <option>{expense.fuelType}</option>}
+                {fuelTypes.map((type) => <option key={type}>{type}</option>)}
               </select>
             </label>
             <div>
@@ -293,9 +312,19 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
             <p className="col-span-2 -mt-1 text-xs text-muted">Com tanque cheio, litros e km calculam o consumo e o custo por km.</p>
             <label className="col-span-2 flex cursor-pointer items-center justify-between rounded-xl bg-surface-2 px-3.5 py-3 text-sm font-semibold">
               Completou o tanque?
-              <input type="checkbox" checked={fullTank} onChange={(e) => setFullTank(e.target.checked)} className="peer sr-only" />
+              <input type="checkbox" checked={fullTank ?? true} onChange={(e) => setFullTank(e.target.checked)} className="peer sr-only" />
               <span className="relative h-7 w-12 rounded-full bg-line transition peer-checked:bg-accent after:absolute after:top-1 after:left-1 after:h-5 after:w-5 after:rounded-full after:bg-white after:transition peer-checked:after:translate-x-5" />
             </label>
+          </div>
+        )}
+
+        {!isFuel && expense && (
+          <div className="mt-4">
+            <label htmlFor={`${id}-odo`} className="text-sm font-semibold">Km no painel <span className="font-normal text-muted">(opcional)</span></label>
+            <input id={`${id}-odo`} inputMode="numeric" value={odometer} onChange={(e) => setOdometer(e.target.value)}
+              onBlur={() => validateNumericField("odometer")} className={`${field} num mt-1.5`}
+              aria-invalid={!!errors.odometer} aria-describedby={errors.odometer ? `${id}-odometer-err` : undefined} />
+            {err("odometer")}
           </div>
         )}
 
@@ -318,7 +347,7 @@ function ExpenseForm({ category, onBack, onDone }: { category: ExpenseCategory; 
 
       <div className="shrink-0 px-5 pt-3 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-6">
         <button type="submit" disabled={saving} className="w-full rounded-2xl bg-accent px-5 py-4 text-base font-bold text-white transition hover:brightness-110 active:scale-[.99] disabled:opacity-60">
-          {saving ? "Salvando…" : "Salvar gasto"}
+          {saving ? "Salvando…" : expense ? "Salvar alterações" : "Salvar gasto"}
         </button>
       </div>
     </form>
