@@ -164,7 +164,7 @@ function Metric({ icon: Icon, tone, label, value, hint, hintTone }: MetricData) 
         <span className={`grid h-7 w-7 shrink-0 place-items-center rounded-full ${tone}`}>
           <Icon className="h-4 w-4" />
         </span>
-        <span className="truncate">{label}</span>
+        <span className="line-clamp-2">{label}</span>
       </div>
       <p className="num mt-2.5 truncate text-xl font-bold">{value}</p>
       <p className={`num mt-0.5 truncate text-xs font-semibold ${HINT_TONE[hintTone]}`}>{hint}</p>
@@ -197,7 +197,7 @@ function CarTimeline({ expenses }: { expenses: Expense[] }) {
 
   return (
     <div>
-      <div role="group" aria-label="Filtrar por categoria" className="-mx-4 flex gap-2 overflow-x-auto px-4 py-1 [scrollbar-width:none] sm:mx-0 sm:px-0 [&::-webkit-scrollbar]:hidden">
+      <div role="group" aria-label="Filtrar por categoria" className="flex flex-wrap gap-2 py-1">
         {FILTERS.map((f) => (
           <button
             key={f.id}
@@ -233,7 +233,7 @@ function CarTimeline({ expenses }: { expenses: Expense[] }) {
                       <Icon className="h-5 w-5" />
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block truncate text-[15px] font-bold">{expense.title}</span>
+                      <span className="line-clamp-2 text-[15px] font-bold [overflow-wrap:anywhere]">{expense.title}</span>
                       <span className="num block truncate text-xs text-muted">{sub}</span>
                     </span>
                     <span className="shrink-0 text-right">

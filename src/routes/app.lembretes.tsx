@@ -81,31 +81,21 @@ function RemindersPage() {
           <Plus className="h-4 w-4" /> Novo lembrete
         </button>
       </PageHeader>
-      <ReminderSuggestions
-        reminders={reminders}
-        onConfigure={(nextPreset) => {
-          setPreset(nextPreset);
-          setEditing("new");
-        }}
-      />
       {reminders.length ? (
         <div className="grid grid-cols-1 gap-7 lg:grid-cols-3 lg:gap-5 [&>*]:min-w-0">
           {ORDER.map((status) => {
             const list = reminders.filter((r) => r.status === status);
+            if (!list.length) return null;
             return (
               <section key={status} aria-labelledby={`st-${status}`}>
                 <h2 id={`st-${status}`} className={`mb-2 flex items-center gap-1.5 text-xs font-bold tracking-[0.08em] uppercase ${STATUS_META[status].chip}`}>
                   {STATUS_META[status].label} · {list.length}
                 </h2>
-                {list.length ? (
-                  <div className="divide-y divide-line border-y border-line bg-surface sm:rounded-xl sm:border">
-                    {list.map((r) => (
-                      <ReminderItem key={r.id} reminder={r} onEdit={() => setEditing(r)} />
-                    ))}
-                  </div>
-                ) : (
-                  <p className="border-y border-line bg-surface p-4 text-sm text-muted sm:rounded-xl sm:border">Nada por aqui.</p>
-                )}
+                <div className="divide-y divide-line border-y border-line bg-surface sm:rounded-xl sm:border">
+                  {list.map((r) => (
+                    <ReminderItem key={r.id} reminder={r} onEdit={() => setEditing(r)} />
+                  ))}
+                </div>
               </section>
             );
           })}
@@ -113,6 +103,13 @@ function RemindersPage() {
       ) : (
         <p className="border-y border-line bg-surface p-8 text-center text-muted sm:rounded-xl sm:border">Nenhum lembrete para este carro.</p>
       )}
+      <ReminderSuggestions
+        reminders={reminders}
+        onConfigure={(nextPreset) => {
+          setPreset(nextPreset);
+          setEditing("new");
+        }}
+      />
     </>
   );
 }
@@ -121,22 +118,22 @@ function ReminderSuggestions({ reminders, onConfigure }: { reminders: Reminder[]
   const available = PRESETS.filter((preset) => !reminders.some((reminder) => reminder.title.toLocaleLowerCase() === preset.title.toLocaleLowerCase()));
   if (!available.length) return null;
   return (
-    <section className="mb-7" aria-labelledby="suggestions-title">
+    <section className="mt-6 pb-[env(safe-area-inset-bottom)] lg:pb-0" aria-labelledby="suggestions-title">
       <h2 id="suggestions-title" className="text-base font-bold">Lembretes úteis para todo motorista</h2>
       <p className="mt-1 text-sm text-muted">Escolha um modelo e ajuste a data ou quilometragem.</p>
       <div className="mt-3 grid divide-y divide-line border-y border-line bg-surface sm:grid-cols-2 sm:gap-2 sm:divide-y-0 sm:border-0 sm:bg-transparent lg:grid-cols-3">
         {available.map((preset) => {
           const Icon = preset.dueType === "km" ? Wrench : FileText;
           return (
-            <button key={preset.title} type="button" onClick={() => onConfigure(preset)} className="flex items-center gap-3 py-3.5 text-left sm:rounded-xl sm:border sm:border-line sm:bg-surface sm:px-4 sm:hover:bg-surface-2">
-              <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-full ${preset.dueType === "km" ? "bg-maintenance/16 text-maintenance-fg" : "bg-documents/14 text-documents-fg"}`}>
-                <Icon className="h-5 w-5" />
+            <button key={preset.title} type="button" onClick={() => onConfigure(preset)} className="flex min-w-0 items-center gap-2 px-3 py-2 text-left sm:rounded-xl sm:border sm:border-line sm:bg-surface sm:hover:bg-surface-2">
+              <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-full ${preset.dueType === "km" ? "bg-maintenance/16 text-maintenance-fg" : "bg-documents/14 text-documents-fg"}`}>
+                <Icon className="h-4 w-4" />
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block text-sm font-bold">{preset.title}</span>
                 <span className="mt-0.5 block text-xs text-muted">Por {preset.dueType === "km" ? "quilometragem" : "data"}</span>
               </span>
-              <span className="text-xs font-bold text-accent-ink">Configurar</span>
+              <span className="shrink-0 text-xs font-bold text-accent-ink">Configurar</span>
             </button>
           );
         })}

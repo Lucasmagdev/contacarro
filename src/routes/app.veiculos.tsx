@@ -60,16 +60,18 @@ function VehiclesPage() {
                     aria-label={`Selecionar ${vehicle.nickname}`}
                   >
                     <span className={`grid h-12 w-12 shrink-0 place-items-center rounded-2xl ${active ? "bg-accent text-white" : "bg-surface-2 text-muted"}`}>
-                      {active ? <Check className="h-6 w-6" /> : <span className="num text-sm font-extrabold">{vehicle.year}</span>}
+                      <span className="num text-sm font-extrabold">{vehicle.year}</span>
                     </span>
                     <span className="min-w-0 flex-1">
                       <span className="flex items-center gap-2">
                         <span className="truncate text-base font-bold">{vehicle.nickname}</span>
-                        {active && <span className="rounded-full bg-accent/10 px-2 py-0.5 text-[11px] font-bold text-accent-ink">Em uso</span>}
+                        {active && <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-accent/10 px-2 py-0.5 text-[11px] font-bold text-accent-ink"><Check className="h-3 w-3" aria-hidden="true" /> Em uso</span>}
                       </span>
                       <span className="mt-1 block truncate text-sm text-muted">{[vehicle.make, vehicle.model].filter(Boolean).join(" ")}</span>
-                      <span className="num mt-2 block text-xs font-semibold text-muted">
-                        {[vehicle.plate, formatKm(vehicle.odometerKm), vehicle.fuelType].filter(Boolean).join(" · ")}
+                      <span className="num mt-2 flex flex-wrap gap-x-2 text-xs font-semibold text-muted sm:gap-x-1">
+                        {[vehicle.plate, formatKm(vehicle.odometerKm), vehicle.fuelType].filter(Boolean).map((detail, index) => (
+                          <span key={index} className="whitespace-nowrap">{index > 0 && <span className="hidden sm:inline">· </span>}{detail}</span>
+                        ))}
                       </span>
                     </span>
                   </button>

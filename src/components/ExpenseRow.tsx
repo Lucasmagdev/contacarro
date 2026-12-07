@@ -19,11 +19,11 @@ export function ExpenseRow({ expense, onRemove }: Props) {
           <Icon className="h-[18px] w-[18px]" />
         </span>
         <div className="min-w-0">
-          <p className="truncate text-[15px] font-semibold">{expense.title}</p>
-          <p className="num mt-0.5 truncate text-sm text-muted">
-            <span className="lg:hidden">{formatDayMonth(expense.date)} · </span>
-            {expense.kind}
-            {expense.liters ? ` · ${liters.format(expense.liters)} L` : ""}
+          <p className="line-clamp-2 text-[15px] font-semibold [overflow-wrap:anywhere]">{expense.title}</p>
+          <p className="num mt-0.5 flex flex-wrap items-baseline gap-x-1 text-xs text-muted lg:text-sm">
+            <span className="lg:hidden">{formatDayMonth(expense.date)} ·</span>
+            <span className={expense.liters ? "hidden lg:inline" : "inline"}>{expense.kind}</span>
+            {expense.liters ? <span className="whitespace-nowrap"><span className="hidden lg:inline">· </span>{liters.format(expense.liters)} L</span> : null}
           </p>
         </div>
       </div>

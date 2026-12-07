@@ -69,7 +69,7 @@ function HistoryPage() {
       <PageHeader title="Histórico" description={`Todos os gastos de ${vehicle.nickname}`} />
 
       <div
-        className="-mx-4 mb-5 flex overflow-x-auto border-b border-line px-4 [scrollbar-width:none] sm:mx-0 sm:px-0 [&::-webkit-scrollbar]:hidden"
+        className="-mx-4 mb-5 flex flex-wrap gap-1 border-b border-line px-4 pb-2 sm:mx-0 sm:gap-0 sm:px-0 sm:pb-0"
         role="group"
         aria-label="Filtrar por categoria"
       >
@@ -81,8 +81,8 @@ function HistoryPage() {
               type="button"
               aria-pressed={active}
               onClick={() => setFilter(chip.key)}
-              className={`flex shrink-0 items-center gap-2 border-b-2 px-4 py-2.5 text-sm font-medium transition ${
-                active ? "border-accent font-bold text-accent-ink" : "border-transparent text-muted hover:text-ink"
+              className={`flex shrink-0 items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium transition sm:rounded-none sm:border-b-2 ${
+                active ? "bg-accent/10 font-bold text-accent-ink sm:border-accent sm:bg-transparent" : "text-muted hover:text-ink sm:border-transparent"
               }`}
             >
               {chip.dot && <span className={`h-2 w-2 rounded-full ${chip.dot}`} />}
