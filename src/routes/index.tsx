@@ -164,10 +164,9 @@ function HomePage() {
                   className="pointer-events-none absolute inset-0 m-auto h-64 w-64 rounded-full bg-accent/40 blur-[90px]"
                   aria-hidden="true"
                 />
-                <div className="relative mx-auto w-40 sm:w-52 lg:w-56">
+                <div className="relative mx-auto w-52 sm:w-60 lg:w-64">
                   <PhoneVideo
                     name="t01"
-                    cropTop={0.09}
                     alt="Gravação do app: painel do mês com gastos, custo por km, consumo e linha do tempo."
                   />
                 </div>

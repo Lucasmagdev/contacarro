@@ -22,9 +22,9 @@ function MobileCarousel() {
     <div className="-mx-4 mt-8 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3 [scrollbar-width:none] lg:hidden [&::-webkit-scrollbar]:hidden">
       {SLIDES.map((slide) => (
         <article key={slide.name} className="w-[80%] max-w-[21rem] shrink-0 snap-center rounded-3xl bg-white/[0.045] p-4 ring-1 ring-white/10 sm:w-[21rem]">
-          <div className="grid aspect-[4/5] place-items-center overflow-hidden rounded-2xl bg-[#0d1624]">
+          <div className={`grid place-items-center overflow-hidden rounded-2xl bg-[#0d1624] ${slide.kind === "phone" ? "aspect-[3/5]" : "aspect-[4/5]"}`}>
             {slide.kind === "phone" ? (
-              <div className="w-[54%]">
+              <div className="w-[74%] max-w-[15rem] py-3">
                 <PhoneVideo name={slide.name} alt={slide.alt} className="max-w-none" />
               </div>
             ) : (

@@ -9,11 +9,11 @@ export function FinalCta() {
   return (
     <section aria-labelledby="cta-title" className="pt-10 sm:pt-24">
       <Reveal>
-        <div className="relative overflow-hidden rounded-[2rem] bg-[#071426] px-6 py-14 ring-1 ring-white/15 sm:px-12 sm:py-20">
-          <div className="pointer-events-none absolute -top-10 right-6 hidden w-60 lg:block" aria-hidden="true">
+        <div className="relative overflow-hidden rounded-[2rem] bg-[#071426] px-6 py-14 ring-1 ring-white/15 sm:px-12 sm:py-20 lg:min-h-[32rem]">
+          <div className="pointer-events-none absolute right-10 top-1/2 hidden w-52 -translate-y-1/2 lg:block" aria-hidden="true">
             <PhoneVideo name="t09" alt="" className="max-w-none" />
           </div>
-          <div className="relative max-w-xl">
+          <div className="relative max-w-xl lg:max-w-[60%]">
             <p className="text-sm font-bold text-[#8eb0ff]">Grátis para começar</p>
             <h2 id="cta-title" className="mt-2 text-3xl leading-[1.08] font-extrabold tracking-[-0.03em] text-balance sm:text-5xl">
               Descubra quanto seu carro <span className="text-[#8eb0ff]">realmente custa</span>.
