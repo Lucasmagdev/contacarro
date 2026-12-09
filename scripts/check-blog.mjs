@@ -26,6 +26,28 @@ const words = (text) => text.trim().split(/\s+/u).filter(Boolean).length;
 const problems = [];
 const rows = [];
 const slugs = new Set();
+const incoming = new Map(blogArticles.map(a => [a.slug, 0]));
+for (const a of blogArticles) {
+  const links = a.sections.flatMap(s => s.contextualLink ? [s.contextualLink] : []);
+  if (links.length !== 2 || new Set(links.map(l => l.href)).size !== 2) problems.push(`${a.slug}: esperados dois destinos contextuais distintos`);
+  for (const link of links) {
+    const slug = link.href.replace(/^\/blog\//, '').replace(/\/$/, '');
+    if (!incoming.has(slug) || slug === a.slug) problems.push(`${a.slug}: destino contextual inválido ${link.href}`);
+    else incoming.set(slug, incoming.get(slug) + 1);
+    if (!a.sections.some(s => s.text.includes(link.label))) problems.push(`${a.slug}: âncora fora do texto`);
+  }
+}
+for (const [slug, count] of incoming) if (!count) problems.push(`${slug}: sem links contextuais recebidos`);
+const reached = new Set();
+function visit(slug) {
+  if (reached.has(slug)) return;
+  reached.add(slug);
+  for (const s of blogArticles.find(a => a.slug === slug)?.sections ?? []) {
+    if (s.contextualLink) visit(s.contextualLink.href.replace(/^\/blog\//, '').replace(/\/$/, ''));
+  }
+}
+visit(blogArticles[0].slug);
+if (reached.size !== blogArticles.length) problems.push(`Malha desconectada: ${reached.size}/${blogArticles.length} artigos alcançáveis`);
 for (const a of blogArticles) {
   const prose = [a.title, ...a.intro, a.scenario, ...a.sections.flatMap(s => [s.title, s.text, ...(s.items ?? []), s.recommendation ? `${s.recommendation.text} ${s.recommendation.label}` : '']), 'Converse com o ContaCarro', a.next, 'Veja os recursos do ContaCarro', 'Perguntas frequentes', ...a.faq.flat() ].join(' ');
   const count = words(prose);
@@ -69,6 +91,10 @@ if (process.argv.includes('--server') || process.argv.includes('--live')) {
     check(html.includes('href="/#recursos"'), 'link do serviço ausente');
     check(html.includes('name="assunto"') && html.includes(`value="${a.title}"`), 'assunto do formulário não preenchido');
     const body = html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1] ?? '';
+    check((body.match(/data-contextual-link="true"/g) ?? []).length === 2, 'links contextuais ausentes do HTML');
+    for (const section of a.sections) {
+      if (section.contextualLink) check(body.includes(`href="${section.contextualLink.href}" data-contextual-link="true"`), 'destino contextual não renderizado');
+    }
     const text = body.replace(/<(form|figcaption|summary)\b[^>]*>[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, ' ').replace(/&[^;]+;/g, ' ').replace(/\s+/g, ' ').trim();
     const renderedWords = words(text);
     rows[index].renderedWords = renderedWords;

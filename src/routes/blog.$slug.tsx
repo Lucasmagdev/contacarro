@@ -88,7 +88,11 @@ function ArticlePage() {
           {article.sections.map((section) => (
             <section key={section.title} className="space-y-3 pt-2">
               <h2 className="text-2xl font-bold tracking-tight">{section.title}</h2>
-              {section.text.split("\n").map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              {section.text.split("\n").map((paragraph) => {
+                const link = section.contextualLink;
+                const start = link ? paragraph.indexOf(link.label) : -1;
+                return <p key={paragraph}>{link && start >= 0 ? <>{paragraph.slice(0, start)}<a className={linkStyle} href={link.href} data-contextual-link="true">{link.label}</a>{paragraph.slice(start + link.label.length)}</> : paragraph}</p>;
+              })}
               {section.items && (
                 <ul className="list-disc space-y-2 pl-6">{section.items.map((item) => <li key={item}>{item}</li>)}</ul>
               )}
