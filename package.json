@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
-    "build": "vite build && node scripts/generate-sw.mjs",
+    "build": "vite build && node scripts/prepare-netlify.mjs && node scripts/generate-sw.mjs",
     "preview": "serve .output/public -s -l 4173",
     "typecheck": "tsc --noEmit",
     "test:rls": "node scripts/test-supabase-isolation.mjs",

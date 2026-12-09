@@ -1,1 +1,1 @@
-/* /index.html 200
+# O handler SSR atende rotas e devolve 404; não usar fallback universal para index.html.

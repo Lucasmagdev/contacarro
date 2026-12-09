@@ -5,10 +5,10 @@ const output = ".output/public";
 const result = await generateSW({
   globDirectory: output,
   globPatterns: ["**/*.{html,js,css,svg,png,webp,woff2}"],
-  globIgnores: ["sw.js", "workbox-*.js"],
+  globIgnores: ["sw.js", "workbox-*.js", "blog/**", "blog-capas/**"],
   swDest: `${output}/sw.js`,
-  navigateFallback: "/index.html",
-  navigateFallbackDenylist: [/^\/_serverFn\//, /^\/api\//],
+  navigateFallback: "/app-shell.html",
+  navigateFallbackDenylist: [/^\/_serverFn\//, /^\/api\//, /^\/blog(?:\/|$)/],
   cleanupOutdatedCaches: true,
   clientsClaim: true,
   skipWaiting: true,

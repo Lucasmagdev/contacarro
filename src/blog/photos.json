@@ -1,0 +1,92 @@
+{
+  "dashboard": {
+    "author": "Mike Bird",
+    "href": "https://www.pexels.com/photo/black-car-instrument-cluster-panel-945443/",
+    "src": "/blog-capas/dashboard.jpg",
+    "alt": "Painel de instrumentos de um carro"
+  },
+  "receipts": {
+    "author": "kaboompics",
+    "href": "https://www.pexels.com/photo/a-close-up-shot-of-a-person-using-a-calculator-7680748/",
+    "src": "/blog-capas/receipts.jpg",
+    "alt": "Calculadora e documentos usados para conferir despesas"
+  },
+  "maintenance": {
+    "author": "Artem Podrez",
+    "href": "https://www.pexels.com/photo/mechanic-looking-at-the-engine-of-the-car-8985452/",
+    "src": "/blog-capas/maintenance.jpg",
+    "alt": "Profissional trabalhando na manutenção de um veículo"
+  },
+  "parking": {
+    "author": "Tony  Wu",
+    "href": "https://www.pexels.com/photo/cars-parked-on-parking-lot-17051849/",
+    "src": "/blog-capas/parking.jpg",
+    "alt": "Carros estacionados em um espaço de estacionamento"
+  },
+  "usedcar": {
+    "href": "https://www.pexels.com/photo/cars-parked-in-front-of-store-during-night-time-12700837/",
+    "src": "/blog-capas/usedcar.jpg",
+    "author": "Erik Mclean",
+    "alt": "Carros usados expostos em uma revenda iluminada"
+  },
+  "contracts": {
+    "author": "Kindel Media",
+    "href": "https://www.pexels.com/photo/a-person-holding-a-pen-7054517/",
+    "src": "/blog-capas/contracts.jpg",
+    "alt": "Pessoa assinando um documento sobre uma mesa"
+  },
+  "fuel": {
+    "author": "ClickerHappy",
+    "href": "https://www.pexels.com/photo/car-refill-transportation-gas-9796/",
+    "src": "/blog-capas/fuel.jpg",
+    "alt": "Abastecimento de combustível em um veículo"
+  },
+  "road": {
+    "href": "https://www.pexels.com/photo/black-asphalt-road-surrounded-by-green-grass-614484/",
+    "src": "/blog-capas/road.jpg",
+    "author": "Tiana",
+    "alt": "Estrada em paisagem rural entre montanhas"
+  },
+  "driver": {
+    "href": "https://www.pexels.com/photo/two-men-driving-in-a-car-on-a-road-28336659/",
+    "src": "/blog-capas/driver.jpg",
+    "author": "Orhan Pergel",
+    "alt": "Duas pessoas em um carro durante uma viagem"
+  },
+  "computer": {
+    "author": "Daniil Komov",
+    "href": "https://www.pexels.com/photo/close-up-of-computer-screen-with-code-displayed-34803966/",
+    "src": "/blog-capas/computer.jpg",
+    "alt": "Código exibido na tela de um computador"
+  },
+  "clinic": {
+    "author": "Cedric Fauntleroy",
+    "href": "https://www.pexels.com/photo/a-receptionist-and-a-practitioner-at-the-reception-4269274/",
+    "src": "/blog-capas/clinic.jpg",
+    "alt": "Recepção de uma clínica com profissionais"
+  },
+  "spreadsheet": {
+    "author": "Tima Miroshnichenko",
+    "href": "https://www.pexels.com/photo/business-data-printout-on-white-paper-6694560/",
+    "src": "/blog-capas/spreadsheet.jpg",
+    "alt": "Relatório de dados impresso em papel"
+  },
+  "tire": {
+    "author": "Gustavo Fring",
+    "href": "https://www.pexels.com/photo/man-in-blue-coveralls-standing-beside-an-orange-car-checking-on-the-tire-6870331/",
+    "src": "/blog-capas/tire.jpg",
+    "alt": "Profissional examinando o pneu de um carro"
+  },
+  "keys": {
+    "author": "Negative Space",
+    "href": "https://www.pexels.com/photo/person-in-grey-shirt-handing-keys-97079/",
+    "src": "/blog-capas/keys.jpg",
+    "alt": "Mão segurando uma chave de carro"
+  },
+  "office": {
+    "author": "Startup Stock Photos",
+    "href": "https://www.pexels.com/photo/man-using-macbook-while-holding-pen-7061/",
+    "src": "/blog-capas/office.jpg",
+    "alt": "Pessoa trabalhando com computador e anotações"
+  }
+}

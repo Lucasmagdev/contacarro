@@ -4,6 +4,7 @@ import { routeTree } from "./routeTree.gen";
 export const getRouter = () =>
   createRouter({
     routeTree,
+    trailingSlash: "preserve",
     scrollRestoration: true,
   });
 

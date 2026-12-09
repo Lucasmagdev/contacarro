@@ -1,22 +1,17 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import { articleUrl, blogArticles } from "./src/blog/articles";
 
 export default defineConfig({
-  // Fixa o preset: sem isso o Nitro detecta a Netlify e gera .netlify/functions,
-  // o que quebra o prerender. Saída estática fica em .output/public.
-  nitro: { preset: "cloudflare-module" },
+  nitro: {
+    preset: "netlify",
+    output: { publicDir: ".output/public" },
+  },
   tanstackStart: {
-    spa: {
-      enabled: true,
-      maskPath: "/app",
-      prerender: {
-        outputPath: "/index.html",
-        crawlLinks: true,
-      },
-    },
-    prerender: {
-      enabled: true,
-      crawlLinks: true,
-      failOnError: true,
-    },
+    pages: [
+      { path: "/blog/" },
+      ...blogArticles.map((article) => ({ path: articleUrl(article.slug) })),
+    ],
+    spa: { enabled: false },
+    prerender: { enabled: false },
   },
 });

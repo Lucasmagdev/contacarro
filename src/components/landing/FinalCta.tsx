@@ -61,6 +61,7 @@ export function LandingFooter() {
                 Perguntas
               </a>
             </li>
+            <li><a href="/blog/" className={linkClass}>Blog</a></li>
           </ul>
         </nav>
         <nav aria-label="Conta">

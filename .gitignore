@@ -12,4 +12,5 @@ dist
 *.apk
 tmp
 .tanstack
+.netlify
 

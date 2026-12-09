@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow"><title>Contato | ContaCarro</title>
+  <style>body{font:18px/1.6 system-ui,sans-serif;color:#14283d;background:#f4f7fb;margin:0;padding:3rem 1.5rem}main{max-width:38rem;margin:auto}a{color:#15558d}</style>
+</head>
+<body>
+  <main>
+    <h1>Obrigado pelo contato</h1>
+    <p>Depois do envio pelo formulário, sua mensagem fica registrada para a equipe do ContaCarro.</p>
+    <p><a href="/blog/">Voltar aos guias do ContaCarro</a></p>
+  </main>
+  <!-- A Netlify detecta o contrato do formulário no HTML estático; as páginas SSR usam os mesmos campos. -->
+  <form hidden name="contato-blog" method="POST" data-netlify="true" netlify-honeypot="checagem" action="/contato-blog.html">
+    <input type="hidden" name="form-name" value="contato-blog">
+    <input name="checagem"><input name="assunto"><input type="email" name="email"><textarea name="mensagem"></textarea>
+  </form>
+</body>
+</html>

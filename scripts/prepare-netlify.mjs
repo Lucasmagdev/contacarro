@@ -1,0 +1,48 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+const root = process.cwd();
+const publicDir = path.join(root, '.output/public');
+const functionDir = path.join(root, '.netlify/functions-internal/server');
+const handler = (await import(pathToFileURL(path.join(functionDir, 'main.mjs')).href)).default;
+const origin = 'https://contacarro.com';
+
+// A landing e o shell offline também são renderizados no servidor durante o build.
+for (const [url, file] of [['/', 'index.html'], ['/app', 'app-shell.html']]) {
+  const response = await handler(new Request(origin + url));
+  if (!response.ok) throw new Error(`Falha ao gerar ${url}: ${response.status}`);
+  const html = await response.text();
+  if (!html.includes('<html')) throw new Error(`Resposta sem HTML: ${url}`);
+  await fs.writeFile(path.join(publicDir, file), html);
+}
+
+// Artigos passam pelo SSR do Nitro a cada requisição, inclusive para crawlers sem JavaScript.
+await fs.writeFile(path.join(functionDir, 'server.mjs'), `
+import render from './main.mjs';
+export const config = {
+  name: 'server handler', path: '/*', nodeBundler: 'none', includedFiles: ['**'],
+  excludedPath: ['/.netlify/*', '/assets/*', '/blog-capas/*', '/brand/*'], preferStatic: true,
+};
+export default async function handler(request) {
+  const url = new URL(request.url);
+  if ((url.pathname === '/blog' || url.pathname.startsWith('/blog/')) && !url.pathname.endsWith('/')) {
+    url.pathname += '/';
+    return new Response(null, { status: 301, headers: { Location: url.href } });
+  }
+  const response = await render(request);
+  if (url.pathname.startsWith('/blog/')) response.headers.set('X-ContaCarro-Rendering', 'server');
+  return response;
+}
+`.trimStart());
+
+const pages = await handler(new Request(origin + '/blog/'));
+const indexHtml = await pages.text();
+if (!pages.ok) throw new Error(`Índice do blog: ${pages.status}`);
+const paths = new Set(['/', '/blog/', ...[...indexHtml.matchAll(/href="(\/blog\/[^"?#]+\/)"/g)].map(m => m[1])]);
+if (paths.size !== 60) throw new Error(`Esperadas 58 páginas + índice + home; encontradas ${paths.size}`);
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...paths].map(p => `  <url><loc>${origin}${p}</loc></url>`).join('\n')}\n</urlset>\n`;
+await fs.writeFile(path.join(publicDir, 'sitemap.xml'), sitemap);
+// A antiga regra de SPA não pode interceptar o SSR nem transformar erros em respostas 200.
+await fs.writeFile(path.join(publicDir, '_redirects'), '');
+console.log(`[Netlify] SSR pronto; sitemap com ${paths.size} URLs; shell offline gerado.`);
