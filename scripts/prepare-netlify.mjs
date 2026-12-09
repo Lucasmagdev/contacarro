@@ -22,7 +22,7 @@ await fs.writeFile(path.join(functionDir, 'server.mjs'), `
 import render from './main.mjs';
 export const config = {
   name: 'server handler', path: '/*', nodeBundler: 'none', includedFiles: ['**'],
-  excludedPath: ['/.netlify/*', '/assets/*', '/blog-capas/*', '/brand/*', '/contato-blog.html'], preferStatic: true,
+  excludedPath: ['/.netlify/*', '/assets/*', '/blog-capas/*', '/brand/*', '/contato-blog.html', '/sitemap.xml', '/robots.txt'], preferStatic: true,
 };
 export default async function handler(request) {
   const url = new URL(request.url);
