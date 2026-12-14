@@ -94,4 +94,40 @@ Lançar uma recarga pré-paga como gasto e também lançar cada passagem repete 
 Tag em dois carros precisa de dois controles?|Cada passagem deve ficar associada ao carro usado. Depois você pode consolidar os dois totais em um único resumo.
 Registro pedágio na viagem ou no mês?|Pode aparecer nos dois relatórios se ambos apontarem para o mesmo lançamento. Evite cadastrar dois gastos separados pelo mesmo pedágio.
 Como lidar com um valor pendente?|Marque como pendente até conferir a cobrança definitiva e preserve a data da passagem para identificar o deslocamento correto.
+
+Taxas de emplacamento: o que somar ao comprar o carro?|contracts
+Liste taxas de registro, placas e despachante ao comprar um carro para separar custos iniciais de documentação do valor do veículo.
+Para organizar as taxas de emplacamento, some todos os pagamentos ligados ao registro inicial do veículo antes de colocá-lo em circulação. Separe o valor de compra do carro das cobranças de documentação, placas, vistorias e serviços de terceiros. Assim você enxerga o custo real de saída e evita misturar gastos únicos com a rotina mensal.
+Os valores e exigências mudam conforme o estado e o tipo de compra, nova ou usada.|Separar cada guia paga facilita conferir recibos e comparar quanto custou colocar o carro em dia.
+Imagine uma compradora que fechou um carro usado e precisou pagar guia de transferência, vistoria e novas placas, somando R$ 950 além do preço do veículo. Ao registrar esses itens juntos em documentação inicial, ela não confunde essa despesa única com o gasto mensal de uso nos primeiros meses.
+Quais cobranças levantar antes de fechar?|Consulte no Detran do seu estado as guias oficiais exigidas para registro, vistoria e emissão de documentos.|Peça por escrito o valor das placas e confirme se há cobrança separada de instalação.|Anote à parte o honorário de despachante ou taxa administrativa cobrada pela loja.
+Como conferir o total pago?|Guarde cada guia quitada com o respectivo comprovante bancário em uma pasta da compra.|Compare o valor cobrado pela loja com as guias oficiais emitidas em nome do veículo.|Lance as taxas na categoria de documentação inicial, separadas das parcelas ou do preço do carro.
+Somar taxas de emplacamento ao valor do veículo sem detalhamento distorce o preço de compra e dificulta futuras comparações. Outro erro é pagar pacotes fechados sem pedir a lista de cada serviço e a cópia das guias oficiais quitadas.
+Emplacamento entra no gasto mensal de uso?|Não convém misturar. Registre como custo inicial de aquisição para não distorcer a média dos primeiros meses de uso.
+Carro usado também tem taxas iniciais?|Sim. Em geral envolve transferência, vistoria e eventual troca de placas, conforme as regras do órgão estadual de trânsito.
+Posso estimar antes de comprar?|Sim, marque os valores como previsão até consultar as guias oficiais e substitua pelos comprovantes quando efetivar o pagamento.
+
+Lavagem do carro: como entrar no orçamento mensal?|keys
+Organize gastos com lavagem, higienização e produtos de limpeza do carro para acompanhar a frequência real no orçamento mensal.
+Para incluir a lavagem do carro no orçamento mensal, registre cada limpeza com data, tipo de serviço e valor pago. Separe lavagens simples de rotina de serviços mais caros, como higienização interna ou polimento. Com dois ou três meses anotados, você descobre a frequência real e define um limite mensal que cabe no seu caixa.
+Quem estaciona na rua ou pega estrada de terra costuma lavar o carro com mais frequência.|Separar limpeza de rotina de cuidados estéticos evita que um serviço pontual pareça gasto fixo.
+Imagine um motorista que faz duas lavagens simples de R$ 60 no mês e, em um feriado, contrata uma higienização interna de R$ 280. Registrando R$ 120 em lavagem de rotina e R$ 280 em cuidado pontual, ele entende o padrão mensal sem superestimar os próximos meses.
+O que registrar em cada limpeza?|Anote a data, o local e o valor pago, seja em lava-rápido ou em compra de produtos.|Identifique o tipo de serviço feito, como lavagem simples, cera, aspiração ou higienização.|Indique qual veículo recebeu o serviço quando houver mais de um carro na família.
+Como revisar o peso no orçamento?|Some as lavagens de rotina dos últimos três meses para ver a frequência real.|Compare o gasto em lava-rápido com a compra de produtos usados em casa no mesmo período.|Revise se assinaturas ou pacotes de lavagem estão sendo usados o suficiente para compensar.
+Deixar pequenas lavagens fora do controle por parecerem baratas esconde um gasto recorrente que pesa no fechamento do ano. Também atrapalha lançar produtos comprados no supermercado misturados com despesas domésticas sem separar a parte do veículo.
+Lavagem entra na categoria de manutenção?|Prefira uma subcategoria própria de limpeza ou estética, para não confundir aparência com manutenção mecânica do carro.
+Como lançar um pacote com várias lavagens?|Registre o valor pago na data da compra e anote cada uso em observação para acompanhar o saldo restante.
+Produtos comprados para casa entram na conta?|Sim. Lance a compra quando adquirir xampu, panos ou cera para o carro, sem precisar dividir por lavagem.
+
+Custo por dia do carro: como estimar para uso ocasional?|parking
+Calcule quanto o carro custa por dia de uso real quando ele fica parado na maior parte da semana e compare com outras opções.
+Para estimar o custo por dia do carro em uso ocasional, some os gastos fixos e variáveis do período e divida pelo número de dias em que o veículo realmente saiu da garagem. Esse indicador mostra quanto custa cada dia de uso efetivo e ajuda a avaliar se manter o carro parado faz sentido.
+Um carro usado apenas nos fins de semana concentra todo o custo fixo em poucos dias por mês.|Anotar os dias de uso real evita confundir disponibilidade na garagem com frequência de deslocamento.
+Imagine uma família que gastou R$ 1.200 no mês entre seguro rateado, garagem, manutenção e combustível, mas usou o carro em apenas 8 dias. O custo por dia de uso efetivo ficou em R$ 150, bem diferente de dividir o mesmo total pelos 30 dias do calendário.
+Quais dados reunir no período?|Anote os dias em que o carro saiu da garagem, mesmo em trajetos curtos do bairro.|Some gastos fixos do mês, como seguro rateado, estacionamento mensal e impostos distribuídos.|Inclua combustível, pedágios e estacionamentos avulsos pagos nesses dias de uso.
+Como conferir se a conta faz sentido?|Confira se o período das despesas coincide exatamente com o calendário dos dias contados.|Calcule duas visões: total dividido por dias do mês e total dividido por dias efetivamente rodados.|Repita o acompanhamento por pelo menos dois meses antes de tirar conclusões definitivas.
+Dividir apenas o combustível pelos dias rodados ignora os custos que continuam correndo com o carro parado na garagem. Outro erro é usar um mês atípico de viagem longa como se representasse a rotina comum de uso ocasional.
+Qual divisor devo usar primeiro?|Use os dias em que o carro realmente rodou para enxergar o custo de cada saída no uso ocasional.
+E se o carro não sair nenhum dia no mês?|Não faça a divisão. Registre o custo fixo do mês normalmente e marque o indicador por dia como indisponível.
+Esse cálculo substitui o custo por km?|Não. O custo por dia ajuda quem roda pouco; o custo por km ajuda quando a distância varia bastante.
 `.trim();

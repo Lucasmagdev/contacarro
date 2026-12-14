@@ -102,4 +102,16 @@ Um gráfico resolve registros incompletos?|Não. Identifique as lacunas na fonte
 Preciso de Power BI para um carro?|Uma tabela pode atender bem ao uso individual; avalie se as perguntas e a frequência justificam manter um painel.
 Qual é o primeiro teste de um painel?|Confira se o total e um filtro simples reproduzem os valores conhecidos da fonte antes de acrescentar indicadores mais complexos.
 Para quem já tem uma base organizada e quer estudar construção de modelos e painéis, recomendamos consultar o|https://sigmatreinamentos.com.br/curso/power-bi|programa do curso Master Power BI da Sigma Treinamentos
+
+Planilha do carro no Google: como montar o controle?|spreadsheet
+Estruture abas, colunas e validações no Google Sheets para acompanhar gastos, abastecimentos e manutenção do carro no celular e computador.
+Para montar o controle do carro no Google Sheets, crie uma aba principal de lançamentos com colunas fixas para data, veículo, categoria, odômetro, valor e observação, além de uma aba de resumo com somas por mês e categoria. Usar listas suspensas para veículo e categoria evita erros de digitação e mantém as fórmulas funcionando.
+A vantagem da planilha na nuvem é consultar e lançar dados no celular ou no computador no mesmo arquivo.|Começar com poucas colunas essenciais aumenta a chance de manter o controle atualizado toda semana.
+Imagine um motorista que criou três abas simples no Google Sheets: Lançamentos, Abastecimentos e Resumo. Toda vez que abastece ou paga estacionamento, preenche uma linha pelo celular em poucos segundos, e a aba Resumo atualiza automaticamente o total do mês por categoria.
+Quais colunas colocar na aba de lançamentos?|Data do pagamento, nome do veículo e categoria escolhida em lista suspensa padronizada.|Valor pago, forma de pagamento e leitura do odômetro quando fizer sentido para o lançamento.|Campo de observação para anotar nome da oficina, número da nota ou link do comprovante salvo na nuvem.
+Como evitar que a planilha quebre com o tempo?|Use validação de dados nas colunas de categoria e veículo para não duplicar nomes por erro de digitação.|Separe a aba de dados brutos da aba de resumo, sem misturar totais no meio da lista de lançamentos.|Configure a formatação de moeda e data na coluna inteira e faça uma revisão rápida no fechamento de cada mês.
+Criar uma aba diferente para cada mês dificulta somar o ano inteiro e comparar períodos depois. Outro erro comum é digitar texto na coluna de valor, como escrever "R$" manualmente, o que faz as fórmulas de soma ignorarem a linha.
+Posso anexar fotos de notas no Google Sheets?|Você pode salvar os comprovantes em uma pasta no Google Drive e colar o link de cada arquivo na coluna de observação.
+Preciso de fórmulas avançadas para começar?|Não. Somas condicionais simples por mês e categoria já entregam uma visão clara dos gastos sem complicar a manutenção.
+Quando vale migrar da planilha para um aplicativo?|Quando lançar no celular ficar trabalhoso, faltar lembrete automático de revisão ou você quiser histórico estruturado por veículo.
 `.trim();

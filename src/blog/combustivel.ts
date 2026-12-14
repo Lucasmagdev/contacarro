@@ -94,4 +94,40 @@ Comprar peças antes de confirmar a diferença pode desperdiçar dinheiro e deix
 Um único tanque ruim confirma o problema?|Uma medição isolada é um sinal inicial. Confira outros ciclos ou procure avaliação imediata se houver sintomas de segurança.
 Qual consumo uso como referência?|Use seu padrão recente com combustível e trajeto parecidos. Valores externos ficam como referência secundária para entender a diferença.
 Posso continuar rodando com alertas no painel?|Consulte o manual e siga a orientação do fabricante. Diante de sinais de risco, procure assistência antes de continuar.
+
+Posto mais barato: como comparar preço e distância?|fuel
+Compare o preço do litro com a distância extra até outro posto para saber se desviar o caminho compensa no valor final do tanque.
+Para saber se vale a pena ir a um posto mais barato, calcule a economia total para os litros que você pretende abastecer e compare com o custo de rodar a distância extra até lá. Olhar apenas a diferença por litro engana quando o desvio é longo ou o volume abastecido é pequeno.
+Uma diferença pequena por litro só gera economia relevante quando o abastecimento tem volume maior.|Contar ida e volta no desvio evita subestimar o combustível gasto só para chegar ao posto.
+Imagine um motorista que precisa abastecer 40 litros e encontra um posto R$ 0,20 mais barato por litro, economizando R$ 8 no tanque. Se o desvio de ida e volta somar 12 km e o carro gastar R$ 0,70 por km em combustível, o trajeto extra consome R$ 8,40 e anula a vantagem.
+Quais números anotar antes de desviar?|Veja a diferença de preço por litro entre o posto da sua rota e o posto alternativo.|Estime quantos litros você vai colocar, em vez de fazer a conta pensando em tanque vazio.|Meça a distância extra de ida e volta e multiplique pelo seu custo recente de combustível por km.
+Como conferir se a escolha compensou?|Compare a economia estimada no abastecimento com o gasto do deslocamento extra e o tempo perdido.|Anote o posto no registro de abastecimento para acompanhar se o consumo em km/l se mantém estável.|Evite repetir o desvio quando a vantagem for menor que o custo de rodar até o local.
+Escolher o posto apenas pelo menor número na placa sem considerar o desvio e o trânsito costuma custar mais caro no fim. Também é arriscado trocar um posto confiável por um preço muito fora do padrão sem acompanhar o rendimento do tanque seguinte.
+Vale desviar para colocar pouco combustível?|Em geral não compensa, porque o volume pequeno reduz a economia total enquanto o custo do desvio continua igual.
+Devo contar o tempo gasto no desvio?|Sim. Mesmo quando sobra uma pequena diferença em dinheiro, trânsito pesado e fila podem não compensar na rotina.
+Como saber meu custo de combustível por km?|Divida o preço pago por litro pelo seu consumo médio recente em km/l no mesmo tipo de trajeto.
+
+Ar-condicionado e consumo: como comparar o efeito?|road
+Registre tanques com e sem uso frequente de ar-condicionado em trajetos parecidos para observar a diferença real no seu carro.
+Para comparar o efeito do ar-condicionado no consumo do seu carro, acompanhe tanques cheios em trajetos semelhantes registrando se o equipamento ficou ligado na maior parte do tempo. Comparar seus próprios ciclos no mesmo combustível e tipo de via mostra o impacto real no seu uso, sem depender de estimativas genéricas.
+O efeito no consumo muda bastante entre trânsito lento na cidade e velocidade constante na estrada.|Manter o mesmo combustível e o mesmo trajeto evita atribuir ao ar-condicionado uma variação de outro fator.
+Imagine um motorista que faz o mesmo percurso urbano toda semana e abastece sempre gasolina. Em dois tanques com ar-condicionado ligado o tempo todo, o carro fechou em 9,6 km/l; em outros dois tanques em semanas amenas com ele desligado, fechou em 10,4 km/l, mostrando uma diferença clara na sua rotina.
+O que registrar em cada tanque testado?|Anote odômetro, litros abastecidos e se o ar-condicionado ficou ligado na maior parte do ciclo.|Indique o tipo de trajeto predominante, como cidade congestionada, vias rápidas ou rodovia.|Use o mesmo combustível durante toda a comparação para não misturar rendimentos diferentes.
+Como avaliar o resultado com segurança?|Compare pelo menos dois tanques em cada condição antes de concluir qual foi a diferença.|Verifique se houve mudança de calibragem dos pneus, peso extra ou trânsito fora do comum no período.|Anote a diferença em km/l e calcule o custo mensal extra usando sua quilometragem habitual.
+Tirar conclusão a partir de um único abastecimento parcial ou de uma viagem de estrada comparada com semana urbana gera leitura distorcida. Também não vale desligar o equipamento em dias de calor extremo se isso comprometer o conforto ou a segurança ao dirigir.
+O computador de bordo serve para essa comparação?|Ele ajuda como referência rápida, mas o cálculo pelo tanque cheio na bomba costuma dar uma base mais consistente.
+Na estrada, abrir o vidro economiza mais?|Depende da velocidade e do veículo. A forma mais segura é observar seu próprio consumo em trajetos equivalentes.
+Filtro de cabine sujo entra no controle?|Sim. Anote a troca do filtro na manutenção, pois falta de cuidado com o sistema reduz a eficiência do resfriamento.
+
+Carro flex: como registrar a troca de combustível?|fuel
+Anote corretamente a mudança entre gasolina e etanol no carro flex para não misturar médias de consumo nem distorcer comparações.
+Para registrar a troca de combustível em um carro flex, anote no abastecimento qual combustível entrou, quantos litros foram colocados e se ainda havia mistura no tanque. Sempre que mudar de gasolina para etanol, ou o contrário, marque o primeiro tanque como transição para não misturar o rendimento dos dois combustíveis na sua média.
+Um abastecimento logo após a troca ainda carrega parte do combustível anterior no tanque.|Separar ciclos de transição mantém a média de gasolina e a média de etanol confiáveis para futuras decisões.
+Imagine uma motorista que rodava com gasolina e abasteceu 35 litros de etanol com um quarto do tanque ainda cheio. Esse ciclo fica marcado como mistura. Somente no próximo abastecimento completo de etanol ela começa a medir o consumo puro de etanol, sem distorcer a média anterior da gasolina.
+O que anotar ao trocar de combustível?|Informe o combustível abastecido, o volume em litros e a leitura exata do odômetro na bomba.|Marque uma observação indicando troca de combustível quando o tanque ainda tinha resto do anterior.|Espere completar um ciclo inteiro no novo combustível antes de usar o km/l como referência fixa.
+Como conferir suas médias separadas?|Filtre os registros de gasolina separadamente dos registros de etanol ao calcular o consumo médio.|Exclua os tanques marcados como mistura da média pura de cada combustível.|Compare o rendimento de cada combustível apenas em trajetos parecidos de cidade ou estrada.
+Calcular a média anual juntando litros de gasolina e etanol na mesma divisão produz um número que não representa nenhum dos dois combustíveis. Outro erro comum é trocar de combustível e julgar o rendimento já no primeiro tanque misturado.
+Posso misturar gasolina e etanol no registro?|Sim, desde que identifique o ciclo como mistura para não contaminar as médias puras de cada combustível.
+Quantos tanques preciso para medir o novo combustível?|Depois do tanque de transição, dois abastecimentos completos no novo combustível já oferecem uma base inicial consistente.
+Onde usar as duas médias separadas?|Use as médias separadas para comparar o custo por quilômetro entre gasolina e etanol nos preços atuais do posto.
 `.trim();

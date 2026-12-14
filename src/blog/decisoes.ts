@@ -142,4 +142,40 @@ Criar uma rotina longa demais costuma deixar tarefas acumuladas. Também não va
 Preciso registrar tudo na mesma hora?|Você pode guardar a referência e concluir depois, desde que exista um momento definido para conferir as pendências.
 O que fazer quando faltar a nota?|Busque outra referência disponível e identifique os limites da informação, sem apresentar uma suposição como comprovante real.
 Como saber se a rotina está funcionando?|Verifique se consegue fechar o período e explicar os maiores gastos a partir dos registros e documentos disponíveis.
+
+Franquia do seguro: como comparar com o custo do reparo?|contracts
+Compare o valor da franquia com orçamentos particulares e efeitos na renovação antes de decidir se aciona o seguro em um sinistro.
+Para comparar a franquia do seguro com o custo do reparo, peça orçamentos detalhados em oficinas de confiança e confronte o valor particular com a franquia prevista na sua apólice. Considere também eventuais efeitos na classe de bônus da próxima renovação e se há terceiros envolvidos antes de abrir o sinistro.
+Acionar o seguro para um reparo próximo ao valor da franquia pode sair mais caro quando se olha a renovação.|Ler as condições da apólice antes de decidir evita surpresas com tipo de franquia e peças cobertas.
+Imagine um motorista que teve um dano de para-choque orçado em R$ 2.100 em oficina particular, enquanto a franquia da apólice era de R$ 1.900. Ao comparar a diferença pequena com o possível impacto na renovação anual, ele optou por pagar o reparo particular e preservar o bônus do seguro.
+O que levantar antes de decidir?|Confirme na apólice vigente o valor exato da franquia para o tipo de sinistro ocorrido.|Peça ao menos dois orçamentos particulares detalhados, separando peças, funilaria, pintura e prazo.|Pergunte ao corretor ou à seguradora como o acionamento pode impactar a classe de bônus na renovação.
+Como conferir se não faltou nenhum risco?|Verifique se há danos internos que só aparecem após desmontar a peça, pois isso pode elevar o orçamento particular.|Confirme se houve envolvimento de terceiros, já que a cobertura para terceiros segue regras próprias na apólice.|Registre fotos do dano, data, orçamentos e orientação recebida do corretor no histórico do veículo.
+Decidir só pelo valor da primeira estimativa visual sem considerar peças ocultas pode fazer o reparo particular estourar o previsto. Outro erro é esquecer que danos a vidros, faróis e retrovisores costumam ter franquias específicas diferentes da franquia de casco.
+Quando vale a pena acionar o seguro?|Em geral quando o custo total do reparo supera com folga a franquia somada ao possível efeito na renovação, ou quando há terceiros envolvidos.
+Consultar o corretor já conta como sinistro?|Não. Tirar dúvidas sobre cobertura e valores antes de abrir aviso formal não costuma gerar acionamento; confirme sempre com seu corretor.
+Como lançar o gasto no controle do carro?|Registre como manutenção corretiva ou sinistro, separando claramente o valor da franquia das parcelas regulares da apólice.
+
+Peça original ou paralela: como comparar o orçamento?|maintenance
+Compare preço, garantia, aplicação e impacto na segurança antes de escolher entre peça original, genuína ou paralela na oficina.
+Para comparar peça original ou paralela no orçamento, peça à oficina a marca exata de cada opção, o prazo de garantia e onde a peça atua no veículo. Diferencie itens ligados diretamente à segurança ou durabilidade crítica de itens simples de acabamento, avaliando o custo total incluindo a mão de obra caso precise refazer o serviço.
+Uma peça mais barata que dura menos pode gerar duas cobranças de mão de obra no mesmo ano.|Pedir a marca e o código da peça no orçamento evita comparar produtos sem saber a procedência.
+Imagine uma motorista que recebeu dois orçamentos para trocar pastilhas e sensores: R$ 680 com peça original de montadora e R$ 460 com peça de fabricante tradicional do mercado de reposição, ambos com garantia documentada. Ela comparou marca, garantia e mão de obra antes de aprovar, em vez de escolher só pelo menor preço.
+O que pedir por escrito no orçamento?|Nome exato da marca e linha da peça, distinguindo genuína da montadora, original de reposição e paralela.|Prazo de garantia tanto da peça quanto da mão de obra caso seja necessário refazer a instalação.|Valor separado de peça e serviço para calcular quanto custaria trocar de novo antes do tempo.
+Como avaliar o risco de cada escolha?|Priorize procedência reconhecida em itens de segurança, como freios, suspensão, direção, pneus e iluminação.|Verifique se o veículo ainda está em garantia de fábrica, pois peças fora de especificação podem afetar a cobertura.|Anote no histórico qual marca foi instalada para acompanhar na prática quanto tempo ela durou.
+Escolher a opção mais barata sem saber a marca nem ter nota fiscal impede cobrar garantia se a peça falhar cedo. Também é um erro pagar preço de peça genuína sem conferir na nota e na embalagem se foi realmente o item combinado na aprovação.
+Qual a diferença entre genuína e original de reposição?|Genuína vem na embalagem da montadora; original de reposição costuma ser feita pelo mesmo fabricante de autopeças, vendida com marca própria.
+Posso comprar a peça por conta própria e levar à oficina?|Algumas oficinas aceitam, mas a garantia da peça e da mão de obra fica separada; confirme essa regra antes de comprar.
+Como saber se uma marca paralela compensou?|Registre marca, data e odômetro na troca; assim você mede a durabilidade real na próxima revisão.
+
+Carro por assinatura: como comparar com o próprio?|keys
+Compare mensalidade, franquia de quilometragem e custos inclusos do carro por assinatura com o gasto total de ter carro próprio.
+Para comparar carro por assinatura com carro próprio, coloque os dois cenários no mesmo prazo, como 12 ou 24 meses, usando a mesma quilometragem anual. Na assinatura, some mensalidade, combustível e eventuais excedentes de quilometragem; no carro próprio, some seguro, impostos, manutenção, combustível, custo de capital e depreciação estimada.
+A assinatura costuma incluir seguro, IPVA e revisões, mas cobra por quilometragem excedente e exige fidelidade.|Comparar só a mensalidade da assinatura com a parcela de um financiamento deixa itens importantes fora da conta.
+Imagine um motorista que roda 1.200 km por mês e compara um plano de assinatura de 24 meses com comprar um modelo equivalente à vista. Ele colocou lado a lado a mensalidade total do contrato e a soma de impostos, seguro, revisões, pneus, depreciação estimada e rendimento perdido do dinheiro investido.
+O que somar no lado da assinatura?|Mensalidade contratada multiplicada pelo prazo total, além de eventual taxa de adesão ou entrega.|Custo estimado de quilometragem excedente caso sua rotina passe da franquia mensal do contrato.|Combustível, pedágios, estacionamento e franquia de seguro em caso de sinistro, que seguem com você.
+O que somar no lado do carro próprio?|Seguro anual, IPVA, licenciamento, revisões previstas no manual e reserva para pneus e reparos.|Depreciação estimada no mesmo prazo e o custo do financiamento ou do dinheiro parado na compra.|Valor estimado de revenda ao fim do período para apurar o custo líquido real de posse.
+Ignorar a depreciação faz o carro próprio parecer mais barato do que realmente é, enquanto ignorar a franquia de quilometragem e multas de cancelamento distorce o custo da assinatura. Também vale ler as regras de devolução por avarias antes de assinar o contrato.
+Combustível entra na comparação dos dois lados?|Se o modelo e a quilometragem forem iguais, o combustível é parecido; mesmo assim, mantê-lo visível mostra o orçamento total mensal.
+Quem roda muito costuma se dar bem na assinatura?|Planos com franquia alta tendem a ter mensalidade bem maior; simule sua quilometragem real com margem antes de decidir.
+E se eu precisar devolver o carro antes do prazo?|Verifique a multa rescisória no contrato de assinatura e compare com a facilidade de vender um carro próprio no mesmo cenário.
 `.trim();

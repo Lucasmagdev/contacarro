@@ -142,4 +142,64 @@ Misturar meses fechados por pagamento com meses fechados por data da compra prod
 Preciso ter todos os meses completos?|Identifique as lacunas e apresente o total como parcial quando ainda faltarem registros de parte do ano.
 Como tratar troca de carro no ano?|Feche o período de cada veículo separadamente antes de reunir os desembolsos no orçamento geral da família.
 É melhor olhar total ou média?|Use o total para orçamento e indicadores com suas bases para comparar uso, evitando depender de um número isolado.
+
+IPVA e licenciamento: como organizar vencimentos?|contracts
+Organize calendário, guias e comprovantes de IPVA e licenciamento para não perder datas nem misturar pagamento com pendência.
+Para organizar IPVA e licenciamento sem atrasos, cadastre os vencimentos do calendário do seu estado com antecedência, decida se vai pagar à vista ou parcelado e guarde cada guia junto ao comprovante de pagamento. Depois de quitar tudo, confirme a emissão do documento anual atualizado no canal oficial do órgão de trânsito.
+As datas, alíquotas e regras de parcelamento mudam conforme o estado e o final da placa.|Conferir a situação oficial evita achar que o licenciamento está em dia quando falta alguma taxa ou multa.
+Imagine uma proprietária que separou uma reserva mensal ao longo do ano para as despesas anuais do carro. Em janeiro, ela conferiu o calendário oficial da placa, anotou as datas das parcelas do IPVA e da taxa de licenciamento, e só encerrou a pendência depois de baixar o documento atualizado.
+O que cadastrar no começo do ano?|Consulte o calendário oficial da Secretaria da Fazenda e do Detran do seu estado pela placa do veículo.|Anote separadamente as datas do IPVA, da taxa de licenciamento e de eventuais multas pendentes.|Defina lembretes com alguns dias de antecedência para conferir os valores e evitar pagamento de última hora.
+Como conferir se tudo foi quitado?|Guarde o comprovante bancário de cada parcela ou da cota única vinculado ao ano de referência.|Acesse o canal oficial do órgão de trânsito após o pagamento para confirmar se há débitos restantes.|Baixe e salve a versão atualizada do documento digital do veículo, substituindo o arquivo do ano anterior.
+Pagar o IPVA e esquecer a taxa de licenciamento impede a emissão do documento anual atualizado. Outro erro comum é guardar apenas o boleto sem o comprovante de pagamento, ou lançar o valor total da cota única e também cada parcela no controle financeiro.
+O comprovante de pagamento substitui o documento do carro?|Não. O comprovante confirma o pagamento da guia, mas você precisa emitir e conferir o documento anual atualizado nos canais oficiais.
+Como registrar IPVA parcelado no orçamento?|Lance cada parcela na data em que saiu do caixa, ou use uma coluna separada de rateio se quiser distribuir o custo pelos doze meses.
+E se o carro tiver multas vencidas?|Em geral débitos pendentes bloqueiam o licenciamento; consulte a situação oficial da placa antes de concluir o calendário anual.
+
+Recall do carro: como acompanhar e guardar o comprovante?|dashboard
+Consulte chamados de recall pelo chassi do veículo e guarde o comprovante de atendimento para manter segurança e documentação em dia.
+Para acompanhar o recall do carro, consulte periodicamente o número do chassi nos canais oficiais do fabricante ou da Senatran e agende o atendimento em concessionária autorizada sempre que houver chamado aberto. Após o serviço, guarde a ordem de serviço ou certificado de atendimento junto aos documentos do veículo.
+Um chamado de recall pode surgir anos depois da compra, inclusive para carros comprados usados.|Guardar o comprovante ajuda tanto na revenda quanto na conferência de pendências no documento do veículo.
+Imagine um comprador de carro usado que consultou o chassi no portal oficial logo após a transferência e encontrou um recall antigo em aberto. Ele agendou o atendimento gratuito na concessionária, guardou o comprovante do serviço e confirmou depois a baixa da pendência no sistema oficial.
+Como montar a rotina de consulta?|Mantenha o número do chassi fácil de copiar junto aos dados básicos do veículo no seu controle.|Faça uma consulta anual, ou antes de viagens longas e revenda, nos portais oficiais da montadora ou do governo.|Se aparecer chamado aberto, anote a data do agendamento, a concessionária e o protocolo de atendimento.
+O que conferir após fazer o serviço?|Peça e guarde a ordem de serviço ou declaração de conclusão emitida pela concessionária autorizada.|Aguarde o prazo informado e consulte novamente o chassi no canal oficial para confirmar a baixa da pendência.|Anexe o comprovante no histórico do veículo, separado das manutenções pagas por você.
+Ignorar um aviso de recall por acreditar que o carro está funcionando bem mantém um risco de segurança e pode travar o licenciamento anual. Também é comum fazer o atendimento e jogar fora o papel, perdendo a prova caso a baixa demore a aparecer no sistema.
+O atendimento de recall tem custo?|Nos canais oficiais das montadoras, o reparo previsto em campanha de recall é gratuito; confirme os detalhes diretamente com a concessionária.
+Recall aberto impede o licenciamento?|Pendências de recall registradas nos sistemas oficiais podem constar no documento e restringir o licenciamento, conforme as normas vigentes.
+Preciso consultar mesmo em carro comprado zero km?|Sim. Novas campanhas podem ser abertas a qualquer momento, e consultar periodicamente garante que nenhum aviso passe despercebido.
+
+Garantia do carro: como guardar prazos e notas?|receipts
+Organize notas de revisões, manual e termos de garantia de peças e serviços para comprovar prazos quando precisar acionar cobertura.
+Para manter a garantia do carro organizada, guarde em uma pasta própria a nota fiscal de compra, o termo de garantia do manual e todas as notas de revisões feitas dentro dos prazos de tempo e quilometragem. Faça o mesmo para garantias separadas de peças e serviços, como bateria, pneus e reparos em oficina.
+A perda de um prazo de revisão por data ou quilometragem pode comprometer a cobertura contratual.|Separar a garantia de fábrica das garantias individuais de peças facilita achar o documento certo em um imprevisto.
+Imagine um motorista cuja bateria falhou meses depois da troca. Como ele havia guardado a foto da nota fiscal e do certificado de garantia com a data da instalação e o odômetro, conseguiu acionar a loja rapidamente sem depender de segunda via.
+Quais documentos reunir nessa pasta?|Nota fiscal do veículo, manual com carimbos ou registros digitais das revisões e termos de cobertura.|Notas fiscais de peças com garantia própria, como bateria, pneus, amortecedores e serviços de oficina.|Registros de protocolos, datas de abertura e laudos quando algum item for levado para análise em garantia.
+Como evitar perder prazos importantes?|Cadastre lembretes para revisões por data e por quilometragem com folga antes do limite previsto no manual.|Anote a data de vencimento da garantia de cada peça relevante logo ao fazer a compra.|Confira sempre se a nota traz placa ou chassi, data, odômetro e descrição clara do serviço executado.
+Confiar apenas em cupons térmicos que apagam com o tempo faz você perder o comprovante justamente quando precisa dele. Outro erro é achar que toda peça do carro tem o mesmo prazo de garantia da fábrica, sem ler as exceções de itens de desgaste natural no manual.
+Foto da nota fiscal ajuda no controle?|Sim, facilita localizar a data e os dados rapidamente, mas guarde também o documento fiscal original ou o arquivo digital oficial.
+Preciso guardar notas mesmo depois que a garantia de fábrica acaba?|Sim. Peças trocadas em oficina continuam tendo garantia própria e o histórico valoriza o carro na revenda.
+Como acompanhar um atendimento em garantia?|Anote data de entrada, defeito relatado, número de protocolo e peça substituída, mantendo tudo vinculado ao veículo.
+
+Carro novo: como começar o histórico desde o primeiro dia?|usedcar
+Estruture o histórico do carro desde a entrega das chaves com documentos, odômetro inicial e lembretes de revisão organizados.
+Para começar o histórico do carro novo desde o primeiro dia, cadastre os dados básicos do veículo, salve a nota fiscal e o manual, anote o odômetro da entrega e já configure os primeiros lembretes de revisão e vencimentos anuais. Começar organizado evita reconstruir meses de gastos depois a partir de faturas soltas.
+Um histórico completo desde o dia zero facilita acompanhar o consumo real e comprova o cuidado na futura revenda.|Registrar o padrão de despesas nos primeiros meses ajuda a ajustar seu orçamento com dados reais.
+Imagine uma motorista que cadastrou o carro no mesmo dia em que saiu da concessionária, salvando a nota fiscal, a apólice do seguro, a quilometragem inicial e o lembrete da primeira revisão. Um ano depois, ela tinha todos os abastecimentos e documentos em um só lugar, sem nenhum papel perdido.
+O que cadastrar na primeira semana?|Placa, modelo, ano, chassi, data da compra, odômetro na entrega e cópia da nota fiscal e do documento.|Apólice do seguro, contato da assistência e calendário previsto de IPVA e licenciamento do seu estado.|Lembretes da primeira revisão por tempo e por quilometragem, além da pressão recomendada dos pneus.
+Como manter o hábito depois do primeiro mês?|Registre cada abastecimento na bomba ou no mesmo dia, sem acumular cupons no porta-luvas.|Lance gastos iniciais de compra, como emplacamento e acessórios, separados da rotina mensal.|Faça uma conferência curta no fim do primeiro mês para ajustar categorias e confirmar que nada ficou de fora.
+Esperar "sobrar tempo" para começar o controle costuma fazer com que os primeiros meses fiquem sem registro. Outro erro é misturar custos de aquisição, como taxas de registro e películas, com o custo mensal recorrente de uso do carro.
+Preciso anotar o primeiro tanque que veio da loja?|Anote o odômetro na retirada e comece a medir consumo a partir do primeiro abastecimento completo feito por você.
+Como registrar acessórios instalados na entrega?|Crie uma categoria de aquisição ou acessórios para que eles não distorçam o custo mensal de manutenção.
+Vale guardar o checklist de entrega da concessionária?|Sim. Guarde junto dos documentos iniciais para ter referência caso surja alguma pendência de garantia logo no início.
+
+Transferência do carro: como organizar os documentos?|contracts
+Reúna comprovantes, vistorias, quitação de débitos e prazos da transferência do carro para concluir a compra ou venda sem pendências.
+Para organizar a transferência do carro, monte uma pasta do processo com identificação do veículo, consulta de débitos, laudo de vistoria, recibo de venda ou ATPV-e e comprovantes das taxas pagas. Acompanhe cada etapa até confirmar a emissão do documento em nome do novo proprietário nos canais oficiais.
+As etapas exatas variam conforme o estado e se o documento antigo é físico ou digital.|Guardar provas de cada passo protege comprador e vendedor contra cobranças ou multas ligadas ao período da troca.
+Imagine um vendedor que reuniu o comprovante de quitação de débitos, a comunicação de venda e a cópia do documento de transferência em uma pasta com a data da entrega das chaves. Meses depois, conseguiu responder rapidamente a uma cobrança antiga porque tinha toda a sequência documentada.
+Quais documentos separar antes de assinar?|Documento do veículo, situação de débitos de IPVA, licenciamento e multas consultada nos canais oficiais.|Recibo de compra e venda ou autorização de transferência digital, conferindo dados de comprador, vendedor e valor.|Laudo de vistoria e guias exigidas pelo Detran do seu estado para efetivar a mudança de propriedade.
+Como confirmar que a transferência terminou?|Verifique o prazo informado pelo órgão de trânsito para efetivar a transferência e evite deixar passar a data.|Para quem vende, confirme o registro da comunicação de venda nos canais oficiais logo após a entrega.|Para quem compra, baixe o documento digital atualizado em seu nome e só então encerre a pasta do processo.
+Entregar o carro sem formalizar a comunicação de venda expõe o antigo dono a multas e débitos futuros. Do lado do comprador, pagar o veículo antes de consultar débitos, restrições e histórico de documentação pode gerar gastos inesperados para regularizar o carro.
+A comunicação de venda substitui a transferência?|Não. Ela informa oficialmente a venda e protege o vendedor, enquanto o comprador segue responsável por concluir a transferência no prazo.
+Devo guardar o comprovante mesmo depois de vender?|Sim. Mantenha a pasta da venda arquivada com data, hora de entrega das chaves e protocolo da comunicação de venda.
+Onde lançar os gastos da transferência?|No lado de quem compra, lance em documentação inicial do veículo, separada dos custos mensais de uso.
 `.trim();
