@@ -40,7 +40,8 @@ const pages = await handler(new Request(origin + '/blog/'));
 const indexHtml = await pages.text();
 if (!pages.ok) throw new Error(`Índice do blog: ${pages.status}`);
 const paths = new Set(['/', '/blog/', ...[...indexHtml.matchAll(/href="(\/blog\/[^"?#]+\/)"/g)].map(m => m[1])]);
-if (paths.size !== 80) throw new Error(`Esperadas 78 páginas + índice + home; encontradas ${paths.size}`);
+// 78 guias do catálogo + 1 post no formato "blog padrão" (src/blog/rich-articles.ts).
+if (paths.size !== 81) throw new Error(`Esperadas 79 páginas + índice + home; encontradas ${paths.size}`);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...paths].map(p => `  <url><loc>${origin}${p}</loc></url>`).join('\n')}\n</urlset>\n`;
 await fs.writeFile(path.join(publicDir, 'sitemap.xml'), sitemap);
 // A antiga regra de SPA não pode interceptar o SSR nem transformar erros em respostas 200.

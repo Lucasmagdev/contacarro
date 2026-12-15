@@ -2,6 +2,7 @@ import { visual } from '../blog/editorialCases.mjs'
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { articleUrl, blogArticles, siteOrigin, type Article } from "../blog/articles";
 import { BlogLayout } from "../blog/Layout";
+import { richArticles, type RichArticle } from "../blog/rich-articles";
 
 const linkStyle = "font-semibold text-[#15558d] underline underline-offset-4";
 
@@ -35,14 +36,58 @@ function structuredData(article: Article) {
   };
 }
 
+function richStructuredData(article: RichArticle) {
+  const url = siteOrigin + articleUrl(article.slug);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article", "@id": url + "#artigo", mainEntityOfPage: url, headline: article.title,
+        description: article.excerpt, image: siteOrigin + article.cover.src, inLanguage: "pt-BR",
+        datePublished: article.datePublished, dateModified: article.dateModified,
+        author: { "@type": "Organization", name: "ContaCarro", url: siteOrigin },
+        publisher: { "@type": "Organization", name: "ContaCarro", url: siteOrigin },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "ContaCarro", item: siteOrigin + "/" },
+          { "@type": "ListItem", position: 2, name: "Blog", item: siteOrigin + "/blog/" },
+          { "@type": "ListItem", position: 3, name: article.title, item: url },
+        ],
+      },
+      {
+        "@type": "FAQPage", "@id": url + "#perguntas",
+        mainEntity: article.faq.map(([name, text]) => ({
+          "@type": "Question", name, acceptedAnswer: { "@type": "Answer", text },
+        })),
+      },
+    ],
+  };
+}
+
 export const Route = createFileRoute("/blog/$slug")({
   ssr: true,
   loader: ({ params }) => {
-    const article = blogArticles.find(({ slug }) => slug === params.slug);
+    const article = blogArticles.find(({ slug }) => slug === params.slug) ?? richArticles.find(({ slug }) => slug === params.slug);
     if (!article) throw notFound();
     return article.slug;
   },
   head: ({ loaderData }) => {
+    const rich = richArticles.find(({ slug }) => slug === loaderData);
+    if (rich) {
+      const url = siteOrigin + articleUrl(rich.slug);
+      return {
+        meta: [
+          { title: rich.seoTitle }, { name: "description", content: rich.excerpt },
+          { property: "og:type", content: "article" }, { property: "og:url", content: url },
+          { property: "og:title", content: rich.seoTitle }, { property: "og:description", content: rich.excerpt },
+          { property: "og:image", content: siteOrigin + rich.cover.src },
+        ],
+        links: [{ rel: "canonical", href: url }],
+        scripts: [{ type: "application/ld+json", children: JSON.stringify(richStructuredData(rich)).replace(/</g, "\\u003c") }],
+      };
+    }
     const article = blogArticles.find(({ slug }) => slug === loaderData);
     if (!article) return {};
     const url = siteOrigin + articleUrl(article.slug);
@@ -60,8 +105,41 @@ export const Route = createFileRoute("/blog/$slug")({
   component: ArticlePage,
 });
 
+function RichArticlePage({ article }: { article: RichArticle }) {
+  const related = blogArticles.filter((candidate) => candidate.category === article.category).slice(0, 3);
+  return (
+    <BlogLayout>
+      <main className="mx-auto max-w-3xl px-5 py-8 sm:py-14">
+        <nav className="mb-6 text-sm text-slate-700" aria-label="Caminho de navegação">
+          <a className={linkStyle} href="/">Início</a> <span aria-hidden="true">/</span>{" "}
+          <a className={linkStyle} href="/blog/">Blog</a> <span aria-hidden="true">/</span>{" "}
+          <span aria-current="page">{article.category}</span>
+        </nav>
+        <article className="space-y-5">
+          <header>
+            <h1 className="text-balance text-4xl leading-tight font-extrabold tracking-tight sm:text-5xl">{article.title}</h1>
+          </header>
+          <figure>
+            <img className="aspect-[2/1] w-full rounded-2xl object-cover" src={article.cover.src} alt={article.cover.alt} fetchPriority="high" />
+            <figcaption className="mt-2 text-sm text-slate-600">Foto de <a className={linkStyle} href={article.cover.href}>{article.cover.author} no Pexels</a></figcaption>
+          </figure>
+          <div dangerouslySetInnerHTML={{ __html: article.html }} />
+        </article>
+        <aside className="mt-10 border-t border-slate-300 pt-6" aria-labelledby="leia-tambem">
+          <h2 id="leia-tambem" className="text-xl font-bold">Leia também</h2>
+          <ul className="mt-3 space-y-2">
+            {related.map((item) => <li key={item.slug}><a className={linkStyle} href={articleUrl(item.slug)}>{item.title}</a></li>)}
+          </ul>
+        </aside>
+      </main>
+    </BlogLayout>
+  );
+}
+
 function ArticlePage() {
   const slug = Route.useLoaderData();
+  const rich = richArticles.find((candidate) => candidate.slug === slug);
+  if (rich) return <RichArticlePage article={rich} />;
   const article = blogArticles.find((candidate) => candidate.slug === slug)!;
   const group = blogArticles.filter((candidate) => candidate.category === article.category);
   const position = group.findIndex((candidate) => candidate.slug === slug);

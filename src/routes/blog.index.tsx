@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { articleUrl, blogArticles, siteOrigin } from "../blog/articles";
 import { BlogLayout } from "../blog/Layout";
+import { richArticles } from "../blog/rich-articles";
 
 const description = "Guias do ContaCarro para entender os gastos do carro, controlar abastecimentos, organizar manutenção e decidir com seus próprios números.";
 
@@ -14,8 +15,9 @@ export const Route = createFileRoute("/blog/")({
 });
 
 function BlogIndex() {
-  const categories = new Map<string, typeof blogArticles>();
-  for (const article of blogArticles) {
+  type Card = { slug: string; title: string; excerpt: string; category: string; cover: { src: string } };
+  const categories = new Map<string, Card[]>();
+  for (const article of [...richArticles, ...blogArticles] as Card[]) {
     const group = categories.get(article.category) ?? [];
     group.push(article);
     categories.set(article.category, group);
