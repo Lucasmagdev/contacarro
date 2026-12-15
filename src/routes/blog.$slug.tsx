@@ -1,3 +1,4 @@
+import { visual } from '../blog/editorialCases.mjs'
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { articleUrl, blogArticles, siteOrigin, type Article } from "../blog/articles";
 import { BlogLayout } from "../blog/Layout";
@@ -85,6 +86,7 @@ function ArticlePage() {
           </figure>
           {article.intro.slice(1).map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           <p className="rounded-xl border-l-4 border-[#15558d] bg-white p-5">{article.scenario}</p>
+          {visual(article.slug) && <div dangerouslySetInnerHTML={{ __html: visual(article.slug) }} />}
           {article.sections.map((section) => (
             <section key={section.title} className="space-y-3 pt-2">
               <h2 className="text-2xl font-bold tracking-tight">{section.title}</h2>
