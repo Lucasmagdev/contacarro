@@ -17,15 +17,30 @@ for (const [url, file] of [['/', 'index.html'], ['/app', 'app-shell.html']]) {
   await fs.writeFile(path.join(publicDir, file), html);
 }
 
+// Lote 1 SEO (2026-12-15): 301 por URL exata (com barra final) para os posts reescritos.
+const redirects301 = {
+  "/blog/abastecimento-parcial-como-registrar-sem-erro/": "/blog/consumo-do-carro-em-km-l-como-medir/",
+  "/blog/custo-por-dia-do-carro-como-estimar-para-uso-ocasional/": "/blog/custo-por-km-do-carro-como-calcular/",
+  "/blog/carro-flex-como-registrar-a-troca-de-combustivel/": "/blog/gasolina-ou-etanol-como-comparar-pelo-seu-carro/",
+  "/blog/combustivel-por-mes-quanto-saiu-do-bolso/": "/blog/gasto-mensal-do-carro-o-que-entra-na-conta/",
+  "/blog/fechamento-anual-do-carro-como-reunir-os-meses/": "/blog/gasto-mensal-do-carro-o-que-entra-na-conta/",
+  "/blog/lavagem-do-carro-como-entrar-no-orcamento-mensal/": "/blog/gasto-mensal-do-carro-o-que-entra-na-conta/",
+  "/blog/multas-do-carro-como-registrar-sem-duplicar-gastos/": "/blog/gasto-mensal-do-carro-o-que-entra-na-conta/",
+  "/blog/pedagio-e-estacionamento-como-registrar-no-mes/": "/blog/gasto-mensal-do-carro-o-que-entra-na-conta/"
+};
+
 // Artigos passam pelo SSR do Nitro a cada requisição, inclusive para crawlers sem JavaScript.
 await fs.writeFile(path.join(functionDir, 'server.mjs'), `
 import render from './main.mjs';
+const REDIRECTS_301 = ${JSON.stringify(redirects301)};
 export const config = {
   name: 'server handler', path: '/*', nodeBundler: 'none', includedFiles: ['**'],
   excludedPath: ['/.netlify/*', '/assets/*', '/blog-capas/*', '/brand/*', '/contato-blog.html', '/sitemap.xml', '/robots.txt'], preferStatic: true,
 };
 export default async function handler(request) {
   const url = new URL(request.url);
+  const destino301 = REDIRECTS_301[url.pathname];
+  if (destino301) return new Response(null, { status: 301, headers: { Location: 'https://contacarro.com' + destino301 } });
   if ((url.pathname === '/blog' || url.pathname.startsWith('/blog/')) && !url.pathname.endsWith('/')) {
     url.pathname += '/';
     return new Response(null, { status: 301, headers: { Location: url.href } });
