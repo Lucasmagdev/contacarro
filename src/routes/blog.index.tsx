@@ -17,7 +17,13 @@ export const Route = createFileRoute("/blog/")({
 function BlogIndex() {
   type Card = { slug: string; title: string; excerpt: string; category: string; cover: { src: string } };
   const categories = new Map<string, Card[]>();
-  for (const article of [...richArticles, ...blogArticles] as Card[]) {
+  // Post rico com o mesmo slug de um post do catálogo substitui o card (sem duplicar).
+  const richBySlug = new Map(richArticles.map((article) => [article.slug, article]));
+  const merged = [
+    ...richArticles.filter((article) => !blogArticles.some(({ slug }) => slug === article.slug)),
+    ...blogArticles.map((article) => richBySlug.get(article.slug) ?? article),
+  ];
+  for (const article of merged as Card[]) {
     const group = categories.get(article.category) ?? [];
     group.push(article);
     categories.set(article.category, group);
