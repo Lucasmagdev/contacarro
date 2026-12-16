@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { articleUrl, blogArticles, siteOrigin } from "../blog/articles";
 import { BlogLayout } from "../blog/Layout";
+import { redirecionadas301 } from "../blog/redirecionadas-301";
 import { richArticles } from "../blog/rich-articles";
 
 const description = "Guias do ContaCarro para entender os gastos do carro, controlar abastecimentos, organizar manutenção e decidir com seus próprios números.";
@@ -23,7 +24,7 @@ function BlogIndex() {
     ...richArticles.filter((article) => !blogArticles.some(({ slug }) => slug === article.slug)),
     ...blogArticles.map((article) => richBySlug.get(article.slug) ?? article),
   ];
-  for (const article of merged as Card[]) {
+  for (const article of merged.filter(({ slug }) => !redirecionadas301.has(slug)) as Card[]) {
     const group = categories.get(article.category) ?? [];
     group.push(article);
     categories.set(article.category, group);
