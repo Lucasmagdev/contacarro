@@ -44,6 +44,7 @@ export const Route = createRootRoute({
           "try{var t=localStorage.getItem('contacarro:theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}",
       },
       { src: "/registerSW.js", defer: true },
+      { src: "https://hub.codexy.com.br/pixel.js", defer: true },
     ],
   }),
   shellComponent: RootShell,
