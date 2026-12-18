@@ -14,6 +14,7 @@ import { Route as AppRouteImport } from './routes/app'
 import { Route as ComecarRouteImport } from './routes/comecar'
 import { Route as CompletaRouteImport } from './routes/completa'
 import { Route as EntrarRouteImport } from './routes/entrar'
+import { Route as PlanosRouteImport } from './routes/planos'
 import { Route as AppIndexRouteImport } from './routes/app.index'
 import { Route as AppAjustesRouteImport } from './routes/app.ajustes'
 import { Route as AppAvariasRouteImport } from './routes/app.avarias'
@@ -49,6 +50,11 @@ const CompletaRoute = CompletaRouteImport.update({
 const EntrarRoute = EntrarRouteImport.update({
   id: '/entrar',
   path: '/entrar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanosRoute = PlanosRouteImport.update({
+  id: '/planos',
+  path: '/planos',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppIndexRoute = AppIndexRouteImport.update({
@@ -113,6 +119,7 @@ export interface FileRoutesByFullPath {
   '/comecar': typeof ComecarRoute
   '/completa': typeof CompletaRoute
   '/entrar': typeof EntrarRoute
+  '/planos': typeof PlanosRoute
   '/app/ajustes': typeof AppAjustesRoute
   '/app/avarias': typeof AppAvariasRoute
   '/app/historico': typeof AppHistoricoRoute
@@ -130,6 +137,7 @@ export interface FileRoutesByTo {
   '/comecar': typeof ComecarRoute
   '/completa': typeof CompletaRoute
   '/entrar': typeof EntrarRoute
+  '/planos': typeof PlanosRoute
   '/app/ajustes': typeof AppAjustesRoute
   '/app/avarias': typeof AppAvariasRoute
   '/app/historico': typeof AppHistoricoRoute
@@ -149,6 +157,7 @@ export interface FileRoutesById {
   '/comecar': typeof ComecarRoute
   '/completa': typeof CompletaRoute
   '/entrar': typeof EntrarRoute
+  '/planos': typeof PlanosRoute
   '/app/ajustes': typeof AppAjustesRoute
   '/app/avarias': typeof AppAvariasRoute
   '/app/historico': typeof AppHistoricoRoute
@@ -169,6 +178,7 @@ export interface FileRouteTypes {
     | '/comecar'
     | '/completa'
     | '/entrar'
+    | '/planos'
     | '/app/ajustes'
     | '/app/avarias'
     | '/app/historico'
@@ -186,6 +196,7 @@ export interface FileRouteTypes {
     | '/comecar'
     | '/completa'
     | '/entrar'
+    | '/planos'
     | '/app/ajustes'
     | '/app/avarias'
     | '/app/historico'
@@ -204,6 +215,7 @@ export interface FileRouteTypes {
     | '/comecar'
     | '/completa'
     | '/entrar'
+    | '/planos'
     | '/app/ajustes'
     | '/app/avarias'
     | '/app/historico'
@@ -223,6 +235,7 @@ export interface RootRouteChildren {
   ComecarRoute: typeof ComecarRoute
   CompletaRoute: typeof CompletaRoute
   EntrarRoute: typeof EntrarRoute
+  PlanosRoute: typeof PlanosRoute
   BlogSlugRoute: typeof BlogSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
 }
@@ -262,6 +275,13 @@ declare module '@tanstack/react-router' {
       path: '/entrar'
       fullPath: '/entrar'
       preLoaderRoute: typeof EntrarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/planos': {
+      id: '/planos'
+      path: '/planos'
+      fullPath: '/planos'
+      preLoaderRoute: typeof PlanosRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/app/': {
@@ -376,6 +396,7 @@ const rootRouteChildren: RootRouteChildren = {
   ComecarRoute: ComecarRoute,
   CompletaRoute: CompletaRoute,
   EntrarRoute: EntrarRoute,
+  PlanosRoute: PlanosRoute,
   BlogSlugRoute: BlogSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
 }

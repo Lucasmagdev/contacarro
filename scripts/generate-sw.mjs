@@ -8,7 +8,7 @@ const result = await generateSW({
   globIgnores: ["sw.js", "workbox-*.js", "blog/**", "blog-capas/**"],
   swDest: `${output}/sw.js`,
   navigateFallback: "/app-shell.html",
-  navigateFallbackDenylist: [/^\/_serverFn\//, /^\/api\//, /^\/blog(?:\/|$)/, /^\/comecar(?:\/|$)/,/^\/(?:sitemap\.xml|robots\.txt)(?:\?|$)/],
+  navigateFallbackDenylist: [/^\/_serverFn\//, /^\/api\//, /^\/blog(?:\/|$)/, /^\/comecar(?:\/|$)/, /^\/planos(?:\/|$)/,/^\/(?:sitemap\.xml|robots\.txt)(?:\?|$)/],
   cleanupOutdatedCaches: true,
   clientsClaim: true,
   skipWaiting: true,
