@@ -60,6 +60,64 @@ const DEPOIMENTOS = [
   { nome: "Bruno Carvalho", texto: "Uma solução excelente para quem quer cuidar melhor do carro e do próprio dinheiro. Recomendo para todos os proprietários de veículos!" },
 ];
 
+type AvatarLook = { bg: string; skin: string; hair: string; style: "curto" | "longo" | "coque" | "barba" | "calvo" };
+
+const LOOKS: Record<string, AvatarLook> = {
+  "Marcos Oliveira": { bg: "#5795de", skin: "#e0ac82", hair: "#2b1d14", style: "curto" },
+  "Juliana Martins": { bg: "#e9a23b", skin: "#f1c9a5", hair: "#5a3720", style: "longo" },
+  "Ricardo Almeida": { bg: "#34d399", skin: "#a9714b", hair: "#15110e", style: "barba" },
+  "Fernanda Costa": { bg: "#ff8f75", skin: "#7a4a2e", hair: "#1a1210", style: "coque" },
+  "André Rodrigues": { bg: "#8a7bd8", skin: "#f1c9a5", hair: "#3b2a1c", style: "curto" },
+  "Camila Ferreira": { bg: "#4cc3d9", skin: "#e0ac82", hair: "#1d1410", style: "longo" },
+  "Eduardo Santos": { bg: "#ffb02e", skin: "#c68a5f", hair: "#14100d", style: "calvo" },
+  "Patrícia Souza": { bg: "#e46a9b", skin: "#f1c9a5", hair: "#8a4b22", style: "coque" },
+  "Gustavo Ribeiro": { bg: "#6fa8e8", skin: "#8a5a3b", hair: "#120e0c", style: "curto" },
+  "Bruno Carvalho": { bg: "#7bd88f", skin: "#e0ac82", hair: "#2a1c12", style: "barba" },
+};
+
+/** Avatar ilustrado (não é foto): fundo colorido, rosto e cabelo variados. */
+function Avatar({ nome, className = "h-12 w-12" }: { nome: string; className?: string }) {
+  const look = LOOKS[nome] ?? { bg: "#5795de", skin: "#e0ac82", hair: "#2b1d14", style: "curto" };
+  return (
+    <svg viewBox="0 0 64 64" role="img" aria-label={`Avatar de ${nome}`} className={`${className} shrink-0 rounded-full`}>
+      <rect width="64" height="64" fill={look.bg} />
+      {look.style === "longo" && <path d="M16 56V30a16 16 0 0 1 32 0v26z" fill={look.hair} />}
+      <path d="M8 64c2-13 11-18 24-18s22 5 24 18z" fill="#1b2a44" />
+      <rect x="27" y="38" width="10" height="10" rx="4" fill={look.skin} />
+      <circle cx="32" cy="29" r="13" fill={look.skin} />
+      {look.style === "curto" && <path d="M19 27c0-10 6-15 13-15s13 5 13 15c-3-5-8-7-13-7s-10 2-13 7z" fill={look.hair} />}
+      {look.style === "longo" && <path d="M19 29c0-11 6-17 13-17s13 6 13 17c-2-6-7-9-13-9s-11 3-13 9z" fill={look.hair} />}
+      {look.style === "coque" && (
+        <>
+          <circle cx="32" cy="12" r="6" fill={look.hair} />
+          <path d="M19 28c0-10 6-15 13-15s13 5 13 15c-3-5-8-7-13-7s-10 2-13 7z" fill={look.hair} />
+        </>
+      )}
+      {look.style === "barba" && (
+        <>
+          <path d="M19 27c0-10 6-15 13-15s13 5 13 15c-3-5-8-7-13-7s-10 2-13 7z" fill={look.hair} />
+          <path d="M20 32c1 11 6 15 12 15s11-4 12-15c-3 4-7 5-12 5s-9-1-12-5z" fill={look.hair} />
+        </>
+      )}
+      <circle cx="27" cy="30" r="1.6" fill="#1b1b1b" />
+      <circle cx="37" cy="30" r="1.6" fill="#1b1b1b" />
+      <path d="M27.5 36.5c2.5 2 6.5 2 9 0" stroke="#1b1b1b" strokeWidth="1.6" strokeLinecap="round" fill="none" opacity=".75" />
+    </svg>
+  );
+}
+
+function DepoCard({ dep }: { dep: (typeof DEPOIMENTOS)[number] }) {
+  return (
+    <figure className="flex h-full w-[19rem] shrink-0 flex-col justify-between rounded-3xl bg-white/[0.06] p-6 ring-1 ring-white/15 sm:w-[23rem]">
+      <blockquote className="text-[15px] leading-6 text-slate-100">“{dep.texto}”</blockquote>
+      <figcaption className="mt-5 flex items-center gap-3">
+        <Avatar nome={dep.nome} />
+        <span className="text-sm font-bold">{dep.nome}</span>
+      </figcaption>
+    </figure>
+  );
+}
+
 function AdLandingPage() {
   const personal = PLAN_TIERS.find((tier) => tier.code === "personal");
   return (
@@ -99,6 +157,31 @@ function AdLandingPage() {
               <div className="relative mx-auto w-52 sm:w-60">
                 <PhoneVideo name="t01" alt="Gravação do app: painel do mês com gastos, custo por km, consumo e linha do tempo." />
               </div>
+            </div>
+          </section>
+
+          {/* Depoimentos (carrossel) */}
+          <section aria-labelledby="dep-title" className="relative left-1/2 mt-14 w-screen -translate-x-1/2 sm:mt-20">
+            <style>{`
+              @keyframes dep-slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+              .dep-track { animation: dep-slide 70s linear infinite; }
+              .dep-rail:hover .dep-track, .dep-rail:focus-within .dep-track { animation-play-state: paused; }
+              @media (prefers-reduced-motion: reduce) { .dep-track { animation: none; } .dep-rail { overflow-x: auto; } }
+            `}</style>
+            <div className="mx-auto max-w-5xl px-4 text-center sm:px-8">
+              <p className="text-sm font-bold text-[#8eb0ff]">Depoimentos</p>
+              <h2 id="dep-title" className="mx-auto mt-2 max-w-2xl text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl">
+                Quem usa o ContaCarro <span className="text-[#8eb0ff]">recomenda</span>
+              </h2>
+            </div>
+            <div className="dep-rail mt-8 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
+              <ul className="dep-track flex w-max gap-4 pr-4">
+                {[...DEPOIMENTOS, ...DEPOIMENTOS].map((dep, i) => (
+                  <li key={dep.nome + i} aria-hidden={i >= DEPOIMENTOS.length ? true : undefined} className="flex">
+                    <DepoCard dep={dep} />
+                  </li>
+                ))}
+              </ul>
             </div>
           </section>
 
@@ -178,29 +261,6 @@ function AdLandingPage() {
             <div className="mt-8 grid gap-3 sm:flex sm:justify-center">
               <SignupLink />
             </div>
-          </section>
-
-          {/* Depoimentos */}
-          <section aria-labelledby="dep-title" className="pt-16 sm:pt-24">
-            <Reveal>
-              <p className="text-sm font-bold text-[#8eb0ff]">Depoimentos</p>
-              <h2 id="dep-title" className="mt-2 max-w-2xl text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-4xl">
-                Quem já usa o ContaCarro
-              </h2>
-            </Reveal>
-            <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {DEPOIMENTOS.map((dep) => (
-                <li key={dep.nome} className="flex flex-col justify-between rounded-3xl bg-white/[0.045] p-6 ring-1 ring-white/10">
-                  <blockquote className="text-sm leading-6 text-slate-200">“{dep.texto}”</blockquote>
-                  <p className="mt-4 flex items-center gap-3 text-sm font-bold">
-                    <span aria-hidden="true" className="flex h-9 w-9 items-center justify-center rounded-full bg-accent text-sm font-extrabold">
-                      {dep.nome[0]}
-                    </span>
-                    {dep.nome}
-                  </p>
-                </li>
-              ))}
-            </ul>
           </section>
 
           {/* Preço */}
