@@ -8,10 +8,10 @@ import { Reveal } from "@/components/landing/Reveal";
 import { PLAN_TIERS, yearlySavingPercent } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
 
-const CTA_CLASS =
+export const CTA_CLASS =
   "inline-flex items-center justify-center gap-2 rounded-2xl bg-accent px-7 py-4 font-bold text-white transition hover:brightness-110";
 
-function SignupLink({ label = "Criar conta grátis", className = CTA_CLASS }: { label?: string; className?: string }) {
+export function SignupLink({ label = "Criar conta grátis", className = CTA_CLASS }: { label?: string; className?: string }) {
   return (
     <Link to="/entrar" search={{ modo: "cadastro" }} className={className} data-cta="signup">
       {label} <ArrowRight className="h-5 w-5" />
@@ -102,6 +102,34 @@ function DepoCard({ dep }: { dep: (typeof DEPOIMENTOS)[number] }) {
   );
 }
 
+export function DepoCarousel() {
+  return (
+      <section aria-labelledby="dep-title" className="relative left-1/2 mt-14 w-screen -translate-x-1/2 sm:mt-20">
+        <style>{`
+          @keyframes dep-slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+          .dep-track { animation: dep-slide 70s linear infinite; }
+          .dep-rail:hover .dep-track, .dep-rail:focus-within .dep-track { animation-play-state: paused; }
+          @media (prefers-reduced-motion: reduce) { .dep-track { animation: none; } .dep-rail { overflow-x: auto; } }
+        `}</style>
+        <div className="mx-auto max-w-5xl px-4 text-center sm:px-8">
+          <p className="text-sm font-bold text-[#8eb0ff]">Depoimentos</p>
+          <h2 id="dep-title" className="mx-auto mt-2 max-w-2xl text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl">
+            Quem usa o ContaCarro <span className="text-[#8eb0ff]">recomenda</span>
+          </h2>
+        </div>
+        <div className="dep-rail mt-8 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
+          <ul className="dep-track flex w-max gap-4 pr-4">
+            {[...DEPOIMENTOS, ...DEPOIMENTOS].map((dep, i) => (
+              <li key={dep.nome + i} aria-hidden={i >= DEPOIMENTOS.length ? true : undefined} className="flex">
+                <DepoCard dep={dep} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+  );
+}
+
 export function AdLanding() {
   const personal = PLAN_TIERS.find((tier) => tier.code === "personal");
   return (
@@ -144,30 +172,7 @@ export function AdLanding() {
             </div>
           </section>
 
-          {/* Depoimentos (carrossel) */}
-          <section aria-labelledby="dep-title" className="relative left-1/2 mt-14 w-screen -translate-x-1/2 sm:mt-20">
-            <style>{`
-              @keyframes dep-slide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-              .dep-track { animation: dep-slide 70s linear infinite; }
-              .dep-rail:hover .dep-track, .dep-rail:focus-within .dep-track { animation-play-state: paused; }
-              @media (prefers-reduced-motion: reduce) { .dep-track { animation: none; } .dep-rail { overflow-x: auto; } }
-            `}</style>
-            <div className="mx-auto max-w-5xl px-4 text-center sm:px-8">
-              <p className="text-sm font-bold text-[#8eb0ff]">Depoimentos</p>
-              <h2 id="dep-title" className="mx-auto mt-2 max-w-2xl text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl">
-                Quem usa o ContaCarro <span className="text-[#8eb0ff]">recomenda</span>
-              </h2>
-            </div>
-            <div className="dep-rail mt-8 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
-              <ul className="dep-track flex w-max gap-4 pr-4">
-                {[...DEPOIMENTOS, ...DEPOIMENTOS].map((dep, i) => (
-                  <li key={dep.nome + i} aria-hidden={i >= DEPOIMENTOS.length ? true : undefined} className="flex">
-                    <DepoCard dep={dep} />
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </section>
+          <DepoCarousel />
 
           {/* Dores */}
           <section aria-labelledby="dores-title" className="pt-16 sm:pt-24">
