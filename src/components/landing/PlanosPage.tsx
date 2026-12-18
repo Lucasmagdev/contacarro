@@ -4,7 +4,7 @@ import { ArrowRight, Check, ShieldCheck, X } from "@/lib/icons";
 import { BrandLogo } from "@/components/BrandLogo";
 import { PhoneVideo } from "./DemoVideo";
 import { CTA_CLASS, DepoCarousel, SignupLink, STEPS } from "./AdLanding";
-import { Calculator, Tour } from "./SalesPage";
+import { Tour } from "./SalesPage";
 import { FaqSection } from "./FaqSection";
 import { LandingFooter } from "./FinalCta";
 import { Reveal } from "./Reveal";
@@ -34,6 +34,40 @@ const ROWS: [string, boolean[]][] = [
 ];
 const HEAD = ["Gratuito", "Pessoal", "Essencial", "Plus", "Pro"];
 
+function SimpleCalc() {
+  const [raw, setRaw] = useState("1000");
+  const month = Math.max(0, Number(raw.replace(",", ".")) || 0);
+  const year = month * 12;
+  const plan = PLAN_TIERS[0].yearly.price;
+  const pct = year > 0 ? (plan / year) * 100 : 0;
+  return (
+    <div className="mx-auto mt-8 max-w-xl rounded-3xl bg-white/[0.045] p-6 ring-1 ring-white/10">
+      <label htmlFor="gasto-mes" className="block text-sm font-bold">Quanto você gasta por mês com o carro?</label>
+      <p className="mt-1 text-xs text-slate-400">Some combustível, manutenção, seguro, IPVA, estacionamento. Um valor aproximado já serve.</p>
+      <div className="mt-3 flex items-center gap-2 rounded-2xl bg-white/[0.07] px-4 ring-1 ring-white/15">
+        <span className="font-bold text-slate-300">R$</span>
+        <input id="gasto-mes" inputMode="decimal" value={raw} onChange={(e) => setRaw(e.target.value)} className="num w-full bg-transparent py-3 text-lg font-bold outline-none" />
+        <span className="text-sm text-slate-400">por mês</span>
+      </div>
+      <dl className="mt-5 grid gap-3 sm:grid-cols-2">
+        <div className="rounded-2xl bg-white/[0.05] p-4">
+          <dt className="text-xs text-slate-400">Seu carro custa por ano</dt>
+          <dd className="num mt-1 text-2xl font-extrabold text-[#ff8f75]">{formatMoney(year)}</dd>
+        </div>
+        <div className="rounded-2xl bg-white/[0.05] p-4">
+          <dt className="text-xs text-slate-400">Plano Pessoal anual</dt>
+          <dd className="num mt-1 text-2xl font-extrabold text-[#34d399]">{formatMoney(plan)}</dd>
+        </div>
+      </dl>
+      {year > 0 && (
+        <p className="mt-4 text-center text-sm text-slate-200">
+          O plano custa só <strong>{pct.toLocaleString("pt-BR", { maximumFractionDigits: 1 })}%</strong> do que o carro gasta num ano, ou {formatMoney(plan / 12)} por mês.
+        </p>
+      )}
+    </div>
+  );
+}
+
 function Toggle({ billing, setBilling }: { billing: Billing; setBilling: (b: Billing) => void }) {
   return (
     <div className="mx-auto mt-6 grid max-w-sm grid-cols-2 gap-1 rounded-full bg-white/[0.07] p-1" role="radiogroup" aria-label="Periodicidade">
@@ -61,11 +95,18 @@ function PaidCard({ tier, billing, highlight }: { tier: PlanTier; billing: Billi
       {highlight && <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-accent px-4 py-1 text-xs font-bold">Mais escolhido</span>}
       <h3 className="text-lg font-bold">{tier.name}</h3>
       <p className="mt-3 flex items-baseline gap-1">
-        <span className="num text-4xl font-extrabold tracking-[-0.03em]">{formatMoney(offer.price)}</span>
-        <span className="text-sm text-slate-400">{billing === "monthly" ? "/mês" : "/ano"}</span>
+        <span className="num text-4xl font-extrabold tracking-[-0.03em]">{formatMoney(billing === "yearly" ? tier.yearly.price / 12 : offer.price)}</span>
+        <span className="text-sm text-slate-400">/mês</span>
       </p>
-      <p className="mt-1 h-5 text-xs font-semibold text-[#34d399]">
-        {billing === "yearly" && saving > 0 ? `Equivale a ${formatMoney(tier.yearly.price / 12)}/mês · economize ${saving}%` : ""}
+      <p className="mt-1 min-h-10 text-sm font-semibold text-slate-100">
+        {billing === "yearly" ? (
+          <>
+            Plano anual: {formatMoney(tier.yearly.price)} cobrados uma vez por ano.
+            {saving > 0 && <span className="block text-xs text-[#34d399]">Economize {saving}% frente ao mensal</span>}
+          </>
+        ) : (
+          "Cobrado todo mês."
+        )}
       </p>
       <p className="mt-3 flex-1 text-sm leading-6 text-slate-300">{BLURB[tier.code]}</p>
       <ul className="mt-4 grid gap-2 text-sm text-slate-200">
@@ -150,10 +191,10 @@ export function PlanosPage() {
               <h2 id="custo-title" className={`${H2} mt-2`}>
                 Quanto custa <span className="text-[#ff8f75]">não</span> controlar o carro?
               </h2>
-              <p className="mx-auto mt-3 max-w-xl text-center text-base leading-7 text-slate-300">Coloque o que você gasta por mês. Depois compare com o preço do plano.</p>
-              <Calculator />
+              <p className="mx-auto mt-3 max-w-xl text-center text-base leading-7 text-slate-300">Digite quanto o carro custa por mês e compare com o preço do plano.</p>
+              <SimpleCalc />
               <p className="mx-auto mt-6 max-w-2xl text-center text-base leading-7 text-slate-200">
-                O plano Pessoal anual sai por <strong>{formatMoney(PLAN_TIERS[0].yearly.price / 12)} por mês</strong>. Um vencimento perdido ou uma revisão atrasada pode custar mais do que um ano inteiro dele.
+                O plano Pessoal anual equivale a <strong>{formatMoney(PLAN_TIERS[0].yearly.price / 12)} por mês</strong>, cobrados {formatMoney(PLAN_TIERS[0].yearly.price)} uma vez por ano. Um vencimento perdido ou uma revisão atrasada pode custar mais do que um ano inteiro dele.
               </p>
             </Reveal>
           </section>
