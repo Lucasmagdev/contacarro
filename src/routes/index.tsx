@@ -1,6 +1,5 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useEffect } from "react";
-import { arrivedFromAuthEmail, arrivedFromRecovery } from "@/data/supabase";
 import { AdLanding } from "@/components/landing/AdLanding";
 
 export const Route = createFileRoute("/")({
@@ -32,11 +31,14 @@ export const Route = createFileRoute("/")({
 function HomePage() {
   const navigate = useNavigate();
   useEffect(() => {
-    // Link de e-mail (confirmação) que caiu na raiz: leva para o login, que já entra se houver sessão.
-    if (arrivedFromRecovery)
-      void navigate({ to: "/entrar", search: { recuperar: true }, replace: true });
-    else if (arrivedFromAuthEmail)
-      void navigate({ to: "/entrar", search: { confirmado: true }, replace: true });
+    // Link de e-mail (confirmação, recuperação) que caiu na raiz: leva para o login, que já entra se houver sessão.
+    // O cliente de autenticação (pesado) só é carregado quando a URL realmente veio de um e-mail.
+    const url = window.location.hash + window.location.search;
+    if (!/(^|[#&?])(access_token|error_code|error_description)=|type=(signup|invite|magiclink|email_change|recovery)/.test(url)) return;
+    void import("@/data/supabase").then(({ arrivedFromAuthEmail, arrivedFromRecovery }) => {
+      if (arrivedFromRecovery) void navigate({ to: "/entrar", search: { recuperar: true }, replace: true });
+      else if (arrivedFromAuthEmail) void navigate({ to: "/entrar", search: { confirmado: true }, replace: true });
+    });
   }, [navigate]);
   return <AdLanding />;
 }

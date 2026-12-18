@@ -38,7 +38,7 @@ export function DemoVideo({ name, alt, className = "", style }: Props) {
       className={className}
       style={style}
       src={`/demo/${name}.mp4`}
-      poster={`/demo/${name}.jpg`}
+      poster={`/demo/${name}.webp`}
       aria-label={alt}
       muted
       loop
