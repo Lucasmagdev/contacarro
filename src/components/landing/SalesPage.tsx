@@ -47,7 +47,7 @@ function money(n: number) {
   return formatMoney(Number.isFinite(n) ? n : 0);
 }
 
-function Calculator() {
+export function Calculator() {
   const [v, setV] = useState({ fuel: "600", fix: "150", docs: "250", other: "100" });
   const num = (s: string) => Math.max(0, Number(s.replace(",", ".")) || 0);
   const total = num(v.fuel) + num(v.fix) + num(v.docs) + num(v.other);
@@ -88,7 +88,7 @@ function Calculator() {
   );
 }
 
-function Tour() {
+export function Tour() {
   const [i, setI] = useState(0);
   const cur = TOUR[i];
   return (

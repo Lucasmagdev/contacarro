@@ -25,7 +25,7 @@ const PAINS = [
   { icon: Bell, title: "IPVA, seguro e multa na última hora", text: "Vencimento perdido vira juros e dor de cabeça." },
 ];
 
-const STEPS = [
+export const STEPS = [
   { n: "1", title: "Crie a conta e cadastre o carro", text: "Leva um minuto, direto no celular, sem baixar nada." },
   { n: "2", title: "Lance o gasto na hora", text: "Valor, litros e quilometragem. Abastecimento, manutenção, multa, pedágio." },
   { n: "3", title: "Veja o custo real", text: "Gasto do mês, custo por quilômetro e consumo médio, calculados por você." },

@@ -3,7 +3,8 @@ import { useState } from "react";
 import { ArrowRight, Check, ShieldCheck, X } from "@/lib/icons";
 import { BrandLogo } from "@/components/BrandLogo";
 import { PhoneVideo } from "./DemoVideo";
-import { CTA_CLASS, DepoCarousel, SignupLink } from "./AdLanding";
+import { CTA_CLASS, DepoCarousel, SignupLink, STEPS } from "./AdLanding";
+import { Calculator, Tour } from "./SalesPage";
 import { FaqSection } from "./FaqSection";
 import { LandingFooter } from "./FinalCta";
 import { Reveal } from "./Reveal";
@@ -35,7 +36,7 @@ const HEAD = ["Gratuito", "Pessoal", "Essencial", "Plus", "Pro"];
 
 function Toggle({ billing, setBilling }: { billing: Billing; setBilling: (b: Billing) => void }) {
   return (
-    <div className="mx-auto mt-6 grid max-w-xs grid-cols-2 gap-1 rounded-full bg-white/[0.07] p-1" role="radiogroup" aria-label="Periodicidade">
+    <div className="mx-auto mt-6 grid max-w-sm grid-cols-2 gap-1 rounded-full bg-white/[0.07] p-1" role="radiogroup" aria-label="Periodicidade">
       {(["monthly", "yearly"] as const).map((key) => (
         <button
           key={key}
@@ -45,7 +46,7 @@ function Toggle({ billing, setBilling }: { billing: Billing; setBilling: (b: Bil
           onClick={() => setBilling(key)}
           className={`rounded-full px-5 py-2 text-sm font-bold transition ${billing === key ? "bg-white text-[#0b1626]" : "text-slate-300 hover:text-white"}`}
         >
-          {key === "monthly" ? "Mensal" : "Anual"}
+          {key === "monthly" ? "Mensal" : "Anual · mais barato"}
         </button>
       ))}
     </div>
@@ -79,7 +80,7 @@ function PaidCard({ tier, billing, highlight }: { tier: PlanTier; billing: Billi
 }
 
 export function PlanosPage() {
-  const [billing, setBilling] = useState<Billing>("monthly");
+  const [billing, setBilling] = useState<Billing>("yearly");
   const personal = PLAN_TIERS.filter((t) => t.code === "personal");
   const business = PLAN_TIERS.filter((t) => t.code !== "personal");
   const from = PLAN_TIERS[0].monthly.price;
@@ -111,7 +112,7 @@ export function PlanosPage() {
                 Comece de graça. <span className="text-[#8eb0ff]">Evolua quando precisar.</span>
               </h1>
               <p className="mx-auto mt-5 max-w-xl text-lg leading-7 text-slate-300 lg:mx-0">
-                O plano gratuito é permanente. Os planos pagos liberam recursos e limites adicionais, para o seu carro ou para a sua frota.
+                Cada mês sem registrar é um mês de gasto que você não vê. Comece pelo plano gratuito, que é permanente, e assine só quando fizer sentido.
               </p>
               <div className="mt-7 grid gap-3 sm:flex sm:justify-center lg:justify-start">
                 <a href="#comparar-planos" className={CTA_CLASS}>Comparar planos <ArrowRight className="h-4 w-4" /></a>
@@ -128,6 +129,33 @@ export function PlanosPage() {
                 <PhoneVideo name="t01" alt="Gravação do app: painel do mês com gastos, custo por km, consumo e linha do tempo." />
               </div>
             </div>
+          </section>
+
+          <ul className="mt-10 grid gap-3 sm:grid-cols-3" aria-label="Garantias">
+            {[
+              ["Comece sem pagar", "O plano gratuito não vence e não pede cartão para começar."],
+              ["Cancele quando quiser", "Ao cancelar, você volta ao gratuito e não perde nada do que cadastrou."],
+              ["Pagamento seguro", "A cobrança dos planos pagos é feita pelo Mercado Pago."],
+            ].map(([t, d]) => (
+              <li key={t} className="rounded-2xl bg-white/[0.045] p-4 ring-1 ring-white/10">
+                <p className="flex items-center gap-2 font-bold"><ShieldCheck className="h-5 w-5 text-[#34d399]" /> {t}</p>
+                <p className="mt-1 text-sm text-slate-400">{d}</p>
+              </li>
+            ))}
+          </ul>
+
+          <section aria-labelledby="custo-title" className="pt-16 sm:pt-24">
+            <Reveal>
+              <p className={EYEBROW}>Faça a conta</p>
+              <h2 id="custo-title" className={`${H2} mt-2`}>
+                Quanto custa <span className="text-[#ff8f75]">não</span> controlar o carro?
+              </h2>
+              <p className="mx-auto mt-3 max-w-xl text-center text-base leading-7 text-slate-300">Coloque o que você gasta por mês. Depois compare com o preço do plano.</p>
+              <Calculator />
+              <p className="mx-auto mt-6 max-w-2xl text-center text-base leading-7 text-slate-200">
+                O plano Pessoal anual sai por <strong>{formatMoney(PLAN_TIERS[0].yearly.price / 12)} por mês</strong>. Um vencimento perdido ou uma revisão atrasada pode custar mais do que um ano inteiro dele.
+              </p>
+            </Reveal>
           </section>
 
           <section id="comparar-planos" aria-labelledby="planos-title" className="scroll-mt-20 pt-16 sm:pt-24">
@@ -201,26 +229,54 @@ export function PlanosPage() {
             </Reveal>
           </section>
 
-          <section id="telas" aria-labelledby="telas-title" className="scroll-mt-20 pt-16 sm:pt-24">
+          <section id="telas" aria-labelledby="tour-title" className="scroll-mt-20 pt-16 sm:pt-24">
             <Reveal>
-              <p className={EYEBROW}>Veja o app</p>
-              <h2 id="telas-title" className={`${H2} mt-2`}>O que você usa em todos os planos</h2>
-              <div className="mt-10 grid gap-8 sm:grid-cols-3">
-                {[
-                  { n: "t01", t: "Painel do mês", a: "Gravação do app: painel do mês." },
-                  { n: "t06", t: "Lançar gasto", a: "Gravação do app: lançando um abastecimento." },
-                  { n: "t05", t: "Lembretes", a: "Gravação do app: lembretes de revisão e vencimentos." },
-                ].map((s) => (
-                  <div key={s.n} className="text-center">
-                    <div className="mx-auto w-44 sm:w-full sm:max-w-[13rem]"><PhoneVideo name={s.n} alt={s.a} /></div>
-                    <p className="mt-4 font-bold">{s.t}</p>
-                  </div>
-                ))}
-              </div>
+              <p className={EYEBROW}>O ContaCarro por dentro</p>
+              <h2 id="tour-title" className={`${H2} mt-2`}>Veja exatamente o que você vai usar amanhã cedo.</h2>
+              <Tour />
             </Reveal>
           </section>
 
+          <section aria-labelledby="passos-title" className="pt-16 sm:pt-24">
+            <Reveal>
+              <p className={EYEBROW}>Começar é rápido</p>
+              <h2 id="passos-title" className={`${H2} mt-2`}>Três passos e a conta do carro fica clara.</h2>
+            </Reveal>
+            <ol className="mt-10 grid gap-4 md:grid-cols-3">
+              {STEPS.map((step, i) => (
+                <Reveal key={step.n} delay={i * 80}>
+                  <li className="h-full rounded-3xl bg-white/[0.045] p-5 ring-1 ring-white/10">
+                    <span className="num flex h-10 w-10 items-center justify-center rounded-full bg-accent text-lg font-extrabold">{step.n}</span>
+                    <h3 className="mt-3 font-bold">{step.title}</h3>
+                    <p className="mt-1 text-sm leading-6 text-slate-300">{step.text}</p>
+                  </li>
+                </Reveal>
+              ))}
+            </ol>
+          </section>
+
           <DepoCarousel />
+
+          <section aria-labelledby="obj-title" className="pt-16 sm:pt-24">
+            <Reveal>
+              <p className={EYEBROW}>Ainda pensando?</p>
+              <h2 id="obj-title" className={`${H2} mt-2`}>O que costuma travar a decisão</h2>
+            </Reveal>
+            <div className="mt-10 grid gap-4 md:grid-cols-3">
+              {[
+                ["“Vou esquecer de lançar.”", "Lançar leva segundos, direto do celular. Os lembretes por data ou quilometragem avisam você do que importa."],
+                ["“Será que vale pagar?”", "Não precisa decidir agora. Use o gratuito, que não vence, e assine só se sentir falta de recursos ou limites."],
+                ["“E se eu não gostar?”", "Você cancela quando quiser e volta ao plano gratuito, com tudo o que já cadastrou."],
+              ].map(([q, a]) => (
+                <Reveal key={q}>
+                  <div className="h-full rounded-3xl bg-white/[0.045] p-6 ring-1 ring-white/10">
+                    <p className="font-bold">{q}</p>
+                    <p className="mt-2 text-sm leading-6 text-slate-300">{a}</p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </section>
 
           <div id="duvidas" className="scroll-mt-20">
             <FaqSection />
@@ -228,8 +284,9 @@ export function PlanosPage() {
 
           <section aria-labelledby="fim-title" className="pt-16 text-center sm:pt-24">
             <h2 id="fim-title" className="text-3xl leading-[1.08] font-extrabold tracking-[-0.03em] text-balance sm:text-5xl">
-              Comece pelo gratuito. <span className="text-[#8eb0ff]">Assine só se precisar.</span>
+              Seu histórico começa no primeiro lançamento. <span className="text-[#8eb0ff]">Quanto antes, mais ele vale.</span>
             </h2>
+            <p className="mx-auto mt-4 max-w-xl text-base leading-7 text-slate-300">Cada dia sem registrar é um gasto que não volta para o seu painel. Comece grátis agora e assine depois, se precisar.</p>
             <div className="mt-7 grid gap-3 sm:flex sm:justify-center">
               <SignupLink label="Criar minha conta grátis" />
             </div>
@@ -239,7 +296,7 @@ export function PlanosPage() {
       </div>
 
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-[#0b1626]/95 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur sm:hidden">
-        <a href="#comparar-planos" className={CTA_CLASS}>Planos a partir de {formatMoney(from)}/mês</a>
+        <SignupLink label={`Começar grátis · planos a partir de ${formatMoney(from)}/mês`} />
       </div>
     </div>
   );
