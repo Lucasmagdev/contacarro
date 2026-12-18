@@ -56,12 +56,16 @@ function SimpleCalc() {
         </div>
         <div className="rounded-2xl bg-white/[0.05] p-4">
           <dt className="text-xs text-slate-400">Plano Pessoal anual</dt>
-          <dd className="num mt-1 text-2xl font-extrabold text-[#34d399]">{formatMoney(plan)}</dd>
+          <dd className="num mt-1 text-2xl font-extrabold text-[#34d399]">
+            {formatMoney(plan / 12)}
+            <span className="text-sm font-semibold text-slate-400"> /mês</span>
+          </dd>
+          <dd className="mt-1 text-xs font-semibold text-slate-200">{formatMoney(plan)} cobrados uma vez por ano</dd>
         </div>
       </dl>
       {year > 0 && (
         <p className="mt-4 text-center text-sm text-slate-200">
-          O plano custa só <strong>{pct.toLocaleString("pt-BR", { maximumFractionDigits: 1 })}%</strong> do que o carro gasta num ano, ou {formatMoney(plan / 12)} por mês.
+          O plano anual custa só <strong>{pct.toLocaleString("pt-BR", { maximumFractionDigits: 1 })}%</strong> do que o carro gasta num ano.
         </p>
       )}
     </div>
