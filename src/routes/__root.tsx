@@ -6,7 +6,7 @@ import {
   createRootRoute,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 
 export const Route = createRootRoute({
@@ -49,17 +49,7 @@ export const Route = createRootRoute({
   }),
   shellComponent: RootShell,
   component: () => <Outlet />,
-  notFoundComponent: () => (
-    <main className="grid min-h-screen place-items-center bg-bg p-6 text-center text-ink">
-      <div>
-        <p className="text-6xl font-extrabold">404</p>
-        <h1 className="mt-3 text-xl font-bold">Essa página não existe.</h1>
-        <Link to="/" className="mt-6 inline-flex rounded-xl bg-accent px-5 py-3 font-bold text-white">
-          Voltar ao início
-        </Link>
-      </div>
-    </main>
-  ),
+  notFoundComponent: NotFound,
   errorComponent: ({ reset }: ErrorComponentProps) => (
     <main className="grid min-h-screen place-items-center bg-bg p-6 text-center text-ink">
       <div>
@@ -84,5 +74,34 @@ function RootShell({ children }: { children: ReactNode }) {
         <Scripts />
       </body>
     </html>
+  );
+}
+
+/** Se um service worker antigo serviu uma versão velha do site, limpa o cache e recarrega uma vez antes de mostrar o 404. */
+function NotFound() {
+  useEffect(() => {
+    try {
+      if (!navigator.serviceWorker?.controller || sessionStorage.getItem("contacarro:sw-heal")) return;
+      sessionStorage.setItem("contacarro:sw-heal", "1");
+      void (async () => {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(regs.map((r) => r.unregister()));
+        if ("caches" in window) await Promise.all((await caches.keys()).map((k) => caches.delete(k)));
+        window.location.reload();
+      })();
+    } catch {
+      /* sem suporte: segue com o 404 normal */
+    }
+  }, []);
+  return (
+    <main className="grid min-h-screen place-items-center bg-bg p-6 text-center text-ink">
+      <div>
+        <p className="text-6xl font-extrabold">404</p>
+        <h1 className="mt-3 text-xl font-bold">Essa página não existe.</h1>
+        <Link to="/" className="mt-6 inline-flex rounded-xl bg-accent px-5 py-3 font-bold text-white">
+          Voltar ao início
+        </Link>
+      </div>
+    </main>
   );
 }
