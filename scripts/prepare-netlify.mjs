@@ -54,9 +54,9 @@ export default async function handler(request) {
 const pages = await handler(new Request(origin + '/blog/'));
 const indexHtml = await pages.text();
 if (!pages.ok) throw new Error(`Índice do blog: ${pages.status}`);
-const paths = new Set(['/', '/blog/', ...[...indexHtml.matchAll(/href="(\/blog\/[^"?#]+\/)"/g)].map(m => m[1])]);
-// 78 guias do catálogo + 1 post no formato "blog padrão" - 8 que já redirecionam (src/blog/redirecionadas-301.ts) + índice + home.
-if (paths.size !== 73) throw new Error(`Esperadas 71 páginas + índice + home; encontradas ${paths.size}`);
+const paths = new Set(['/', '/blog/', '/controle-gastos', '/4-reais', '/carro-em-dia', ...[...indexHtml.matchAll(/href="(\/blog\/[^"?#]+\/)"/g)].map(m => m[1])]);
+// 78 guias do catálogo + 1 post no formato "blog padrão" - 8 que já redirecionam (src/blog/redirecionadas-301.ts) + índice + home + 3 páginas de vendas.
+if (paths.size !== 76) throw new Error(`Esperadas 71 páginas + índice + home + 3 páginas de vendas; encontradas ${paths.size}`);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...paths].map(p => `  <url><loc>${origin}${p}</loc></url>`).join('\n')}\n</urlset>\n`;
 await fs.writeFile(path.join(publicDir, 'sitemap.xml'), sitemap);
 // A antiga regra de SPA não pode interceptar o SSR nem transformar erros em respostas 200.
