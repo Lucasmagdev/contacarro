@@ -10,9 +10,12 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as R4ReaisRouteImport } from './routes/4-reais'
 import { Route as AppRouteImport } from './routes/app'
+import { Route as CarroEmDiaRouteImport } from './routes/carro-em-dia'
 import { Route as ComecarRouteImport } from './routes/comecar'
 import { Route as CompletaRouteImport } from './routes/completa'
+import { Route as ControleGastosRouteImport } from './routes/controle-gastos'
 import { Route as EntrarRouteImport } from './routes/entrar'
 import { Route as PlanosRouteImport } from './routes/planos'
 import { Route as AppIndexRouteImport } from './routes/app.index'
@@ -32,9 +35,19 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const R4ReaisRoute = R4ReaisRouteImport.update({
+  id: '/4-reais',
+  path: '/4-reais',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AppRoute = AppRouteImport.update({
   id: '/app',
   path: '/app',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CarroEmDiaRoute = CarroEmDiaRouteImport.update({
+  id: '/carro-em-dia',
+  path: '/carro-em-dia',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ComecarRoute = ComecarRouteImport.update({
@@ -45,6 +58,11 @@ const ComecarRoute = ComecarRouteImport.update({
 const CompletaRoute = CompletaRouteImport.update({
   id: '/completa',
   path: '/completa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ControleGastosRoute = ControleGastosRouteImport.update({
+  id: '/controle-gastos',
+  path: '/controle-gastos',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EntrarRoute = EntrarRouteImport.update({
@@ -115,9 +133,12 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/4-reais': typeof R4ReaisRoute
   '/app': typeof AppRouteWithChildren
+  '/carro-em-dia': typeof CarroEmDiaRoute
   '/comecar': typeof ComecarRoute
   '/completa': typeof CompletaRoute
+  '/controle-gastos': typeof ControleGastosRoute
   '/entrar': typeof EntrarRoute
   '/planos': typeof PlanosRoute
   '/app/ajustes': typeof AppAjustesRoute
@@ -134,8 +155,11 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/4-reais': typeof R4ReaisRoute
+  '/carro-em-dia': typeof CarroEmDiaRoute
   '/comecar': typeof ComecarRoute
   '/completa': typeof CompletaRoute
+  '/controle-gastos': typeof ControleGastosRoute
   '/entrar': typeof EntrarRoute
   '/planos': typeof PlanosRoute
   '/app/ajustes': typeof AppAjustesRoute
@@ -153,9 +177,12 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/4-reais': typeof R4ReaisRoute
   '/app': typeof AppRouteWithChildren
+  '/carro-em-dia': typeof CarroEmDiaRoute
   '/comecar': typeof ComecarRoute
   '/completa': typeof CompletaRoute
+  '/controle-gastos': typeof ControleGastosRoute
   '/entrar': typeof EntrarRoute
   '/planos': typeof PlanosRoute
   '/app/ajustes': typeof AppAjustesRoute
@@ -174,9 +201,12 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/4-reais'
     | '/app'
+    | '/carro-em-dia'
     | '/comecar'
     | '/completa'
+    | '/controle-gastos'
     | '/entrar'
     | '/planos'
     | '/app/ajustes'
@@ -193,8 +223,11 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/4-reais'
+    | '/carro-em-dia'
     | '/comecar'
     | '/completa'
+    | '/controle-gastos'
     | '/entrar'
     | '/planos'
     | '/app/ajustes'
@@ -211,9 +244,12 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/4-reais'
     | '/app'
+    | '/carro-em-dia'
     | '/comecar'
     | '/completa'
+    | '/controle-gastos'
     | '/entrar'
     | '/planos'
     | '/app/ajustes'
@@ -231,9 +267,12 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  R4ReaisRoute: typeof R4ReaisRoute
   AppRoute: typeof AppRouteWithChildren
+  CarroEmDiaRoute: typeof CarroEmDiaRoute
   ComecarRoute: typeof ComecarRoute
   CompletaRoute: typeof CompletaRoute
+  ControleGastosRoute: typeof ControleGastosRoute
   EntrarRoute: typeof EntrarRoute
   PlanosRoute: typeof PlanosRoute
   BlogSlugRoute: typeof BlogSlugRoute
@@ -249,11 +288,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/4-reais': {
+      id: '/4-reais'
+      path: '/4-reais'
+      fullPath: '/4-reais'
+      preLoaderRoute: typeof R4ReaisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/app': {
       id: '/app'
       path: '/app'
       fullPath: '/app'
       preLoaderRoute: typeof AppRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/carro-em-dia': {
+      id: '/carro-em-dia'
+      path: '/carro-em-dia'
+      fullPath: '/carro-em-dia'
+      preLoaderRoute: typeof CarroEmDiaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/comecar': {
@@ -268,6 +321,13 @@ declare module '@tanstack/react-router' {
       path: '/completa'
       fullPath: '/completa'
       preLoaderRoute: typeof CompletaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/controle-gastos': {
+      id: '/controle-gastos'
+      path: '/controle-gastos'
+      fullPath: '/controle-gastos'
+      preLoaderRoute: typeof ControleGastosRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/entrar': {
@@ -392,9 +452,12 @@ const AppRouteWithChildren = AppRoute._addFileChildren(AppRouteChildren)
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  R4ReaisRoute: R4ReaisRoute,
   AppRoute: AppRouteWithChildren,
+  CarroEmDiaRoute: CarroEmDiaRoute,
   ComecarRoute: ComecarRoute,
   CompletaRoute: CompletaRoute,
+  ControleGastosRoute: ControleGastosRoute,
   EntrarRoute: EntrarRoute,
   PlanosRoute: PlanosRoute,
   BlogSlugRoute: BlogSlugRoute,
