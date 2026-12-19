@@ -44,6 +44,8 @@ export function initializeAuth() {
       clearPendingRegistration();
       trackRegistrationOnce(session.user.id);
     }
+    // Google: a conta nasce no 1º login. trackRegistrationOnce usa a mesma chave do cadastro por e-mail, então nunca duplica.
+    if (session && event === "SIGNED_IN" && isFreshGoogleUser(session.user)) trackRegistrationOnce(session.user.id);
     publish(fromSession(session, event === "PASSWORD_RECOVERY"));
   });
 }
@@ -58,6 +60,12 @@ export function useAuth(): AuthState {
     () => state,
     () => serverSnapshot,
   );
+}
+
+function isFreshGoogleUser(user: { app_metadata?: { provider?: string }; created_at?: string; last_sign_in_at?: string }) {
+  if (user.app_metadata?.provider !== "google" || !user.created_at || !user.last_sign_in_at) return false;
+  // 1º login = conta criada há poucos minutos; logins antigos não contam como cadastro.
+  return Date.parse(user.last_sign_in_at) - Date.parse(user.created_at) < 5 * 60_000;
 }
 
 const PENDING_KEY = "contacarro:cadastro-pendente";
@@ -101,6 +109,12 @@ export const authActions = {
     const { error } = await supabase.auth.signInWithPassword({ email, password });
     if (error) throw error;
     rememberEmail(email);
+  },
+
+  async signInWithGoogle() {
+    const redirectTo = `${window.location.origin}/entrar`;
+    const { error } = await supabase.auth.signInWithOAuth({ provider: "google", options: { redirectTo } });
+    if (error) throw error;
   },
 
   async signUp(name: string, email: string, password: string) {

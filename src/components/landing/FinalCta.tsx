@@ -80,7 +80,11 @@ export function LandingFooter() {
           </ul>
         </nav>
       </div>
-      <p className="mt-10 border-t border-white/10 pt-6 text-xs text-slate-500">© ContaCarro. Seu carro na conta.</p>
+      <p className="mt-10 flex flex-wrap gap-x-4 gap-y-2 border-t border-white/10 pt-6 text-xs text-slate-500">
+        <span>© ContaCarro. Seu carro na conta.</span>
+        <Link to="/privacidade" className="hover:text-white">Política de Privacidade</Link>
+        <Link to="/termos" className="hover:text-white">Termos de Uso</Link>
+      </p>
     </footer>
   );
 }
