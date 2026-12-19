@@ -76,6 +76,16 @@ function AuthPage() {
     }
   }
 
+  async function google() {
+    setBusy(true); setError("");
+    try {
+      await authActions.signInWithGoogle();
+    } catch (nextError) {
+      setError(messageFor(nextError));
+      setBusy(false);
+    }
+  }
+
   const title = mode === "register" ? "Crie sua conta grátis" : mode === "forgot" ? "Recupere sua senha" : mode === "new-password" ? "Crie uma nova senha" : "Entre no ContaCarro";
   const description = mode === "register" ? "Sua garagem fica sincronizada em todos os seus dispositivos." : mode === "forgot" ? "Informe seu e-mail para receber o link de recuperação." : mode === "new-password" ? "Escolha uma senha segura para continuar." : "Acesse seus carros, gastos e lembretes.";
   const input = "mt-1.5 w-full rounded-xl border border-white/15 bg-white/[0.06] px-3.5 py-3 text-[15px] text-white placeholder:text-slate-500 outline-none focus:border-[#8eb0ff] focus:ring-2 focus:ring-[#8eb0ff]/25";
@@ -103,6 +113,17 @@ function AuthPage() {
                   <li key={benefit} className="flex items-start gap-1.5"><CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#34d399]" /> {benefit}</li>
                 ))}
               </ul>
+            </div>
+          )}
+
+          {!notice && (mode === "login" || mode === "register") && (
+            <div className="mt-6">
+              <button type="button" onClick={google} disabled={busy} className="flex w-full items-center justify-center gap-3 rounded-xl bg-white px-5 py-3.5 font-bold text-slate-800 hover:bg-slate-100 disabled:opacity-60">
+                <svg viewBox="0 0 48 48" className="h-5 w-5" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.6 5.9c4.4-4.1 7-10.1 7-17.6z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.5-.8-3-.8-4.7s.3-3.2.8-4.7l-7.9-6.1C.9 16.5 0 20.1 0 24s.9 7.5 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.6-5.9c-2.1 1.4-4.9 2.3-8.3 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>
+                {mode === "register" ? "Cadastrar com Google" : "Entrar com Google"}
+              </button>
+              <p className="mt-3 text-center text-xs text-slate-400">Ao continuar, você concorda com os <Link to="/termos" className="underline">Termos de Uso</Link> e a <Link to="/privacidade" className="underline">Política de Privacidade</Link>.</p>
+              <p className="mt-4 flex items-center gap-3 text-xs text-slate-500"><span className="h-px flex-1 bg-white/10" />ou com e-mail<span className="h-px flex-1 bg-white/10" /></p>
             </div>
           )}
 

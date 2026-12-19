@@ -18,6 +18,8 @@ import { Route as CompletaRouteImport } from './routes/completa'
 import { Route as ControleGastosRouteImport } from './routes/controle-gastos'
 import { Route as EntrarRouteImport } from './routes/entrar'
 import { Route as PlanosRouteImport } from './routes/planos'
+import { Route as PrivacidadeRouteImport } from './routes/privacidade'
+import { Route as TermosRouteImport } from './routes/termos'
 import { Route as AppIndexRouteImport } from './routes/app.index'
 import { Route as AppAjustesRouteImport } from './routes/app.ajustes'
 import { Route as AppAvariasRouteImport } from './routes/app.avarias'
@@ -73,6 +75,16 @@ const EntrarRoute = EntrarRouteImport.update({
 const PlanosRoute = PlanosRouteImport.update({
   id: '/planos',
   path: '/planos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacidadeRoute = PrivacidadeRouteImport.update({
+  id: '/privacidade',
+  path: '/privacidade',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermosRoute = TermosRouteImport.update({
+  id: '/termos',
+  path: '/termos',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppIndexRoute = AppIndexRouteImport.update({
@@ -141,6 +153,8 @@ export interface FileRoutesByFullPath {
   '/controle-gastos': typeof ControleGastosRoute
   '/entrar': typeof EntrarRoute
   '/planos': typeof PlanosRoute
+  '/privacidade': typeof PrivacidadeRoute
+  '/termos': typeof TermosRoute
   '/app/ajustes': typeof AppAjustesRoute
   '/app/avarias': typeof AppAvariasRoute
   '/app/historico': typeof AppHistoricoRoute
@@ -162,6 +176,8 @@ export interface FileRoutesByTo {
   '/controle-gastos': typeof ControleGastosRoute
   '/entrar': typeof EntrarRoute
   '/planos': typeof PlanosRoute
+  '/privacidade': typeof PrivacidadeRoute
+  '/termos': typeof TermosRoute
   '/app/ajustes': typeof AppAjustesRoute
   '/app/avarias': typeof AppAvariasRoute
   '/app/historico': typeof AppHistoricoRoute
@@ -185,6 +201,8 @@ export interface FileRoutesById {
   '/controle-gastos': typeof ControleGastosRoute
   '/entrar': typeof EntrarRoute
   '/planos': typeof PlanosRoute
+  '/privacidade': typeof PrivacidadeRoute
+  '/termos': typeof TermosRoute
   '/app/ajustes': typeof AppAjustesRoute
   '/app/avarias': typeof AppAvariasRoute
   '/app/historico': typeof AppHistoricoRoute
@@ -209,6 +227,8 @@ export interface FileRouteTypes {
     | '/controle-gastos'
     | '/entrar'
     | '/planos'
+    | '/privacidade'
+    | '/termos'
     | '/app/ajustes'
     | '/app/avarias'
     | '/app/historico'
@@ -230,6 +250,8 @@ export interface FileRouteTypes {
     | '/controle-gastos'
     | '/entrar'
     | '/planos'
+    | '/privacidade'
+    | '/termos'
     | '/app/ajustes'
     | '/app/avarias'
     | '/app/historico'
@@ -252,6 +274,8 @@ export interface FileRouteTypes {
     | '/controle-gastos'
     | '/entrar'
     | '/planos'
+    | '/privacidade'
+    | '/termos'
     | '/app/ajustes'
     | '/app/avarias'
     | '/app/historico'
@@ -275,6 +299,8 @@ export interface RootRouteChildren {
   ControleGastosRoute: typeof ControleGastosRoute
   EntrarRoute: typeof EntrarRoute
   PlanosRoute: typeof PlanosRoute
+  PrivacidadeRoute: typeof PrivacidadeRoute
+  TermosRoute: typeof TermosRoute
   BlogSlugRoute: typeof BlogSlugRoute
   BlogIndexRoute: typeof BlogIndexRoute
 }
@@ -342,6 +368,20 @@ declare module '@tanstack/react-router' {
       path: '/planos'
       fullPath: '/planos'
       preLoaderRoute: typeof PlanosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacidade': {
+      id: '/privacidade'
+      path: '/privacidade'
+      fullPath: '/privacidade'
+      preLoaderRoute: typeof PrivacidadeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/termos': {
+      id: '/termos'
+      path: '/termos'
+      fullPath: '/termos'
+      preLoaderRoute: typeof TermosRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/app/': {
@@ -460,6 +500,8 @@ const rootRouteChildren: RootRouteChildren = {
   ControleGastosRoute: ControleGastosRoute,
   EntrarRoute: EntrarRoute,
   PlanosRoute: PlanosRoute,
+  PrivacidadeRoute: PrivacidadeRoute,
+  TermosRoute: TermosRoute,
   BlogSlugRoute: BlogSlugRoute,
   BlogIndexRoute: BlogIndexRoute,
 }
