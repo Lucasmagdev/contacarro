@@ -4,7 +4,7 @@ import { BrandLogo } from "@/components/BrandLogo";
 import { ArrowLeft } from "@/lib/icons";
 
 /** E-mail público de contato. Preencha quando houver um; vazio = a página aponta para o site. */
-export const SUPPORT_EMAIL = "";
+export const SUPPORT_EMAIL = "sistemacontacarro@gmail.com";
 export const LEGAL_UPDATED = "19 de dezembro de 2026";
 
 export function ContactLine() {
