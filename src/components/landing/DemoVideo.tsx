@@ -49,8 +49,8 @@ export function DemoVideo({ name, alt, className = "", style }: Props) {
   );
 }
 
-/** Moldura com a tela na proporção original das gravações (620 × 1342), sem recortes. */
-export function PhoneVideo({ name, alt, className = "" }: Props) {
+/** Moldura com a tela na proporção original das gravações (620 × 1342), sem recortes. Com `still`, mostra uma imagem vertical no lugar do vídeo. */
+export function PhoneVideo({ name, alt, className = "", still }: Props & { still?: string }) {
   return (
     <div
       data-phone-mockup
@@ -64,7 +64,11 @@ export function PhoneVideo({ name, alt, className = "" }: Props) {
           <span className="h-[4px] w-[4px] rounded-full bg-[#284361] ring-1 ring-slate-700" />
         </div>
         <div className="overflow-hidden rounded-[1.1rem] bg-[#f1f3f5] sm:rounded-[1.6rem]" style={{ aspectRatio: "620 / 1342" }}>
-          <DemoVideo name={name} alt={alt} className="block h-full w-full object-contain" />
+          {still ? (
+            <img src={still} alt={alt} width={374} height={810} className="block h-full w-full object-cover" loading="lazy" decoding="async" />
+          ) : (
+            <DemoVideo name={name} alt={alt} className="block h-full w-full object-contain" />
+          )}
         </div>
       </div>
     </div>

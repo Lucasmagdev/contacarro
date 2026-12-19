@@ -57,7 +57,7 @@ const content: OfferContent = {
         ))}
       </div>
       <p className="mx-auto mt-5 max-w-3xl text-center text-sm leading-6 text-slate-400">
-        Você não precisa pagar para começar: o plano gratuito é permanente e traz o controle essencial do carro. O Pessoal acrescenta recursos e limites adicionais.
+        Você não precisa pagar para começar: o plano gratuito é permanente e traz o controle essencial do carro. O Pessoal libera mais de um carro e a exportação dos gastos em planilha.
       </p>
     </section>
   ),

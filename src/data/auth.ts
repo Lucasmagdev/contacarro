@@ -1,5 +1,6 @@
 import type { Session, User } from "@supabase/supabase-js";
 import { useSyncExternalStore } from "react";
+import { trackRegistrationOnce } from "@/lib/track";
 import { supabase } from "./supabase";
 
 export type AuthState = {
@@ -38,6 +39,11 @@ export function initializeAuth() {
   });
 
   supabase.auth.onAuthStateChange((event, session) => {
+    // Cadastro que exigiu confirmação por e-mail: conta como concluído quando a pessoa confirma e entra.
+    if (session && event === "SIGNED_IN" && pendingRegistration() === session.user.id) {
+      clearPendingRegistration();
+      trackRegistrationOnce(session.user.id);
+    }
     publish(fromSession(session, event === "PASSWORD_RECOVERY"));
   });
 }
@@ -52,6 +58,24 @@ export function useAuth(): AuthState {
     () => state,
     () => serverSnapshot,
   );
+}
+
+const PENDING_KEY = "contacarro:cadastro-pendente";
+
+function pendingRegistration() {
+  try {
+    return localStorage.getItem(PENDING_KEY);
+  } catch {
+    return null;
+  }
+}
+
+function clearPendingRegistration() {
+  try {
+    localStorage.removeItem(PENDING_KEY);
+  } catch {
+    /* sem armazenamento local */
+  }
 }
 
 const EMAIL_KEY = "contacarro:ultimo-email";
@@ -88,6 +112,14 @@ export const authActions = {
     });
     if (error) throw error;
     rememberEmail(email);
+    if (data.session && data.user) trackRegistrationOnce(data.user.id);
+    else if (data.user) {
+      try {
+        localStorage.setItem(PENDING_KEY, data.user.id);
+      } catch {
+        /* sem armazenamento local */
+      }
+    }
     return { needsEmailConfirmation: !data.session };
   },
 

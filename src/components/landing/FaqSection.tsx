@@ -4,7 +4,7 @@ import { Reveal } from "./Reveal";
 const FAQ = [
   {
     q: "O ContaCarro é grátis?",
-    a: "Sim. O plano gratuito é permanente e traz as funções essenciais. Os planos pagos liberam recursos e limites adicionais, sem tirar o acesso básico de ninguém.",
+    a: "Sim. O plano gratuito é permanente e traz as funções essenciais. Os planos pagos liberam mais de um carro e a exportação dos gastos em planilha, sem tirar o acesso básico de ninguém.",
   },
   {
     q: "Funciona no celular?",
@@ -16,7 +16,7 @@ const FAQ = [
   },
   {
     q: "Posso cadastrar mais de um carro?",
-    a: "Sim. Você cadastra seus carros e alterna entre eles. Os gastos, lembretes e relatórios de cada um ficam separados.",
+    a: "O plano gratuito inclui 1 carro. Nos planos pagos você cadastra mais de um e alterna entre eles, com gastos, lembretes e relatórios separados.",
   },
   {
     q: "Meus dados ficam seguros?",

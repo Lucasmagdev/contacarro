@@ -1,8 +1,9 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { Link, createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { NoVehicle } from "@/components/NoVehicle";
 import { useDashboard } from "@/data/selectors";
+import { useIsPaid } from "@/data/store";
 import type { Expense, ExpenseCategory } from "@/data/types";
 import { CATEGORIES, CATEGORY_ORDER } from "@/lib/categories";
 import { addDays, daysBetween, parseISODate, toISODate, today } from "@/lib/dates";
@@ -33,6 +34,7 @@ function ReportsPage() {
   const dashboard = useDashboard();
   const [tab, setTab] = useState<ReportTab>("all");
   const [period, setPeriod] = useState<Period>("30");
+  const isPaid = useIsPaid();
 
   const report = useMemo(() => {
     if (!dashboard) return null;
@@ -40,7 +42,7 @@ function ReportsPage() {
     const from = period === "all" ? null : toISODate(addDays(end, -Number(period) + 1));
     const inPeriod = dashboard.expenses.filter((expense) => !from || expense.date >= from);
     const list = tab === "fuel" ? inPeriod.filter((expense) => expense.category === "fuel") : tab === "expenses" ? inPeriod.filter((expense) => expense.category !== "fuel") : inPeriod;
-    return buildReport(list, inPeriod, period, dashboard.kmPerLiter);
+    return { ...buildReport(list, inPeriod, period, dashboard.kmPerLiter), list };
   }, [dashboard, period, tab]);
 
   if (!dashboard || !report) {
@@ -83,6 +85,25 @@ function ReportsPage() {
             {item.label}
           </button>
         ))}
+      </div>
+
+      <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+        {isPaid ? (
+          <button
+            type="button"
+            disabled={!report.list.length}
+            onClick={() => downloadCsv(report.list, dashboard.vehicle.nickname)}
+            className="rounded-lg bg-surface px-3.5 py-2 text-sm font-medium text-accent-ink ring-1 ring-line hover:bg-surface-2 disabled:opacity-50"
+          >
+            Exportar CSV
+          </button>
+        ) : (
+          <>
+            <span className="rounded-lg bg-surface px-3.5 py-2 text-sm font-medium text-muted ring-1 ring-line" aria-disabled="true">Exportar CSV</span>
+            <span className="text-xs text-muted">Disponível no plano Pessoal.</span>
+            <Link to="/app/planos" className="text-xs font-bold text-accent-ink">Ver planos</Link>
+          </>
+        )}
       </div>
 
       <div className="mt-5 grid grid-cols-2 border-y border-line bg-surface sm:rounded-xl sm:border lg:grid-cols-4">
@@ -165,4 +186,27 @@ function buildReport(list: Expense[], allInPeriod: Expense[], period: Period, co
   })).filter((item) => item.total > 0);
 
   return { metrics, months, maxMonth: Math.max(...months.map((month) => month.total), 1), categories };
+}
+
+/** Texto seguro para planilha: aspas escapadas e sem fórmula escondida no começo do campo. */
+function csvCell(value: string | number | undefined) {
+  const text = value === undefined ? "" : String(value);
+  const safe = /^[=+\-@\t\r]/.test(text) ? `'${text}` : text;
+  return `"${safe.replace(/"/g, '""')}"`;
+}
+
+function downloadCsv(list: Expense[], vehicleName: string) {
+  const num = (value: number | undefined) => (value === undefined ? undefined : String(value).replace(".", ","));
+  const header = ["Data", "Categoria", "Descrição", "Valor (R$)", "Litros", "Km no painel"];
+  const rows = list.map((e) => [e.date, CATEGORIES[e.category].label, e.title, num(e.amount), num(e.liters), e.odometerKm]);
+  const csv = [header, ...rows].map((row) => row.map(csvCell).join(";")).join("\r\n");
+  const blob = new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `contacarro-${vehicleName.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "gastos"}.csv`;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
 }

@@ -43,3 +43,24 @@ export function yearlySavingPercent(tier: PlanTier): number {
   const full = tier.monthly.price * 12;
   return Math.round((1 - tier.yearly.price / full) * 100);
 }
+
+/** O que os planos pagos liberam além do gratuito. Fonte única: as páginas de vendas e a tela Planos leem daqui. */
+export const PAID_BENEFITS = [
+  "Mais de um carro na mesma conta (o gratuito tem 1)",
+  "Exportar os gastos em planilha (CSV)",
+] as const;
+
+/** Plano pago ativo (inclui pagamento pendente: o acesso só cai quando a assinatura é cancelada). */
+export function isPaidPlan(plan: string, status: string): boolean {
+  return plan !== "free" && status !== "canceled" && PLAN_TIERS.some((tier) => tier.code === plan);
+}
+
+/** Carros incluídos no plano gratuito. */
+export const FREE_VEHICLE_LIMIT = 1;
+
+/** Plano Pessoal: base das ofertas em páginas de venda e no cadastro. */
+export function personalOffer() {
+  const tier = PLAN_TIERS.find((item) => item.code === "personal");
+  if (!tier) throw new Error("Plano Pessoal não encontrado");
+  return { monthly: tier.monthly.price, yearly: tier.yearly.price, yearlyPerMonth: tier.yearly.price / 12 };
+}

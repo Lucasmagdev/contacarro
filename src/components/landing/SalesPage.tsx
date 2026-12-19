@@ -7,7 +7,7 @@ import { CTA_CLASS, DepoCarousel, SignupLink } from "./AdLanding";
 import { FaqSection } from "./FaqSection";
 import { LandingFooter } from "./FinalCta";
 import { Reveal } from "./Reveal";
-import { PLAN_TIERS, yearlySavingPercent } from "@/data/plans";
+import { PAID_BENEFITS, PLAN_TIERS, yearlySavingPercent } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
 
 const H2 = "mx-auto max-w-3xl text-center text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl";
@@ -271,7 +271,7 @@ export function SalesPage() {
                   <span className="text-sm text-slate-400">para sempre</span>
                 </p>
                 <ul className="mt-5 grid flex-1 content-start gap-2.5 text-sm text-slate-200">
-                  {["Gastos, abastecimentos e manutenções", "Documentos, multas e lembretes", "Custo por quilômetro e relatórios", "Seus carros sincronizados na conta"].map((f) => (
+                  {["Gastos, abastecimentos e manutenções", "Documentos, multas e lembretes", "Custo por quilômetro e relatórios", "1 carro na conta, sincronizado"].map((f) => (
                     <li key={f} className="flex items-start gap-2.5">
                       <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}
                     </li>
@@ -289,9 +289,15 @@ export function SalesPage() {
                   <p className="mt-1 text-sm text-slate-300">
                     ou {formatMoney(personal.yearly.price)} por ano, uma economia de {yearlySavingPercent(personal)}%
                   </p>
-                  <p className="mt-5 flex-1 text-sm leading-6 text-slate-200">
-                    Para quem quer ir além do básico, com recursos e limites adicionais. Assine quando quiser, dentro do app.
-                  </p>
+                  <p className="mt-5 text-sm font-bold text-slate-100">Tudo do gratuito, e mais:</p>
+                  <ul className="mt-2 grid flex-1 content-start gap-2.5 text-sm text-slate-200">
+                    {PAID_BENEFITS.map((f) => (
+                      <li key={f} className="flex items-start gap-2.5">
+                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-3 text-sm text-slate-300">Assine quando quiser, dentro do app.</p>
                   <p className="mt-4 text-xs leading-5 text-slate-400">Cobrança pelo Mercado Pago. Cancelou? Você volta ao plano gratuito sem perder seus dados.</p>
                 </div>
               )}
