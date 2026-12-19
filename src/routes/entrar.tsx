@@ -3,6 +3,7 @@ import { ArrowLeft, CheckCircle2, Mail } from "@/lib/icons";
 import { useEffect, useState, type FormEvent } from "react";
 import { BrandLogo } from "@/components/BrandLogo";
 import { authActions, recallEmail, useAuth } from "@/data/auth";
+import { BenefitText } from "@/components/BenefitText";
 import { PAID_BENEFITS, personalOffer } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
 
@@ -110,7 +111,7 @@ function AuthPage() {
               </p>
               <ul className="mt-2 grid gap-1 text-xs text-slate-300">
                 {PAID_BENEFITS.map((benefit) => (
-                  <li key={benefit} className="flex items-start gap-1.5"><CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#34d399]" /> {benefit}</li>
+                  <li key={benefit} className="flex items-start gap-1.5"><CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#34d399]" /> <BenefitText text={benefit} /></li>
                 ))}
               </ul>
             </div>

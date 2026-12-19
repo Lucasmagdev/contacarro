@@ -4,7 +4,7 @@ import { Reveal } from "./Reveal";
 const FAQ = [
   {
     q: "O ContaCarro é grátis?",
-    a: "Sim. O plano gratuito é permanente e traz as funções essenciais. Os planos pagos liberam mais de um carro e a exportação dos gastos em planilha, sem tirar o acesso básico de ninguém.",
+    a: "Sim. O plano gratuito é permanente e traz as funções essenciais. Os planos pagos liberam mais de um carro e a exportação dos gastos em planilha. Em breve também: foto do comprovante, lembretes por WhatsApp e e-mail, relatório em PDF e histórico ilimitado (no grátis, últimos 12 meses). Nada disso tira o acesso básico de ninguém.",
   },
   {
     q: "Funciona no celular?",

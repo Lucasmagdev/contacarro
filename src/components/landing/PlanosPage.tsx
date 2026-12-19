@@ -8,6 +8,7 @@ import { Tour } from "./SalesPage";
 import { FaqSection } from "./FaqSection";
 import { LandingFooter } from "./FinalCta";
 import { Reveal } from "./Reveal";
+import { BenefitText } from "@/components/BenefitText";
 import { PAID_BENEFITS, PLAN_TIERS, yearlySavingPercent, type Billing, type PlanTier } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
 
@@ -117,7 +118,7 @@ function PaidCard({ tier, billing, highlight }: { tier: PlanTier; billing: Billi
       <ul className="mt-4 grid gap-2 text-sm text-slate-200">
         <li className="flex items-start gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> Tudo do plano gratuito</li>
         {PAID_BENEFITS.map((f) => (
-          <li key={f} className="flex items-start gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}</li>
+          <li key={f} className="flex items-start gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> <BenefitText text={f} /></li>
         ))}
       </ul>
       <Link to="/entrar" search={{ modo: "cadastro" }} data-cta="signup" className={`${BTN} mt-6 ${highlight ? "bg-accent text-white hover:brightness-110" : "bg-white/10 ring-1 ring-white/20 hover:bg-white/15"}`}>
@@ -223,7 +224,7 @@ export function PlanosPage() {
                 </p>
                 <ul className="mt-5 grid flex-1 content-start gap-2.5 text-sm text-slate-200">
                   {FREE_FEATURES.map((f) => (
-                    <li key={f} className="flex items-start gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}</li>
+                    <li key={f} className="flex items-start gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> <BenefitText text={f} /></li>
                   ))}
                 </ul>
                 <Link to="/entrar" search={{ modo: "cadastro" }} data-cta="signup" className={`${BTN} mt-6 bg-accent text-white hover:brightness-110`}>

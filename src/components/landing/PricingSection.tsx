@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check } from "@/lib/icons";
 import { useState } from "react";
+import { BenefitText } from "@/components/BenefitText";
 import { PAID_BENEFITS, PLAN_TIERS, yearlySavingPercent, type Billing, type PlanTier } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
 import { Reveal } from "./Reveal";
@@ -115,7 +116,7 @@ function PaidCard({ tier, billing, blurb }: { tier: PlanTier; billing: Billing; 
         </li>
         {PAID_BENEFITS.map((f) => (
           <li key={f} className="flex items-start gap-2.5">
-            <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}
+            <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> <BenefitText text={f} />
           </li>
         ))}
       </ul>

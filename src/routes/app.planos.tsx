@@ -3,6 +3,7 @@ import { Check, ExternalLink, RefreshCw } from "@/lib/icons";
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { useAuth } from "@/data/auth";
+import { BenefitText } from "@/components/BenefitText";
 import { PAID_BENEFITS, PLAN_TIERS, planName, yearlySavingPercent, type Billing } from "@/data/plans";
 import { actions, usePlanStatus } from "@/data/store";
 import { formatMoney } from "@/lib/format";
@@ -68,7 +69,7 @@ function PlansPage() {
           <ul className="mt-3 grid gap-2 text-sm">
             {PAID_BENEFITS.map((benefit) => (
               <li key={benefit} className="flex items-start gap-2.5">
-                <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-ink" /> {benefit}
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-ink" /> <BenefitText text={benefit} />
               </li>
             ))}
           </ul>

@@ -7,6 +7,7 @@ import { CTA_CLASS, DepoCarousel, SignupLink } from "./AdLanding";
 import { FaqSection } from "./FaqSection";
 import { LandingFooter } from "./FinalCta";
 import { Reveal } from "./Reveal";
+import { BenefitText } from "@/components/BenefitText";
 import { PAID_BENEFITS, PLAN_TIERS, yearlySavingPercent } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
 import { trackMeta } from "@/lib/track";
@@ -88,7 +89,7 @@ function PriceBlock() {
           <ul className="mt-5 grid flex-1 content-start gap-2.5 text-sm text-slate-200">
             {["Gastos, abastecimentos e manutenções", "Documentos, multas e lembretes", "Custo por quilômetro e relatórios", "1 carro na conta, sincronizado"].map((f) => (
               <li key={f} className="flex items-start gap-2.5">
-                <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> <BenefitText text={f} />
               </li>
             ))}
           </ul>
@@ -107,7 +108,7 @@ function PriceBlock() {
           <ul className="mt-2 grid flex-1 content-start gap-2.5 text-sm text-slate-200">
             {PAID_BENEFITS.map((f) => (
               <li key={f} className="flex items-start gap-2.5">
-                <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> <BenefitText text={f} />
               </li>
             ))}
           </ul>
