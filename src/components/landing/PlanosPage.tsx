@@ -8,14 +8,14 @@ import { Tour } from "./SalesPage";
 import { FaqSection } from "./FaqSection";
 import { LandingFooter } from "./FinalCta";
 import { Reveal } from "./Reveal";
-import { PLAN_TIERS, yearlySavingPercent, type Billing, type PlanTier } from "@/data/plans";
+import { PAID_BENEFITS, PLAN_TIERS, yearlySavingPercent, type Billing, type PlanTier } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
 
 const H2 = "mx-auto max-w-3xl text-center text-3xl leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl";
 const EYEBROW = "text-center text-sm font-bold tracking-wide text-[#8eb0ff] uppercase";
 const BTN = "inline-flex w-full items-center justify-center gap-2 rounded-2xl px-5 py-3.5 text-sm font-bold transition";
 
-const FREE_FEATURES = ["Gastos, abastecimentos e manutenções", "Documentos, multas e lembretes", "Custo por quilômetro e relatórios", "Seus carros sincronizados na conta"];
+const FREE_FEATURES = ["Gastos, abastecimentos e manutenções", "Documentos, multas e lembretes", "Custo por quilômetro e relatórios", "1 carro na conta, sincronizado"];
 
 const BLURB: Record<string, string> = {
   personal: "Para o motorista que quer ir além do básico.",
@@ -29,8 +29,9 @@ const ROWS: [string, boolean[]][] = [
   ["Gastos, abastecimentos e manutenções", [true, true, true, true, true]],
   ["Documentos, multas e lembretes", [true, true, true, true, true]],
   ["Custo por quilômetro e relatórios", [true, true, true, true, true]],
-  ["Carros sincronizados na sua conta", [true, true, true, true, true]],
-  ["Recursos e limites adicionais", [false, true, true, true, true]],
+  ["1 carro na conta, sincronizado", [true, true, true, true, true]],
+  ["Mais de um carro na mesma conta", [false, true, true, true, true]],
+  ["Exportar os gastos em planilha (CSV)", [false, true, true, true, true]],
 ];
 const HEAD = ["Gratuito", "Pessoal", "Essencial", "Plus", "Pro"];
 
@@ -115,7 +116,9 @@ function PaidCard({ tier, billing, highlight }: { tier: PlanTier; billing: Billi
       <p className="mt-3 flex-1 text-sm leading-6 text-slate-300">{BLURB[tier.code]}</p>
       <ul className="mt-4 grid gap-2 text-sm text-slate-200">
         <li className="flex items-start gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> Tudo do plano gratuito</li>
-        <li className="flex items-start gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> Recursos e limites adicionais</li>
+        {PAID_BENEFITS.map((f) => (
+          <li key={f} className="flex items-start gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}</li>
+        ))}
       </ul>
       <Link to="/entrar" search={{ modo: "cadastro" }} data-cta="signup" className={`${BTN} mt-6 ${highlight ? "bg-accent text-white hover:brightness-110" : "bg-white/10 ring-1 ring-white/20 hover:bg-white/15"}`}>
         Criar conta e assinar <ArrowRight className="h-4 w-4" />
@@ -310,7 +313,7 @@ export function PlanosPage() {
             <div className="mt-10 grid gap-4 md:grid-cols-3">
               {[
                 ["“Vou esquecer de lançar.”", "Lançar leva segundos, direto do celular. Os lembretes por data ou quilometragem avisam você do que importa."],
-                ["“Será que vale pagar?”", "Não precisa decidir agora. Use o gratuito, que não vence, e assine só se sentir falta de recursos ou limites."],
+                ["“Será que vale pagar?”", "Não precisa decidir agora. Use o gratuito, que não vence, e assine só se precisar de mais de um carro ou da exportação em planilha."],
                 ["“E se eu não gostar?”", "Você cancela quando quiser e volta ao plano gratuito, com tudo o que já cadastrou."],
               ].map(([q, a]) => (
                 <Reveal key={q}>

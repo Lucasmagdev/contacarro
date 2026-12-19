@@ -1,5 +1,7 @@
 import { useSyncExternalStore } from "react";
 import { buildEmptyState } from "./mock";
+import { trackMetaOnce } from "@/lib/track";
+import { FREE_VEHICLE_LIMIT, PLAN_TIERS, isPaidPlan } from "./plans";
 import { supabase } from "./supabase";
 import type { AppState, Expense, ExpenseCategory, Reminder, ReminderKind, Vehicle } from "./types";
 
@@ -39,6 +41,12 @@ export function usePlanStatus(): PlanStatus {
 async function loadPlanStatus(currentTenantId: string): Promise<PlanStatus> {
   const { data, error } = await supabase.from("tenants").select("plan, subscription_status").eq("id", currentTenantId).maybeSingle();
   return error || !data ? freePlan : { plan: data.plan, status: data.subscription_status };
+}
+
+/** Verdadeiro quando o plano pago está ativo. Enquanto carrega, vale o gratuito. */
+export function useIsPaid(): boolean {
+  const { plan, status } = usePlanStatus();
+  return isPaidPlan(plan, status);
 }
 
 export function useStoreStatus(): StoreStatus {
@@ -224,8 +232,32 @@ export const actions = {
     }
   },
 
+  /**
+   * Purchase do Meta Pixel quando o plano pago aparece ativo (retorno do Mercado Pago / "Já assinei").
+   * Uma vez por assinatura, e só para assinaturas criadas nos últimos 3 dias: quem já pagava antes não conta de novo.
+   */
+  async trackPurchaseIfNew() {
+    const currentTenantId = tenantId;
+    if (!currentTenantId || !isPaidPlan(planStatus.plan, planStatus.status)) return;
+    const { data, error } = await supabase.from("billing_subscriptions")
+      .select("external_subscription_id, plan_code, created_at").eq("tenant_id", currentTenantId)
+      .neq("status", "canceled").order("created_at", { ascending: false }).limit(1).maybeSingle();
+    if (error || !data) return;
+    if (Date.now() - new Date(data.created_at).getTime() > 3 * 24 * 60 * 60 * 1000) return;
+    const [base, period] = data.plan_code.split("_");
+    const tier = PLAN_TIERS.find((item) => item.code === base);
+    const offer = tier ? (period === "yearly" ? tier.yearly : tier.monthly) : null;
+    if (!tier || !offer) return;
+    trackMetaOnce(`compra:${data.external_subscription_id}`, [
+      { event: "Purchase", params: { value: offer.price, currency: "BRL", content_name: data.plan_code } },
+    ]);
+  },
+
   async addVehicle(input: VehicleInput) {
     const currentTenantId = requireTenant();
+    if (state.vehicles.length >= FREE_VEHICLE_LIMIT && !isPaidPlan(planStatus.plan, planStatus.status)) {
+      throw new Error("Mais de um carro está disponível no plano Pessoal.");
+    }
     const session = connectionSequence;
     const { data, error } = await supabase.rpc("create_vehicle", {
       ...vehicleRpcArgs(currentTenantId, input), p_manual_odometer_km: input.manualOdometerKm,

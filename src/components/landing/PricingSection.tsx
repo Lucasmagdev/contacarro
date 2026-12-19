@@ -1,11 +1,11 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check } from "@/lib/icons";
 import { useState } from "react";
-import { PLAN_TIERS, yearlySavingPercent, type Billing, type PlanTier } from "@/data/plans";
+import { PAID_BENEFITS, PLAN_TIERS, yearlySavingPercent, type Billing, type PlanTier } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
 import { Reveal } from "./Reveal";
 
-const FREE_FEATURES = ["Gastos, abastecimentos e manutenções", "Documentos, multas e lembretes", "Custo por quilômetro e relatórios", "Seus carros sincronizados na conta"];
+const FREE_FEATURES = ["Gastos, abastecimentos e manutenções", "Documentos, multas e lembretes", "Custo por quilômetro e relatórios", "1 carro na conta, sincronizado"];
 
 const rail = "-mx-4 mt-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3 [scrollbar-width:none] md:mx-0 md:grid md:snap-none md:gap-4 md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden";
 const slide = "w-[82%] max-w-[21rem] shrink-0 snap-center md:w-auto md:max-w-none";
@@ -24,7 +24,7 @@ export function PricingSection() {
           Comece de graça. <span className="text-[#8eb0ff]">Evolua</span> quando precisar.
         </h2>
         <p className="mt-3 max-w-xl text-base leading-7 text-slate-300">
-          O plano gratuito é permanente. Os planos pagos liberam recursos e limites adicionais.
+          O plano gratuito é permanente. Os planos pagos liberam mais de um carro e a exportação dos gastos em planilha.
         </p>
 
         <div className="mt-6 inline-grid grid-cols-2 gap-1 rounded-full bg-white/[0.07] p-1" role="radiogroup" aria-label="Periodicidade">
@@ -113,9 +113,11 @@ function PaidCard({ tier, billing, blurb }: { tier: PlanTier; billing: Billing; 
         <li className="flex items-start gap-2.5">
           <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> Tudo do plano gratuito
         </li>
-        <li className="flex items-start gap-2.5">
-          <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> Recursos e limites adicionais
-        </li>
+        {PAID_BENEFITS.map((f) => (
+          <li key={f} className="flex items-start gap-2.5">
+            <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}
+          </li>
+        ))}
       </ul>
       <Link to="/entrar" search={{ modo: "cadastro" }} className={`${cta} mt-6 bg-white/10 ring-1 ring-white/20 hover:bg-white/15`}>
         Começar grátis e assinar <ArrowRight className="h-4 w-4" />

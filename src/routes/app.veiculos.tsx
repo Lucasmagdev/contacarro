@@ -1,8 +1,9 @@
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
 import { Check, ChevronRight, Pencil, Plus } from "@/lib/icons";
 import { useEffect, useState, type FormEvent } from "react";
 import { PageHeader } from "@/components/AppShell";
-import { actions, useAppState, type VehicleInput } from "@/data/store";
+import { FREE_VEHICLE_LIMIT } from "@/data/plans";
+import { actions, useAppState, useIsPaid, type VehicleInput } from "@/data/store";
 import type { Vehicle } from "@/data/types";
 import { formatKm } from "@/lib/format";
 import { showToast } from "@/lib/toast";
@@ -25,13 +26,17 @@ function VehiclesPage() {
   const search = Route.useSearch();
   const navigate = useNavigate({ from: "/app/veiculos" });
   const editing = search.editar ? state.vehicles.find((vehicle) => vehicle.id === search.editar) : undefined;
-  const showForm = search.novo || Boolean(editing) || state.vehicles.length === 0;
+  const isPaid = useIsPaid();
+  // Quem já tem mais carros que o limite grátis mantém todos; só o cadastro de um novo fica travado.
+  const locked = !isPaid && state.vehicles.length >= FREE_VEHICLE_LIMIT;
+  const showLock = Boolean(search.novo) && !editing && locked;
+  const showForm = !showLock && (search.novo || Boolean(editing) || state.vehicles.length === 0);
   const closeForm = () => navigate({ search: {} });
 
   return (
     <>
       <PageHeader title="Meus carros" description="Cada gasto fica ligado ao carro selecionado">
-        {!showForm && (
+        {!showForm && !showLock && (
           <button
             type="button"
             onClick={() => navigate({ search: { novo: true } })}
@@ -42,7 +47,17 @@ function VehiclesPage() {
         )}
       </PageHeader>
 
-      {showForm ? (
+      {showLock ? (
+        <section className={`${panel} grid gap-3`} aria-labelledby="lock-title">
+          <p className="w-fit rounded-full bg-accent/10 px-3 py-1 text-xs font-bold text-accent-ink">Disponível no plano Pessoal</p>
+          <h2 id="lock-title" className="text-lg font-bold">Mais de um carro é do plano Pessoal</h2>
+          <p className="text-sm leading-6 text-muted">O plano gratuito inclui {FREE_VEHICLE_LIMIT} carro. Seus dados continuam todos aqui; assine para cadastrar outro.</p>
+          <div className="flex flex-wrap gap-2">
+            <Link to="/app/planos" className="rounded-xl bg-accent px-4 py-2.5 text-sm font-bold text-white hover:brightness-110">Ver planos</Link>
+            <button type="button" onClick={closeForm} className="rounded-xl px-4 py-2.5 text-sm font-semibold text-muted ring-1 ring-line hover:bg-surface-2">Voltar</button>
+          </div>
+        </section>
+      ) : showForm ? (
         <VehicleForm key={editing?.id ?? "new"} vehicle={editing} canCancel={state.vehicles.length > 0} onCancel={closeForm} onSaved={closeForm} />
       ) : (
         <div className="grid gap-3">

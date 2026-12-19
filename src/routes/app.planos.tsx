@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Check, ExternalLink, RefreshCw } from "@/lib/icons";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { useAuth } from "@/data/auth";
-import { PLAN_TIERS, planName, yearlySavingPercent, type Billing } from "@/data/plans";
+import { PAID_BENEFITS, PLAN_TIERS, planName, yearlySavingPercent, type Billing } from "@/data/plans";
 import { actions, usePlanStatus } from "@/data/store";
 import { formatMoney } from "@/lib/format";
 import { showToast } from "@/lib/toast";
@@ -21,10 +21,16 @@ function PlansPage() {
   const [billing, setBilling] = useState<Billing>("monthly");
   const [refreshing, setRefreshing] = useState(false);
 
+  // Voltou do Mercado Pago com o plano já ativo: conta a compra (uma vez por assinatura).
+  useEffect(() => {
+    void actions.trackPurchaseIfNew().catch(() => undefined);
+  }, [current.plan, current.status]);
+
   const refresh = async () => {
     setRefreshing(true);
     try {
       await actions.reload();
+      await actions.trackPurchaseIfNew().catch(() => undefined);
       showToast("Plano atualizado.");
     } catch {
       showToast("Não foi possível atualizar agora.");
@@ -55,6 +61,18 @@ function PlansPage() {
             <RefreshCw className={`h-4 w-4 ${refreshing ? "animate-spin" : ""}`} />
             Já assinei, atualizar
           </button>
+        </section>
+
+        <section className={panel} aria-labelledby="benefits-title">
+          <h2 id="benefits-title" className="text-sm font-bold text-muted">O que os planos pagos liberam</h2>
+          <ul className="mt-3 grid gap-2 text-sm">
+            {PAID_BENEFITS.map((benefit) => (
+              <li key={benefit} className="flex items-start gap-2.5">
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-ink" /> {benefit}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-xs text-muted">O plano gratuito continua com gastos, lembretes, relatórios e custo por quilômetro de 1 carro. Quem já tem dados nunca perde o que cadastrou.</p>
         </section>
 
         <div className="grid grid-cols-2 gap-2" role="radiogroup" aria-label="Periodicidade">

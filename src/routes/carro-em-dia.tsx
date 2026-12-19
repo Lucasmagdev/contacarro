@@ -25,7 +25,8 @@ const content: OfferContent = {
   primaryLabel: "Quero meu carro em dia, grátis",
   chips: ["Grátis para sempre", "Leva 1 minuto para começar", "Direto no celular, sem baixar nada"],
   heroVideo: "t05",
-  heroAlt: "Gravação do app: tela de lembretes por quilometragem ou data, com os atrasados em destaque.",
+  heroStill: "/demo/lembretes-tela.webp",
+  heroAlt: "Tela de lembretes do app: troca de óleo e revisão por quilometragem, IPVA e licenciamento por data, com os atrasados em destaque.",
   strip: [
     { icon: Wrench, title: "Óleo e revisão", text: "avisos por quilometragem" },
     { icon: FileText, title: "IPVA e licenciamento", text: "avisos por data" },
@@ -50,7 +51,7 @@ const content: OfferContent = {
       <div className="mt-10 grid items-center gap-8 md:grid-cols-2">
         <div className="relative mx-auto w-52 sm:w-64">
           <div className="pointer-events-none absolute inset-0 m-auto h-60 w-60 rounded-full bg-accent/40 blur-[90px]" aria-hidden="true" />
-          <PhoneVideo name="t05" alt="Gravação do app: tela de lembretes por quilometragem ou data, com os atrasados em destaque." className="relative" />
+          <PhoneVideo name="t05" still="/demo/lembretes-tela.webp" alt="Tela de lembretes do app: troca de óleo e revisão por quilometragem, IPVA e licenciamento por data, com os atrasados em destaque." className="relative" />
         </div>
         <div>
           <ul className="grid gap-3">

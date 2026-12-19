@@ -7,7 +7,7 @@ import { CTA_CLASS, DepoCarousel, SignupLink } from "./AdLanding";
 import { FaqSection } from "./FaqSection";
 import { LandingFooter } from "./FinalCta";
 import { Reveal } from "./Reveal";
-import { PLAN_TIERS, yearlySavingPercent } from "@/data/plans";
+import { PAID_BENEFITS, PLAN_TIERS, yearlySavingPercent } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
 import { trackMeta } from "@/lib/track";
 
@@ -36,6 +36,8 @@ export type OfferContent = {
   sub: string;
   chips: string[];
   heroVideo: string;
+  /** Imagem vertical no lugar do vídeo no celular do topo (opcional). */
+  heroStill?: string;
   heroAlt: string;
   /** Linha logo abaixo dos botões do topo (ex.: o aviso do plano anual). */
   heroNote?: ReactNode;
@@ -84,7 +86,7 @@ function PriceBlock() {
             <span className="text-sm text-slate-400">para sempre</span>
           </p>
           <ul className="mt-5 grid flex-1 content-start gap-2.5 text-sm text-slate-200">
-            {["Gastos, abastecimentos e manutenções", "Documentos, multas e lembretes", "Custo por quilômetro e relatórios", "Seus carros sincronizados na conta"].map((f) => (
+            {["Gastos, abastecimentos e manutenções", "Documentos, multas e lembretes", "Custo por quilômetro e relatórios", "1 carro na conta, sincronizado"].map((f) => (
               <li key={f} className="flex items-start gap-2.5">
                 <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}
               </li>
@@ -101,7 +103,14 @@ function PriceBlock() {
           <p className="mt-1 text-sm text-slate-300">
             Equivale a {YEARLY_PER_MONTH} por mês. No plano mensal é {MONTHLY_PRICE}{saving > 0 ? `, então o anual economiza ${saving}%` : ""}.
           </p>
-          <p className="mt-4 flex-1 text-sm leading-6 text-slate-200">Para quem quer ir além do básico, com recursos e limites adicionais.</p>
+          <p className="mt-4 text-sm font-bold text-slate-100">Tudo do gratuito, e mais:</p>
+          <ul className="mt-2 grid flex-1 content-start gap-2.5 text-sm text-slate-200">
+            {PAID_BENEFITS.map((f) => (
+              <li key={f} className="flex items-start gap-2.5">
+                <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#34d399]" /> {f}
+              </li>
+            ))}
+          </ul>
           <p className="mt-4 text-xs leading-5 text-slate-400">
             Cobrança pelo Mercado Pago. Ao assinar, use o mesmo e-mail da sua conta para o plano ser liberado. Cancelou? Você volta ao plano gratuito sem perder seus dados.
           </p>
@@ -134,8 +143,8 @@ export function OfferPage({ content }: { content: OfferContent }) {
     const onClick = (event: MouseEvent) => {
       const target = event.target as Element | null;
       const cta = target?.closest?.("[data-cta]")?.getAttribute("data-cta");
-      if (cta === "signup") trackMeta("Lead", { content_name: content.slug });
-      else if (cta === "annual") trackMeta("InitiateCheckout", { content_name: content.slug, value: PERSONAL.yearly.price, currency: "BRL" });
+      // O Lead só dispara depois do cadastro concluído (src/data/auth.ts); aqui só o clique de assinar.
+      if (cta === "annual") trackMeta("InitiateCheckout", { content_name: content.slug, value: PERSONAL.yearly.price, currency: "BRL" });
     };
     document.addEventListener("click", onClick);
     return () => document.removeEventListener("click", onClick);
@@ -180,7 +189,7 @@ export function OfferPage({ content }: { content: OfferContent }) {
             <div className="relative">
               <div className="pointer-events-none absolute inset-0 m-auto h-72 w-72 rounded-full bg-accent/40 blur-[100px]" aria-hidden="true" />
               <div className="relative mx-auto w-56 sm:w-64">
-                <PhoneVideo name={content.heroVideo} alt={content.heroAlt} />
+                <PhoneVideo name={content.heroVideo} {...(content.heroStill ? { still: content.heroStill } : {})} alt={content.heroAlt} />
               </div>
             </div>
           </section>
