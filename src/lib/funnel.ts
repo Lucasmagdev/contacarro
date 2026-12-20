@@ -1,32 +1,12 @@
 /**
  * Medição das páginas de venda (/controle-gastos, /4-reais, /carro-em-dia).
- * Nada é carregado nem enviado ao Meta antes do aceite. Eventos são únicos por carregamento da página.
+ * O Pixel carrega direto nessas páginas (o snippet global do __root pula estas rotas, então há um único init). Eventos são únicos por carregamento.
  */
 const RAW_ID = String(import.meta.env["VITE_META_PIXEL_ID"] ?? "").trim();
 export const FUNNEL_PIXEL_ID = /^\d{5,20}$/.test(RAW_ID) ? RAW_ID : "";
 
-const CONSENT_KEY = "contacarro:medicao";
-export type Consent = "granted" | "denied" | null;
-
 type Fbq = ((...args: unknown[]) => void) & { loaded?: boolean; queue?: unknown[]; callMethod?: unknown };
 const getFbq = () => (typeof window === "undefined" ? undefined : (window as unknown as { fbq?: Fbq }).fbq);
-
-export function readConsent(): Consent {
-  try {
-    const value = localStorage.getItem(CONSENT_KEY);
-    return value === "granted" || value === "denied" ? value : null;
-  } catch {
-    return null;
-  }
-}
-
-function writeConsent(value: "granted" | "denied") {
-  try {
-    localStorage.setItem(CONSENT_KEY, value);
-  } catch {
-    /* sem armazenamento: vale só nesta página */
-  }
-}
 
 // ── Atribuição por criativo ───────────────────────────────────────────────
 const KNOWN_PARAMS = new Set(["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid"]);
@@ -84,7 +64,7 @@ let firedSlug = "";
 let started = false;
 
 function send(name: string, custom: boolean, extra?: Record<string, unknown>) {
-  if (readConsent() !== "granted" || fired.has(name)) return;
+  if (fired.has(name)) return;
   const fbq = getFbq();
   if (!fbq) return;
   fired.add(name);
@@ -162,28 +142,9 @@ function startTracking(slug: string, value: number): () => void {
   };
 }
 
-/** Liga a medição se já houver aceite; devolve o desligamento. Sem aceite, garante que nada seja enviado. */
+/** Carrega o Pixel (uma vez) e liga o funil. Devolve o desligamento dos listeners. */
 export function initFunnel(slug: string, value: number): () => void {
-  if (typeof window === "undefined") return () => undefined;
-  if (readConsent() !== "granted" || !FUNNEL_PIXEL_ID) {
-    getFbq()?.("consent", "revoke");
-    return () => undefined;
-  }
+  if (typeof window === "undefined" || !FUNNEL_PIXEL_ID) return () => undefined;
   injectSdk(FUNNEL_PIXEL_ID);
-  getFbq()?.("consent", "grant");
   return startTracking(slug, value);
-}
-
-/** Pausa a medição enquanto a pessoa decide (aviso reaberto): nada é enviado até a nova escolha. */
-export function pauseMeasurement() {
-  getFbq()?.("consent", "revoke");
-}
-
-export function acceptMeasurement() {
-  writeConsent("granted");
-}
-
-export function denyMeasurement() {
-  writeConsent("denied");
-  getFbq()?.("consent", "revoke");
 }
