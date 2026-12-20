@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { acceptMeasurement, denyMeasurement, initFunnel, readConsent, type Consent } from "@/lib/funnel";
+import { acceptMeasurement, denyMeasurement, initFunnel, pauseMeasurement, readConsent, type Consent } from "@/lib/funnel";
 
 /** Aviso de medição opcional das páginas de venda. Sem aceite, o Pixel não é carregado. */
 export function MeasurementConsent({ slug, value }: { slug: string; value: number }) {
@@ -14,8 +14,13 @@ export function MeasurementConsent({ slug, value }: { slug: string; value: numbe
 
   useEffect(() => {
     if (!ready) return;
+    // Com o aviso reaberto a medição fica pausada até a pessoa escolher de novo.
+    if (open) {
+      pauseMeasurement();
+      return;
+    }
     return initFunnel(slug, value);
-  }, [ready, consent, slug, value]);
+  }, [ready, consent, open, slug, value]);
 
   if (!ready) return null;
   const showBanner = consent === null || open;

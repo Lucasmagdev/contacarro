@@ -78,7 +78,9 @@ function injectSdk(id: string) {
   n("init", id);
 }
 
+// Eventos já enviados neste carregamento. Aceitar → recusar → aceitar de novo não repete nada.
 let fired = new Set<string>();
+let firedSlug = "";
 let started = false;
 
 function send(name: string, custom: boolean, extra?: Record<string, unknown>) {
@@ -99,7 +101,7 @@ const WHATSAPP = /^https?:\/\/(wa\.me|api\.whatsapp\.com|(?:www\.)?whatsapp\.com
 function startTracking(slug: string, value: number): () => void {
   if (started || typeof window === "undefined") return () => undefined;
   started = true;
-  fired = new Set();
+  if (firedSlug !== slug) { fired = new Set(); firedSlug = slug; } // outra página de venda (navegação interna) = novo carregamento
   const base = { content_name: slug, content_category: "pagina-de-vendas" };
   const cleanups: (() => void)[] = [];
 
@@ -169,6 +171,11 @@ export function initFunnel(slug: string, value: number): () => void {
   injectSdk(FUNNEL_PIXEL_ID);
   getFbq()?.("consent", "grant");
   return startTracking(slug, value);
+}
+
+/** Pausa a medição enquanto a pessoa decide (aviso reaberto): nada é enviado até a nova escolha. */
+export function pauseMeasurement() {
+  getFbq()?.("consent", "revoke");
 }
 
 export function acceptMeasurement() {

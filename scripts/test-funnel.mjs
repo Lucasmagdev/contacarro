@@ -71,12 +71,30 @@ for (const path of PAGES) {
   const raw = await s.page.evaluate(() => window.__fb.filter((c) => c[0] === "set" || c[0] === "init" || c[0] === "consent"));
   check(`${path} init com ID, autoConfig off, consent grant`, JSON.stringify(raw).includes("2240246666703705") && JSON.stringify(raw).includes("autoConfig") && JSON.stringify(raw).includes("grant"), JSON.stringify(raw));
   // Reabrir preferências e recusar: para de enviar
+  // Reabrir pausa: clique no CTA com o aviso aberto não envia; aceitar de novo não repete eventos
+  await s.page.click('[data-consent="reabrir"]');
+  const paused = (await calls(s.page)).length;
+  await s.page.locator('a[data-cta="annual"]').first().dispatchEvent("click");
+  check(`${path} aviso reaberto: não envia`, (await calls(s.page)).length === paused);
+  await s.page.click('[data-consent="recusar"]');
+  await s.page.click('[data-consent="reabrir"]');
+  await s.page.click('[data-consent="aceitar"]');
+  await s.page.locator('a[data-cta="annual"]').first().dispatchEvent("click");
+  const again = await calls(s.page);
+  check(`${path} aceitar→recusar→aceitar não repete PageView/InitiateCheckout`, count(again, "PageView") === 1 && count(again, "InitiateCheckout") === 1, JSON.stringify(names(again)));
   await s.page.click('[data-consent="reabrir"]');
   await s.page.click('[data-consent="recusar"]');
   const before = (await calls(s.page)).length;
   await s.page.locator('a[data-cta="annual"]').first().click();
   check(`${path} recusar depois: não envia mais`, (await calls(s.page)).length === before);
   check(`${path} recusar depois: consent revoke`, (await s.page.evaluate(() => window.__fb.some((c) => c[0] === "consent" && c[1] === "revoke"))));
+  await s.context.close();
+}
+
+// 3b. Caminho em maiúsculas e barra extra: o Pixel global não pode disparar antes do aceite
+for (const p of ["/4-REAIS", "/4-reais/", "/privacidade"]) {
+  const s = await open(p);
+  check(`${p} sem aceite: nada pedido ao Facebook`, s.requests.length === 0 && (await s.page.evaluate(() => typeof window.fbq)) === "undefined", s.requests.join());
   await s.context.close();
 }
 
