@@ -89,7 +89,8 @@ function send(name: string, custom: boolean, extra?: Record<string, unknown>) {
   if (!fbq) return;
   fired.add(name);
   try {
-    fbq(custom ? "trackCustom" : "track", name, { ...currentAttribution(), ...extra });
+    // Sem utm_content válido, a origem do criativo é a própria página (cada anúncio vai direto para a sua).
+    fbq(custom ? "trackCustom" : "track", name, { personagem: firedSlug, ...currentAttribution(), ...extra });
   } catch {
     /* medição nunca quebra a página */
   }

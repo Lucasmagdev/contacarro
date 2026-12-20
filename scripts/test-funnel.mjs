@@ -102,15 +102,15 @@ for (const p of ["/4-REAIS", "/4-reais/", "/privacidade"]) {
 const cases = [
   ["?utm_content=ramiro&fbclid=x", "ramiro"],
   ["?fbclid=x&utm_campaign=c1&utm_content=andressa", "andressa"],
-  ["?utm_content=a&utm_content=b", undefined],
-  ["?utm_content=ramiro&foo=1", undefined],
-  ["?utm_content=<script>", undefined],
-  ["?utm_content=" + "x".repeat(60), undefined],
+  ["?utm_content=a&utm_content=b", "4-reais"],
+  ["?utm_content=ramiro&foo=1", "4-reais"],
+  ["?utm_content=<script>", "4-reais"],
+  ["?utm_content=" + "x".repeat(60), "4-reais"], ["", "4-reais"],
 ];
 for (const [query, expected] of cases) {
   const s = await open("/4-reais" + query, { consent: "granted" });
   const list = await calls(s.page);
-  check(`atribuição ${query.slice(0, 50)} -> ${expected ?? "(sem)"}`, list.length > 0 && list[0][2]?.personagem === expected, JSON.stringify(list[0]));
+  check(`atribuição ${query.slice(0, 50)} -> ${expected ?? "caminho"}`, list.length > 0 && list[0][2]?.personagem === expected, JSON.stringify(list[0]));
   check(`atribuição ${query.slice(0, 30)} página funciona`, await s.page.locator("h1").isVisible());
   await s.context.close();
 }
