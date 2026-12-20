@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { useEffect, type ComponentType, type ReactNode } from "react";
+import { type ComponentType, type ReactNode } from "react";
 import { Check, ShieldCheck, Smartphone } from "@/lib/icons";
 import { BrandLogo } from "@/components/BrandLogo";
 import { PhoneVideo } from "./DemoVideo";
@@ -10,7 +10,7 @@ import { Reveal } from "./Reveal";
 import { BenefitText } from "@/components/BenefitText";
 import { PAID_BENEFITS, PLAN_TIERS, yearlySavingPercent } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
-import { trackMeta } from "@/lib/track";
+import { FunnelTracker } from "./FunnelTracker";
 
 const personalTier = PLAN_TIERS.find((tier) => tier.code === "personal");
 if (!personalTier) throw new Error("Plano Pessoal não encontrado em src/data/plans.ts");
@@ -139,18 +139,6 @@ function PriceBlock() {
 
 /** Estrutura única das páginas de vendas: o texto de cada página vem em `content`. */
 export function OfferPage({ content }: { content: OfferContent }) {
-  useEffect(() => {
-    trackMeta("ViewContent", { content_name: content.slug, content_category: "pagina-de-vendas" });
-    const onClick = (event: MouseEvent) => {
-      const target = event.target as Element | null;
-      const cta = target?.closest?.("[data-cta]")?.getAttribute("data-cta");
-      // O Lead só dispara depois do cadastro concluído (src/data/auth.ts); aqui só o clique de assinar.
-      if (cta === "annual") trackMeta("InitiateCheckout", { content_name: content.slug, value: PERSONAL.yearly.price, currency: "BRL" });
-    };
-    document.addEventListener("click", onClick);
-    return () => document.removeEventListener("click", onClick);
-  }, [content.slug]);
-
   return (
     <div id="topo" className="landing-root min-h-screen overflow-x-clip bg-[#101a28] text-white">
       <div className="relative mx-auto max-w-6xl px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-28 sm:px-8 sm:pb-16">
@@ -248,6 +236,7 @@ export function OfferPage({ content }: { content: OfferContent }) {
           </section>
         </main>
         <LandingFooter />
+        <FunnelTracker slug={content.slug} value={PERSONAL.yearly.price} />
       </div>
 
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-white/10 bg-[#0b1522]/90 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-xl sm:hidden">
