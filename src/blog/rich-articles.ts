@@ -2,6 +2,7 @@
 // pronto. Ficam fora do catálogo editorial porque não seguem o molde de
 // seções fixas nem a malha de links obrigatória dele.
 import photos from "./photos.json";
+import lote3 from "./lote3.json";
 
 const covers: Record<string, { src: string; alt: string; author: string; href: string }> = photos;
 
@@ -327,10 +328,14 @@ const drafts = [
   }
 ];
 
-export const richArticles = drafts.map((article) => ({
+type Cover = { src: string; alt: string; author: string; href: string };
+type Rich = { slug: string; title: string; seoTitle: string; excerpt: string; category: string; datePublished: string; dateModified: string; html: string; faq: [string, string][]; cover: Cover };
+const fromDrafts: Rich[] = drafts.map((article) => ({
   ...article,
   faq: article.faq as [string, string][],
   cover: covers[article.photo],
 }));
+// Lote 3 (2026-12): posts gerados por scripts do plano (conteudo-posts/contacarro/lote3).
+export const richArticles: Rich[] = [...fromDrafts, ...(lote3 as unknown as Rich[])];
 
-export type RichArticle = typeof richArticles[number];
+export type RichArticle = Rich;

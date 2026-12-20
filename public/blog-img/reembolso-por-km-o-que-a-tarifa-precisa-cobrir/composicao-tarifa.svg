@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">O que entra na tarifa por km?</title>
+<desc id="desc">Cenário hipotético: combustível e desgaste incluídos; pedágio comprovado separado; estacionamento aguardando definição. A classificação depende do acordo.</desc>
+<rect width="960" height="540" fill="#f1f5f9"/>
+<g font-family="Arial,sans-serif" fill="#172554"><text x="40" y="62" font-size="32" font-weight="bold">Composição antes do cálculo</text><text x="40" y="100" font-size="21">Cenário hipotético • confirme a política aplicável</text>
+<rect x="40" y="140" width="420" height="255" rx="15" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="66" y="185" font-size="26" font-weight="bold">DENTRO DA TARIFA</text><text x="66" y="242" font-size="24">Combustível</text><text x="66" y="288" font-size="24">Desgaste previsto no acordo</text><text x="66" y="357" font-size="20">Não cobrar outra vez como avulso</text>
+<rect x="490" y="140" width="430" height="115" rx="15" fill="#dcfce7" stroke="#166534" stroke-width="2"/><text x="514" y="180" font-size="24" font-weight="bold">PEDIDO SEPARADO</text><text x="514" y="222" font-size="22">Pedágio com comprovante</text>
+<rect x="490" y="280" width="430" height="115" rx="15" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="514" y="320" font-size="24" font-weight="bold">AGUARDA DEFINIÇÃO</text><text x="514" y="362" font-size="22">Estacionamento: consultar a regra</text>
+<text x="40" y="453" font-size="23">Cada gasto deve ter um único destino na ficha.</text><text x="40" y="493" font-size="19">Elaboração editorial • não representa tarifa oficial ou política de empresa.</text></g></svg>

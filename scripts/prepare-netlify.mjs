@@ -35,7 +35,7 @@ import render from './main.mjs';
 const REDIRECTS_301 = ${JSON.stringify(redirects301)};
 export const config = {
   name: 'server handler', path: '/*', nodeBundler: 'none', includedFiles: ['**'],
-  excludedPath: ['/.netlify/*', '/assets/*', '/blog-capas/*', '/brand/*', '/contato-blog.html', '/sitemap.xml', '/robots.txt'], preferStatic: true,
+  excludedPath: ['/.netlify/*', '/assets/*', '/blog-capas/*', '/blog-img/*', '/brand/*', '/contato-blog.html', '/sitemap.xml', '/robots.txt'], preferStatic: true,
 };
 export default async function handler(request) {
   const url = new URL(request.url);
@@ -56,7 +56,9 @@ const indexHtml = await pages.text();
 if (!pages.ok) throw new Error(`Índice do blog: ${pages.status}`);
 const paths = new Set(['/', '/blog/', '/controle-gastos', '/4-reais', '/carro-em-dia', '/privacidade', '/termos', ...[...indexHtml.matchAll(/href="(\/blog\/[^"?#]+\/)"/g)].map(m => m[1])]);
 // 78 guias do catálogo + 1 post no formato "blog padrão" - 8 que já redirecionam (src/blog/redirecionadas-301.ts) + índice + home + 3 páginas de vendas + 2 páginas legais.
-if (paths.size !== 78) throw new Error(`Esperadas 71 páginas + índice + home + 3 páginas de vendas; encontradas ${paths.size}`);
+const lote3 = JSON.parse(await fs.readFile(path.join(root, "src/blog/lote3.json"), "utf8"));
+const esperadas = 78 + lote3.length;
+if (paths.size !== esperadas) throw new Error(`Esperadas ${esperadas} URLs (78 base + ${lote3.length} do lote 3); encontradas ${paths.size}`);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...paths].map(p => `  <url><loc>${origin}${p}</loc></url>`).join('\n')}\n</urlset>\n`;
 await fs.writeFile(path.join(publicDir, 'sitemap.xml'), sitemap);
 // A antiga regra de SPA não pode interceptar o SSR nem transformar erros em respostas 200.
