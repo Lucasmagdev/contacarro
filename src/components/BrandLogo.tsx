@@ -11,13 +11,15 @@ type BrandLogoProps = {
  * Símbolo: cabeçalho mobile, favicons e espaços compactos com contexto suficiente.
  */
 export function BrandLogo({ className = "", onDark = false, markOnly = false }: BrandLogoProps) {
-  const symbol = "/brand/simbolo/contacarro-simbolo-novo.png";
+  const symbol = onDark
+    ? "/brand/simbolo/contacarro-simbolo-mono-branco.svg"
+    : "/brand/simbolo/contacarro-simbolo.svg";
 
-  if (markOnly) return <img className={`object-contain ${className}`} src={symbol} alt="" />;
+  if (markOnly) return <img className={`object-contain ${className}`} src={symbol} width={32} height={32} alt="" />;
 
   return (
     <span className={`inline-flex items-center gap-2 ${className}`} role="img" aria-label="ContaCarro">
-      <img className="h-full w-auto shrink-0 object-contain" src={symbol} alt="" />
+      <img className="h-full w-auto shrink-0 object-contain" src={symbol} width={32} height={32} alt="" />
       <span className={`text-xl leading-none font-bold tracking-[-0.03em] ${onDark ? "text-white" : "text-[#102f50]"}`}>ContaCarro</span>
     </span>
   );
