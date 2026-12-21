@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="t77 d77">
+  <title id="t77">Árvore de conferência de tarifa de pedágio</title>
+  <desc id="d77">Fluxo de decisão em três etapas para conferir se um pedágio ficou mais caro por reajuste vigente, mudança de categoria ou divergência na passagem.</desc>
+  <rect width="960" height="590" rx="16" fill="#f8fafc"/>
+  <rect x="28" y="24" width="904" height="66" rx="12" fill="#16324f"/>
+  <text x="480" y="53" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#ffffff">Pedágio mais caro: árvore de conferência antes de contestar</text>
+  <text x="480" y="77" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Valide vigência, categoria e registro da passagem em ordem para separar reajuste regular de erro</text>
+
+  <!-- Nó raiz -->
+  <rect x="295" y="112" width="370" height="58" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="2"/>
+  <text x="480" y="137" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">Valor cobrado acima do esperado</text>
+  <text x="480" y="157" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Separe comprovante, praça, data, hora e meio de pagamento</text>
+
+  <!-- Conexões raiz -> 3 ramos -->
+  <line x1="480" y1="170" x2="480" y2="196" stroke="#16324f" stroke-width="2"/>
+  <line x1="175" y1="196" x2="785" y2="196" stroke="#16324f" stroke-width="2"/>
+  <line x1="175" y1="196" x2="175" y2="218" stroke="#16324f" stroke-width="2"/>
+  <line x1="480" y1="196" x2="480" y2="218" stroke="#16324f" stroke-width="2"/>
+  <line x1="785" y1="196" x2="785" y2="218" stroke="#16324f" stroke-width="2"/>
+
+  <!-- Ramo 1: Vigência -->
+  <rect x="40" y="218" width="270" height="104" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="175" y="244" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">1. Data de vigência</text>
+  <text x="175" y="268" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Houve reajuste oficial na praça</text>
+  <text x="175" y="286" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">ou mudança de tarifa sazonal</text>
+  <text x="175" y="304" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">antes da data da passagem?</text>
+
+  <!-- Ramo 2: Categoria -->
+  <rect x="345" y="218" width="270" height="104" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="244" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">2. Categoria e eixos</text>
+  <text x="480" y="268" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">O recibo ou extrato registrou</text>
+  <text x="480" y="286" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">eixo extra, reboque ou classe</text>
+  <text x="480" y="304" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">diferente do seu veículo?</text>
+
+  <!-- Ramo 3: Passagem e cobrança -->
+  <rect x="650" y="218" width="270" height="104" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="785" y="244" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">3. Passagem e taxas</text>
+  <text x="785" y="268" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Há cobrança duplicada, pórtico</text>
+  <text x="785" y="286" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">sem desconto ou taxa da tag</text>
+  <text x="785" y="304" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">somada fora da tarifa base?</text>
+
+  <!-- Setas para resultados -->
+  <line x1="175" y1="322" x2="175" y2="360" stroke="#16324f" stroke-width="2"/>
+  <line x1="480" y1="322" x2="480" y2="360" stroke="#16324f" stroke-width="2"/>
+  <line x1="785" y1="322" x2="785" y2="360" stroke="#16324f" stroke-width="2"/>
+
+  <!-- Resultado 1 -->
+  <rect x="40" y="360" width="270" height="130" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="175" y="386" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Sim: tarifa atualizada</text>
+  <text x="175" y="410" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Confirme no site oficial da</text>
+  <text x="175" y="428" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">concessionária ou do regulador.</text>
+  <text x="175" y="452" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Ação: atualizar orçamento</text>
+  <text x="175" y="470" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">das próximas viagens.</text>
+
+  <!-- Resultado 2 -->
+  <rect x="345" y="360" width="270" height="130" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="386" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Divergência de categoria</text>
+  <text x="480" y="410" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Reúna CRLV, extrato da tag ou</text>
+  <text x="480" y="428" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">recibo com horário e pista.</text>
+  <text x="480" y="452" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Ação: abrir protocolo</text>
+  <text x="480" y="470" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">na operadora ou concessionária.</text>
+
+  <!-- Resultado 3 -->
+  <rect x="650" y="360" width="270" height="130" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="785" y="386" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Erro de lançamento ou taxa</text>
+  <text x="785" y="410" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Separe tarifa da rodovia da</text>
+  <text x="785" y="428" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">mensalidade/serviço da tag.</text>
+  <text x="785" y="452" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Ação: contestar com provas</text>
+  <text x="785" y="470" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">e guardar número de protocolo.</text>
+
+  <!-- Rodapé -->
+  <rect x="40" y="514" width="880" height="50" rx="10" fill="#e0e7ff"/>
+  <text x="480" y="537" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Regra prática: nunca conteste apenas pela memória de viagens antigas.</text>
+  <text x="480" y="555" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Consulte sempre a tabela vigente da concessionária ou da agência reguladora competente para a data exata da passagem.</text>
+</svg>

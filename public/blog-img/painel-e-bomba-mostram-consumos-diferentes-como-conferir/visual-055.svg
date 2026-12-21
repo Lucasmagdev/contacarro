@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t055 d055">
+  <title id="t055">Alinhamento das linhas do tempo entre painel e bomba</title>
+  <desc id="d055">Duas linhas do tempo paralelas mostrando como alinhar o início e o fim da medição na bomba (tanque cheio em 34.200 km até 34.620 km com 35,0 L) e no computador de bordo (Trip A zerado no mesmo instante), obtendo 12,00 km/L na bomba e 12,6 km/L no painel em cenário ilustrativo.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="14"/>
+  <rect x="28" y="22" width="904" height="66" fill="#16324f" rx="10"/>
+  <text x="52" y="51" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700">Alinhamento de intervalo: bomba vs. painel</text>
+  <text x="52" y="74" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Comparação justa exige mesmo ponto de partida, mesmo fechamento e mesma unidade (cenário ilustrativo)</text>
+
+  <!-- Guias verticais de alinhamento -->
+  <line x1="170" y1="108" x2="170" y2="382" stroke="#16a34a" stroke-width="2" stroke-dasharray="6,4"/>
+  <line x1="790" y1="108" x2="790" y2="382" stroke="#16a34a" stroke-width="2" stroke-dasharray="6,4"/>
+  <rect x="116" y="102" width="108" height="24" fill="#dcfce7" rx="6"/>
+  <text x="170" y="118" text-anchor="middle" fill="#166534" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">INÍCIO IGUAL</text>
+  <rect x="736" y="102" width="108" height="24" fill="#dcfce7" rx="6"/>
+  <text x="790" y="118" text-anchor="middle" fill="#166534" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">FIM IGUAL</text>
+
+  <!-- Linha do tempo 1: Bomba -->
+  <rect x="28" y="140" width="904" height="106" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="48" y="166" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Linha 1 — Medição na bomba (hodômetro + litros faturados)</text>
+  <line x1="170" y1="196" x2="790" y2="196" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="170" cy="196" r="10" fill="#16324f"/>
+  <circle cx="790" cy="196" r="10" fill="#16324f"/>
+  <text x="170" y="224" text-anchor="middle" fill="#334155" font-family="DejaVu Sans,sans-serif" font-size="12">Tanque cheio (1º desarme)</text>
+  <text x="170" y="239" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">34.200 km</text>
+  <rect x="370" y="176" width="220" height="38" fill="#dbeafe" rx="8"/>
+  <text x="480" y="199" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">420 km ÷ 35,0 L = 12,00 km/L</text>
+  <text x="790" y="224" text-anchor="middle" fill="#334155" font-family="DejaVu Sans,sans-serif" font-size="12">Novo cheio (1º desarme)</text>
+  <text x="790" y="239" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">34.620 km | 35,0 L</text>
+
+  <!-- Linha do tempo 2: Painel -->
+  <rect x="28" y="264" width="904" height="106" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="48" y="290" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Linha 2 — Computador de bordo (Trip A zerado no posto)</text>
+  <line x1="170" y1="320" x2="790" y2="320" stroke="#7c3aed" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="170" cy="320" r="10" fill="#5b21b6"/>
+  <circle cx="790" cy="320" r="10" fill="#5b21b6"/>
+  <text x="170" y="348" text-anchor="middle" fill="#334155" font-family="DejaVu Sans,sans-serif" font-size="12">Zerar Trip A no mesmo</text>
+  <text x="170" y="363" text-anchor="middle" fill="#5b21b6" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">momento do abastecimento</text>
+  <rect x="370" y="300" width="220" height="38" fill="#e0e7ff" rx="8"/>
+  <text x="480" y="323" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">Leitura do painel: 12,6 km/L</text>
+  <text x="790" y="348" text-anchor="middle" fill="#334155" font-family="DejaVu Sans,sans-serif" font-size="12">Anotar média antes de</text>
+  <text x="790" y="363" text-anchor="middle" fill="#5b21b6" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">zerar para o ciclo seguinte</text>
+
+  <!-- Rodapé de conferência -->
+  <rect x="28" y="392" width="440" height="122" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" rx="10"/>
+  <text x="48" y="420" fill="#92400e" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">O que invalida a comparação</text>
+  <text x="48" y="444" fill="#78350f" font-family="DejaVu Sans,sans-serif" font-size="12">• Painel sem zerar há vários tanques ou reiniciado sozinho.</text>
+  <text x="48" y="466" fill="#78350f" font-family="DejaVu Sans,sans-serif" font-size="12">• Abastecimento parcial no meio sem somar os litros.</text>
+  <text x="48" y="488" fill="#78350f" font-family="DejaVu Sans,sans-serif" font-size="12">• Confundir unidade L/100 km com km/L.</text>
+
+  <rect x="492" y="392" width="440" height="122" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" rx="10"/>
+  <text x="512" y="420" fill="#166534" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">Leitura do exemplo alinhado</text>
+  <text x="512" y="444" fill="#14532d" font-family="DejaVu Sans,sans-serif" font-size="12">• Diferença apurada: 12,6 − 12,0 = 0,6 km/L neste ciclo.</text>
+  <text x="512" y="466" fill="#14532d" font-family="DejaVu Sans,sans-serif" font-size="12">• Repita por 2 a 3 ciclos para ver se o desvio é constante.</text>
+  <text x="512" y="488" fill="#14532d" font-family="DejaVu Sans,sans-serif" font-size="12">• Use a bomba para orçamento; painel como referência rápida.</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-068 desc-068">
+  <title id="title-068">Linha do tempo da autorização ao valor definitivo no abastecimento com estorno</title>
+  <desc id="desc-068">Linha do tempo em quatro marcos ilustrando um caso hipotético de erro de cobrança no posto: abastecimento de 32 litros com NFC-e de R$ 192,00, cobrança incorreta de R$ 292,00 na maquininha, emissão do comprovante de estorno de R$ 292,00 e nova passagem de R$ 192,00, e conciliação final na fatura fechando em R$ 192,00 líquidos.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <text x="48" y="52" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#16324f">Linha do tempo: da autorização ao valor definitivo</text>
+  <text x="48" y="80" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">Cenário ilustrativo de cobrança incorreta com estorno e nova passagem (valores hipotéticos)</text>
+
+  <!-- Timeline axis -->
+  <line x1="90" y1="146" x2="870" y2="146" stroke="#16324f" stroke-width="4"/>
+
+  <!-- Node 1 -->
+  <circle cx="145" cy="146" r="18" fill="#16324f"/>
+  <text x="140" y="152" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">1</text>
+  <rect x="48" y="182" width="194" height="206" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.2"/>
+  <text x="64" y="210" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Bomba e NFC-e</text>
+  <text x="64" y="240" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#16324f">R$ 192,00</text>
+  <text x="64" y="264" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">32 L a R$ 6,00/L</text>
+  <text x="64" y="294" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Documento-base:</text>
+  <text x="64" y="312" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">define o custo real</text>
+  <text x="64" y="328" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">do combustível.</text>
+  <text x="64" y="364" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Guardar nota fiscal</text>
+
+  <!-- Node 2 -->
+  <circle cx="368" cy="146" r="18" fill="#16324f"/>
+  <text x="363" y="152" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">2</text>
+  <rect x="271" y="182" width="194" height="206" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.2"/>
+  <text x="287" y="210" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Cobrança errada</text>
+  <text x="287" y="240" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#16324f">+R$ 292,00</text>
+  <text x="287" y="264" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Erro de digitação</text>
+  <text x="287" y="294" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Status inicial:</text>
+  <text x="287" y="312" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">autorizado ou</text>
+  <text x="287" y="328" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">lançado na fatura.</text>
+  <text x="287" y="364" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Guardar NSU/DOC</text>
+
+  <!-- Node 3 -->
+  <circle cx="591" cy="146" r="18" fill="#16324f"/>
+  <text x="586" y="152" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">3</text>
+  <rect x="494" y="182" width="194" height="206" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="510" y="210" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Estorno + nova venda</text>
+  <text x="510" y="240" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#16324f">-R$ 292 / +R$ 192</text>
+  <text x="510" y="264" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Cancelamento no POS</text>
+  <text x="510" y="294" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Ação imediata:</text>
+  <text x="510" y="312" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">exigir comprovante</text>
+  <text x="510" y="328" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">de cancelamento.</text>
+  <text x="510" y="364" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Marcar como pendente</text>
+
+  <!-- Node 4 -->
+  <circle cx="814" cy="146" r="18" fill="#16324f"/>
+  <text x="809" y="152" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">4</text>
+  <rect x="717" y="182" width="195" height="206" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="733" y="210" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Extrato conciliado</text>
+  <text x="733" y="240" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#16324f">R$ 192,00</text>
+  <text x="733" y="264" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Valor líquido final</text>
+  <text x="733" y="294" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Verificação final:</text>
+  <text x="733" y="312" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">crédito compensado</text>
+  <text x="733" y="328" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">na fatura ou conta.</text>
+  <text x="733" y="364" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Conta fechada</text>
+
+  <!-- Bottom formula bar -->
+  <rect x="48" y="418" width="864" height="90" rx="12" fill="#16324f"/>
+  <text x="74" y="452" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Conferência aritmética no fechamento: +R$ 292,00 - R$ 292,00 + R$ 192,00 = R$ 192,00</text>
+  <text x="74" y="482" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Enquanto o crédito de R$ 292,00 não constar na fatura ou no extrato, mantenha o registro sinalizado como pendente.</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t45 d45">
+  <title id="t45">Linha do tempo individual de quilometragem por pneu após rodízios</title>
+  <desc id="d45">Diagrama ilustrativo de linha do tempo mostrando como somar os trechos rodados de uma unidade identificada (Pneu A) em diferentes posições do veículo e com um período fora de uso.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="28" y="24" width="904" height="72" rx="12" fill="#16324f"/>
+  <text x="52" y="54" fill="#f8fafc" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold">Linha do tempo individual: Pneu A (cenário ilustrativo)</text>
+  <text x="52" y="79" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Reconstituição da distância por unidade identificada, somando apenas os trechos em que o pneu rodou</text>
+
+  <!-- Timeline axis -->
+  <line x1="72" y1="220" x2="888" y2="220" stroke="#16324f" stroke-width="3"/>
+
+  <!-- Segment 1 -->
+  <rect x="72" y="130" width="184" height="66" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="164" y="155" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold">Trecho 1: Diant. Esq.</text>
+  <text x="164" y="174" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">40.000 a 48.000 km</text>
+  <text x="164" y="190" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold">+ 8.000 km</text>
+  <circle cx="72" cy="220" r="7" fill="#16324f"/>
+  <text x="72" y="246" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">40.000 km</text>
+  <text x="72" y="261" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="10">Instalação</text>
+
+  <!-- Segment 2 -->
+  <rect x="276" y="130" width="184" height="66" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="368" y="155" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold">Trecho 2: Tras. Dir.</text>
+  <text x="368" y="174" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">48.000 a 57.500 km</text>
+  <text x="368" y="190" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold">+ 9.500 km</text>
+  <circle cx="266" cy="220" r="7" fill="#16324f"/>
+  <text x="266" y="246" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">48.000 km</text>
+  <text x="266" y="261" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="10">1º rodízio</text>
+
+  <!-- Segment 3 (Out of service / spare) -->
+  <rect x="480" y="130" width="184" height="66" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="572" y="155" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold">Pausa: No porta-malas</text>
+  <text x="572" y="174" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">57.500 a 60.000 km</text>
+  <text x="572" y="190" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold">+ 0 km (fora de uso)</text>
+  <circle cx="470" cy="220" r="7" fill="#16324f"/>
+  <text x="470" y="246" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">57.500 km</text>
+  <text x="470" y="261" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="10">Retirada</text>
+
+  <!-- Segment 4 -->
+  <rect x="684" y="130" width="204" height="66" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="786" y="155" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold">Trecho 3: Tras. Esq.</text>
+  <text x="786" y="174" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">60.000 a 68.500 km</text>
+  <text x="786" y="190" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold">+ 8.500 km</text>
+  <circle cx="674" cy="220" r="7" fill="#16324f"/>
+  <text x="674" y="246" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">60.000 km</text>
+  <text x="674" y="261" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="10">Retorno</text>
+  <circle cx="888" cy="220" r="7" fill="#16324f"/>
+  <text x="888" y="246" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">68.500 km</text>
+  <text x="888" y="261" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="10">Leitura atual</text>
+
+  <!-- Comparison summary boxes -->
+  <rect x="40" y="295" width="420" height="190" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="64" y="328" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">Conta bruta pelo hodômetro (distorcida)</text>
+  <text x="64" y="360" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">68.500 km (atual) - 40.000 km (instalação)</text>
+  <text x="64" y="392" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold">= 28.500 km aparentes</text>
+  <text x="64" y="424" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Erro: atribui ao Pneu A os 2.500 km em que</text>
+  <text x="64" y="442" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">o carro rodou com essa unidade fora do eixo.</text>
+  <text x="64" y="466" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold">Não separa desgaste por posição nem pausa.</text>
+
+  <rect x="500" y="295" width="420" height="190" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="524" y="328" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold">Conta reconstituída por unidade (real)</text>
+  <text x="524" y="360" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">8.000 + 9.500 + 0 (pausa) + 8.500 km</text>
+  <text x="524" y="392" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold">= 26.000 km efetivos no Pneu A</text>
+  <text x="524" y="424" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Conferência: 26.000 km rodados + 2.500 km fora</text>
+  <text x="524" y="442" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">= 28.500 km percorridos pelo veículo no período.</text>
+  <text x="524" y="466" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold">Permite cruzar distância com sulco e posição.</text>
+
+  <text x="480" y="518" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Valores ilustrativos para demonstração de método; não representam durabilidade esperada nem recomendação de intervalo.</text>
+</svg>

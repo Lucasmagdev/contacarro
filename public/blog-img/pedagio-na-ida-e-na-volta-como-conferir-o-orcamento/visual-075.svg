@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="t075 d075">
+  <title id="t075">Mapa esquemático de pedágio na ida e na volta por sentido</title>
+  <desc id="d075">Mapa esquemático com trecho de ida e trecho de volta demonstrando praça bidirecional, praça unidirecional apenas na ida e pórtico free flow nos dois sentidos.</desc>
+  <rect width="960" height="580" fill="#f8fafc" rx="16"/>
+  <rect x="28" y="24" width="904" height="66" fill="#16324f" rx="12"/>
+  <text x="48" y="54" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700">Mapa esquemático: cobrança por sentido na ida e na volta</text>
+  <text x="48" y="76" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Exemplo ilustrativo para evitar multiplicar a ida por 2 quando há praças unidirecionais</text>
+
+  <!-- Origem e Destino -->
+  <rect x="36" y="148" width="110" height="196" fill="#16324f" rx="12"/>
+  <text x="91" y="252" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">ORIGEM</text>
+
+  <rect x="814" y="148" width="110" height="196" fill="#16324f" rx="12"/>
+  <text x="869" y="252" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">DESTINO</text>
+
+  <!-- Faixa IDA -->
+  <rect x="164" y="132" width="632" height="96" fill="#dbeafe" stroke="#16324f" rx="10"/>
+  <text x="180" y="156" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">SENTIDO IDA (Origem → Destino) — Total ilustrativo: R$ 36,50</text>
+  <line x1="184" y1="194" x2="774" y2="194" stroke="#16324f" stroke-width="3"/>
+
+  <rect x="200" y="170" width="160" height="46" fill="#ffffff" stroke="#16324f" rx="8"/>
+  <text x="280" y="190" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">Praça 1 (Bidirecional)</text>
+  <text x="280" y="208" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Cobra R$ 12,00</text>
+
+  <rect x="400" y="170" width="170" height="46" fill="#fef3c7" stroke="#d97706" rx="8"/>
+  <text x="485" y="190" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">Praça 2 (Só na ida)</text>
+  <text x="485" y="208" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Cobra R$ 18,00</text>
+
+  <rect x="608" y="170" width="168" height="46" fill="#e0e7ff" stroke="#4f46e5" rx="8"/>
+  <text x="692" y="190" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">Pórtico 3 (Free flow)</text>
+  <text x="692" y="208" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Cobra R$ 6,50</text>
+
+  <!-- Faixa VOLTA -->
+  <rect x="164" y="256" width="632" height="96" fill="#dcfce7" stroke="#16a34a" rx="10"/>
+  <text x="180" y="280" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">SENTIDO VOLTA (Destino → Origem) — Total ilustrativo: R$ 18,50</text>
+  <line x1="184" y1="318" x2="774" y2="318" stroke="#166534" stroke-width="3"/>
+
+  <rect x="200" y="294" width="160" height="46" fill="#ffffff" stroke="#16324f" rx="8"/>
+  <text x="280" y="314" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">Praça 1 (Bidirecional)</text>
+  <text x="280" y="332" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Cobra R$ 12,00</text>
+
+  <rect x="400" y="294" width="170" height="46" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="5 4" rx="8"/>
+  <text x="485" y="314" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">Praça 2 (Sem cobrança)</text>
+  <text x="485" y="332" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">R$ 0,00 na volta</text>
+
+  <rect x="608" y="294" width="168" height="46" fill="#e0e7ff" stroke="#4f46e5" rx="8"/>
+  <text x="692" y="314" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">Pórtico 3 (Free flow)</text>
+  <text x="692" y="332" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Cobra R$ 6,50</text>
+
+  <!-- Comparação de orçamento -->
+  <rect x="28" y="384" width="286" height="164" fill="#dcfce7" stroke="#16a34a" rx="12"/>
+  <text x="46" y="414" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Orçamento conferido</text>
+  <text x="46" y="444" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Ida: R$ 36,50</text>
+  <text x="46" y="468" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Volta: R$ 18,50</text>
+  <text x="46" y="504" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700">Total: R$ 55,00</text>
+  <text x="46" y="530" fill="#166534" font-family="DejaVu Sans,sans-serif" font-size="12">Mapeado ponto a ponto</text>
+
+  <rect x="336" y="384" width="288" height="164" fill="#fee2e2" stroke="#dc2626" rx="12"/>
+  <text x="354" y="414" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Erro 1: dobrar a ida</text>
+  <text x="354" y="444" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Conta rápida: R$ 36,50 × 2</text>
+  <text x="354" y="468" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Duplica a praça unidirecional</text>
+  <text x="354" y="504" fill="#991b1b" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700">R$ 73,00 (+R$ 18)</text>
+  <text x="354" y="530" fill="#991b1b" font-family="DejaVu Sans,sans-serif" font-size="12">Orçamento inflado sem necessidade</text>
+
+  <rect x="646" y="384" width="286" height="164" fill="#fef3c7" stroke="#d97706" rx="12"/>
+  <text x="664" y="414" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Erro 2: omitir pórtico</text>
+  <text x="664" y="444" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Esquece free flow na volta</text>
+  <text x="664" y="468" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Cálculo sem pórtico: R$ 55 - 6,50</text>
+  <text x="664" y="504" fill="#92400e" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700">R$ 48,50 (-R$ 6,50)</text>
+  <text x="664" y="530" fill="#92400e" font-family="DejaVu Sans,sans-serif" font-size="12">Risco de faltar saldo ou esquecer pagamento</text>
+</svg>

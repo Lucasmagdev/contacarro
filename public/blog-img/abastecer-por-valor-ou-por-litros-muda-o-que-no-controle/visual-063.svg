@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t063 d063">
+  <title id="t063">Diagrama da mesma compra representada em dinheiro e volume</title>
+  <desc id="d063">Diagrama comparativo de um abastecimento hipotético a R$ 5,89 por litro, mostrando o pedido por valor em reais (R$ 150,00 resultando em 25,467 litros) frente ao pedido por litros (25,00 litros resultando em R$ 147,25), além do que permanece igual.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <text x="48" y="52" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#16324f">Pedido por valor ou por litros: o que muda na prática</text>
+  <text x="48" y="80" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">Cenário ilustrativo com preço único na bomba: R$ 5,89 por litro</text>
+
+  <!-- Left Card: Por valor -->
+  <rect x="48" y="110" width="416" height="270" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="72" y="144" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#16324f">Pedido por valor (em reais)</text>
+  <rect x="72" y="164" width="368" height="72" rx="8" fill="#f8fafc"/>
+  <text x="88" y="192" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">Você trava: R$ 150,00</text>
+  <text x="88" y="218" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Volume calculado: 25,467 litros (aprox.)</text>
+  <text x="72" y="264" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Impacto no controle:</text>
+  <text x="72" y="288" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Teto de gasto exato no caixa ou cartão.</text>
+  <text x="72" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Litragem tende a sair fracionada na bomba.</text>
+  <text x="72" y="332" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Útil para orçamento fechado e teto de oferta em R$.</text>
+  <text x="72" y="354" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Exige anotar litros exatos da nota para histórico.</text>
+
+  <!-- Right Card: Por litros -->
+  <rect x="496" y="110" width="416" height="270" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="520" y="144" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#16324f">Pedido por litros (em volume)</text>
+  <rect x="520" y="164" width="368" height="72" rx="8" fill="#f8fafc"/>
+  <text x="536" y="192" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">Você trava: 25,00 litros</text>
+  <text x="536" y="218" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Valor calculado: R$ 147,25 exatos</text>
+  <text x="520" y="264" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Impacto no controle:</text>
+  <text x="520" y="288" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Conferência simples de volume no visor e na nota.</text>
+  <text x="520" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Valor final varia conforme o preço do dia.</text>
+  <text x="520" y="332" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Útil quando o desconto tem limite em litros.</text>
+  <text x="520" y="354" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Exige conferir o total em reais antes de pagar.</text>
+
+  <!-- Bottom box: What does NOT change -->
+  <rect x="48" y="404" width="864" height="104" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="72" y="436" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">O que NÃO muda entre as duas formas de pedir</text>
+  <text x="72" y="464" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">1. O preço por litro cobrado na bomba é o mesmo.   2. O combustível entregue e o rendimento do motor não mudam.</text>
+  <text x="72" y="488" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">3. Em ambos os casos, a nota fiscal traz volume, preço unitário e valor total para conferência e controle.</text>
+</svg>

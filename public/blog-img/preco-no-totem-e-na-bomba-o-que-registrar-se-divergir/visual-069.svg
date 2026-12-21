@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="t069 d069">
+  <title id="t069">Fluxo de conferência quando o preço no totem difere da bomba</title>
+  <desc id="d069">Fluxograma de decisão em cinco etapas para conferir tipo de combustível, condições promocionais, registro de provas no posto e canais oficiais de esclarecimento.</desc>
+  <defs>
+    <marker id="arr69" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16324f"/>
+    </marker>
+  </defs>
+  <rect width="960" height="590" fill="#f8fafc" rx="12"/>
+  <rect x="24" y="20" width="912" height="58" rx="10" fill="#16324f"/>
+  <text x="480" y="47" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#ffffff">Preço no totem e na bomba: fluxo de conferência</text>
+  <text x="480" y="67" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">Como separar oferta condicional de divergência real e organizar seus registros</text>
+
+  <!-- Step 1 -->
+  <rect x="280" y="98" width="400" height="62" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="124" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">1. Valor no visor da bomba difere do totem?</text>
+  <text x="480" y="144" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Compare o mesmo combustível (comum x aditivada) e o litro exato.</text>
+  <line x1="480" y1="160" x2="480" y2="190" stroke="#16324f" stroke-width="2" marker-end="url(#arr69)"/>
+
+  <!-- Step 2 -->
+  <rect x="230" y="192" width="500" height="66" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="218" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">2. Há condição explícita no anúncio do totem?</text>
+  <text x="480" y="238" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Ex.: desconto exclusivo para app do posto, pagamento em dinheiro/Pix ou fidelidade.</text>
+
+  <!-- Branches from Step 2 -->
+  <line x1="340" y1="258" x2="230" y2="298" stroke="#16324f" stroke-width="2" marker-end="url(#arr69)"/>
+  <line x1="620" y1="258" x2="730" y2="298" stroke="#16324f" stroke-width="2" marker-end="url(#arr69)"/>
+  <rect x="195" y="264" width="110" height="22" rx="6" fill="#dcfce7"/>
+  <text x="250" y="279" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">SIM, estava claro</text>
+  <rect x="645" y="264" width="145" height="22" rx="6" fill="#fee2e2"/>
+  <text x="717" y="279" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">NÃO ou pouco visível</text>
+
+  <!-- Left branch -->
+  <rect x="44" y="302" width="372" height="104" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="230" y="328" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">3A. Conferência de condição atendida</text>
+  <text x="64" y="352" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Confirme se você ativou o app ou meio exigido.</text>
+  <text x="64" y="372" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Verifique se o desconto entra no caixa ou na bomba.</text>
+  <text x="64" y="392" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Peça o cupom fiscal para validar o valor final.</text>
+
+  <!-- Right branch -->
+  <rect x="504" y="302" width="412" height="104" rx="10" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="710" y="328" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">3B. Registrar provas antes de sair do posto</text>
+  <text x="524" y="352" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Foto legível do totem/placa com data e hora visíveis.</text>
+  <text x="524" y="372" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Foto do visor da bomba (preço/L, litros e total).</text>
+  <text x="524" y="392" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Cupom fiscal (NFC-e) + comprovante do pagamento.</text>
+
+  <!-- Arrows to Step 4 -->
+  <line x1="230" y1="406" x2="230" y2="444" stroke="#16324f" stroke-width="2" marker-end="url(#arr69)"/>
+  <line x1="710" y1="406" x2="710" y2="444" stroke="#16324f" stroke-width="2" marker-end="url(#arr69)"/>
+
+  <!-- Step 4 Left -->
+  <rect x="44" y="448" width="372" height="92" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="230" y="474" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">4A. Se o desconto não foi aplicado</text>
+  <text x="64" y="497" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Mostre a tela do app/regra ao caixa ou gerente.</text>
+  <text x="64" y="517" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Se persistir o erro, siga para o passo 4B ao lado.</text>
+
+  <!-- Step 4 Right -->
+  <rect x="504" y="448" width="412" height="92" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="710" y="474" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">4B. Tratar no posto e, se preciso, canais oficiais</text>
+  <text x="524" y="497" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">1) Peça esclarecimento ou estorno à gerência na hora.</text>
+  <text x="524" y="517" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">2) Sem solução: Procon local, Consumidor.gov.br ou ANP.</text>
+
+  <line x1="416" y1="494" x2="500" y2="494" stroke="#16324f" stroke-width="1.8" stroke-dasharray="5,4" marker-end="url(#arr69)"/>
+  <text x="480" y="568" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">ContaCarro • Fluxo ilustrativo de organização de registros; verifique sempre as normas vigentes da ANP e do CDC.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t053 d053">
+  <title id="t053">Comparação visual entre média simples e média ponderada de consumo</title>
+  <desc id="d053">Gráfico comparativo mostrando três ciclos ilustrativos de abastecimento (450 km com 30 L, 80 km com 10 L e 470 km com 40 L), contrastando a média simples de 11,58 km/L com a média ponderada correta de 12,50 km/L.</desc>
+  <rect width="960" height="560" fill="#f8fafc" rx="14"/>
+  <rect x="28" y="24" width="904" height="68" fill="#16324f" rx="10"/>
+  <text x="52" y="54" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="700">Média simples vs. média ponderada em vários tanques</text>
+  <text x="52" y="78" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Cenário ilustrativo com 3 ciclos completos (tanque cheio a tanque cheio)</text>
+
+  <!-- Ciclos individuais -->
+  <rect x="28" y="110" width="904" height="148" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="48" y="138" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Dados dos 3 ciclos válidos (exemplo hipotético)</text>
+
+  <rect x="48" y="152" width="272" height="88" fill="#dbeafe" rx="8"/>
+  <text x="64" y="176" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">Ciclo 1 (rodovia)</text>
+  <text x="64" y="198" fill="#334155" font-family="DejaVu Sans,sans-serif" font-size="13">450 km ÷ 30 L = 15,00 km/L</text>
+  <text x="64" y="220" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Peso real no volume: 30 L de 80 L</text>
+
+  <rect x="344" y="152" width="272" height="88" fill="#fef3c7" rx="8"/>
+  <text x="360" y="176" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">Ciclo 2 (urbano curto)</text>
+  <text x="360" y="198" fill="#334155" font-family="DejaVu Sans,sans-serif" font-size="13">80 km ÷ 10 L = 8,00 km/L</text>
+  <text x="360" y="220" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Peso real no volume: 10 L de 80 L</text>
+
+  <rect x="640" y="152" width="272" height="88" fill="#e0e7ff" rx="8"/>
+  <text x="656" y="176" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">Ciclo 3 (uso misto)</text>
+  <text x="656" y="198" fill="#334155" font-family="DejaVu Sans,sans-serif" font-size="13">470 km ÷ 40 L = 11,75 km/L</text>
+  <text x="656" y="220" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Peso real no volume: 40 L de 80 L</text>
+
+  <!-- Comparação das duas contas -->
+  <rect x="28" y="276" width="440" height="256" fill="#ffffff" stroke="#fca5a5" stroke-width="2" rx="10"/>
+  <rect x="28" y="276" width="440" height="42" fill="#fee2e2" rx="10"/>
+  <text x="48" y="303" fill="#991b1b" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Conta distorcida: média simples das médias</text>
+  <text x="48" y="344" fill="#334155" font-family="DejaVu Sans,sans-serif" font-size="13">(15,00 + 8,00 + 11,75) ÷ 3</text>
+  <text x="48" y="368" fill="#991b1b" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700">= 11,58 km/L</text>
+  <rect x="48" y="388" width="380" height="26" fill="#f1f5f9" rx="6"/>
+  <rect x="48" y="388" width="278" height="26" fill="#ef4444" rx="6"/>
+  <text x="336" y="406" fill="#991b1b" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">11,58 km/L</text>
+  <text x="48" y="442" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Por que distorce:</text>
+  <text x="48" y="464" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Trata o ciclo curto de 10 L com o mesmo peso</text>
+  <text x="58" y="482" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">que o ciclo de 40 L.</text>
+  <text x="48" y="504" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Puxa o resultado 0,92 km/L para baixo neste exemplo.</text>
+
+  <rect x="492" y="276" width="440" height="256" fill="#ffffff" stroke="#86efac" stroke-width="2" rx="10"/>
+  <rect x="492" y="276" width="440" height="42" fill="#dcfce7" rx="10"/>
+  <text x="512" y="303" fill="#166534" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Conta correta: média ponderada (totais)</text>
+  <text x="512" y="344" fill="#334155" font-family="DejaVu Sans,sans-serif" font-size="13">(450 + 80 + 470 km) ÷ (30 + 10 + 40 L) = 1.000 ÷ 80</text>
+  <text x="512" y="368" fill="#166534" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700">= 12,50 km/L</text>
+  <rect x="512" y="388" width="380" height="26" fill="#f1f5f9" rx="6"/>
+  <rect x="512" y="388" width="300" height="26" fill="#16a34a" rx="6"/>
+  <text x="820" y="406" fill="#166534" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">12,50 km/L</text>
+  <text x="512" y="442" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Por que funciona:</text>
+  <text x="512" y="464" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Soma toda a distância percorrida nos ciclos válidos.</text>
+  <text x="512" y="484" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Divide pelo total exato de litros abastecidos.</text>
+  <text x="512" y="504" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Cada tanque pesa conforme o combustível realmente gasto.</text>
+</svg>

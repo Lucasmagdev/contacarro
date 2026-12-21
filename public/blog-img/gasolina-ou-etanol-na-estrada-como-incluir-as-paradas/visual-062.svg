@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t062 d062">
+  <title id="t062">Mapa de cenários de viagem com paradas e custo declarado</title>
+  <desc id="d062">Comparativo visual de dois cenários ilustrativos de viagem rodoviária de 450 km: na gasolina sem parada extra e no etanol com parada intermediária, destacando autonomia, preço na estrada e impacto da parada já prevista.</desc>
+  <rect width="960" height="560" fill="#f8fafc" rx="16"/>
+  <text x="48" y="52" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#16324f">Mapa de cenários na estrada: autonomia, paradas e custo</text>
+  <text x="48" y="80" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">Exemplo hipotético de viagem de 450 km com 42 L úteis planejados (13,5 km/L gasolina; 9,5 km/L etanol)</text>
+
+  <!-- Scenario A -->
+  <rect x="48" y="108" width="864" height="170" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="72" y="138" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Cenário 1 — Gasolina na origem (R$ 6,10/L): trajeto direto sem parada extra</text>
+  <!-- Route line -->
+  <line x1="92" y1="190" x2="720" y2="190" stroke="#16324f" stroke-width="4"/>
+  <circle cx="92" cy="190" r="10" fill="#16324f"/>
+  <circle cx="720" cy="190" r="10" fill="#16324f"/>
+  <text x="72" y="218" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">0 km (Saída)</text>
+  <text x="340" y="176" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Autonomia planejada: 567 km</text>
+  <text x="676" y="218" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">450 km (Destino)</text>
+  <!-- Summary box -->
+  <rect x="748" y="148" width="144" height="108" rx="10" fill="#f8fafc"/>
+  <text x="762" y="174" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">33,33 L usados</text>
+  <text x="762" y="196" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">R$ 203,33</text>
+  <text x="762" y="218" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">0 paradas extras</text>
+  <text x="762" y="236" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Folga de tanque</text>
+
+  <!-- Scenario B -->
+  <rect x="48" y="298" width="864" height="222" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="72" y="328" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Cenário 2 — Etanol na origem (R$ 4,15/L): exige 1 parada para reabastecer</text>
+  <!-- Route line -->
+  <line x1="92" y1="380" x2="720" y2="380" stroke="#16324f" stroke-width="4"/>
+  <circle cx="92" cy="380" r="10" fill="#16324f"/>
+  <circle cx="510" cy="380" r="12" fill="#fee2e2" stroke="#16324f" stroke-width="2.5"/>
+  <circle cx="720" cy="380" r="10" fill="#16324f"/>
+  <text x="72" y="408" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">0 km (Saída)</text>
+  <text x="424" y="360" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Parada (~300–350 km)</text>
+  <text x="434" y="408" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Autonomia planejada: 399 km</text>
+  <text x="676" y="408" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">450 km (Destino)</text>
+
+  <!-- Two sub-outcomes -->
+  <rect x="72" y="428" width="318" height="74" rx="8" fill="#dcfce7" stroke="#16324f" stroke-width="1"/>
+  <text x="86" y="452" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Se preço na parada = origem (R$ 4,15/L)</text>
+  <text x="86" y="472" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">47,37 L = R$ 196,58 (economia de R$ 6,75)</text>
+  <text x="86" y="490" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Favorece se a parada de descanso já estava prevista.</text>
+
+  <rect x="406" y="428" width="320" height="74" rx="8" fill="#fee2e2" stroke="#16324f" stroke-width="1"/>
+  <text x="420" y="452" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Se parada na rodovia cobrar R$ 4,65/L (15 L)</text>
+  <text x="420" y="472" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">32,37 L x 4,15 + 15 L x 4,65 = R$ 204,09</text>
+  <text x="420" y="490" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">A vantagem some e ainda há o tempo da parada extra.</text>
+
+  <rect x="748" y="340" width="144" height="162" rx="10" fill="#f8fafc"/>
+  <text x="760" y="366" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">O que decide</text>
+  <text x="760" y="390" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">1. Oferta de postos</text>
+  <text x="760" y="410" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">2. Preço na estrada</text>
+  <text x="760" y="430" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">3. Parada já prevista</text>
+  <text x="760" y="450" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">4. Horário e fila</text>
+  <text x="760" y="478" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Sem regra automática</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t049 d049">
+  <title id="t049">Fluxo de consulta ao manual e planejamento do atendimento com estepe temporário</title>
+  <desc id="d049">Diagrama em cinco etapas mostrando como agir ao furar um pneu: checar segurança, conferir limites do estepe temporário no manual e na lateral do pneu, decidir entre rodar com restrição ou acionar guincho, ir à borracharia ou loja e registrar a substituição.</desc>
+  <rect width="960" height="560" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="48" y="50" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Estepe temporário: fluxo de conferência e atendimento</text>
+  <text x="48" y="74" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Ordem prática para consultar o manual do veículo e planejar o reparo sem improvisos</text>
+
+  <!-- Step 1 -->
+  <rect x="32" y="114" width="276" height="162" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="46" y="128" width="76" height="24" rx="6" fill="#16324f"/>
+  <text x="84" y="144" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#ffffff">ETAPA 1</text>
+  <text x="46" y="174" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Estacionar e checar o kit</text>
+  <text x="46" y="198" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Pare em local plano e sinalizado</text>
+  <text x="46" y="218" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Confira macaco, chave e triângulo</text>
+  <text x="46" y="238" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Avalie se há segurança para troca</text>
+  <text x="46" y="258" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">Sem local seguro? Acione guincho.</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="308" y1="195" x2="340" y2="195" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="340,189 352,195 340,201" fill="#16324f"/>
+
+  <!-- Step 2 -->
+  <rect x="352" y="114" width="276" height="162" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="366" y="128" width="76" height="24" rx="6" fill="#16324f"/>
+  <text x="404" y="144" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#ffffff">ETAPA 2</text>
+  <text x="366" y="174" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Consultar manual e flanco</text>
+  <text x="366" y="198" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Leia a pressão própria do estepe</text>
+  <text x="366" y="218" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Cheque limite de velocidade e uso</text>
+  <text x="366" y="238" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Veja restrições de eixo e carga</text>
+  <text x="366" y="258" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">Vale a regra do manual do modelo.</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="628" y1="195" x2="660" y2="195" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="660,189 672,195 660,201" fill="#16324f"/>
+
+  <!-- Step 3 -->
+  <rect x="672" y="114" width="256" height="162" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="686" y="128" width="76" height="24" rx="6" fill="#16324f"/>
+  <text x="724" y="144" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#ffffff">ETAPA 3</text>
+  <text x="686" y="174" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Definir o deslocamento</text>
+  <text x="686" y="198" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Trajeto curto até borracharia?</text>
+  <text x="686" y="218" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Ou viagem longa / via rápida?</text>
+  <text x="686" y="238" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Cheque se há seguro ou assistência</text>
+  <text x="686" y="258" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">Evite adiar o atendimento.</text>
+
+  <!-- Down Arrow from Step 3 to Row 2 -->
+  <line x1="800" y1="276" x2="800" y2="314" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="794,314 800,326 806,314" fill="#16324f"/>
+
+  <!-- Step 4 (Right-bottom) -->
+  <rect x="492" y="326" width="436" height="162" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="508" y="340" width="76" height="24" rx="6" fill="#16324f"/>
+  <text x="546" y="356" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#ffffff">ETAPA 4</text>
+  <text x="508" y="386" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Reparo ou troca do pneu titular</text>
+  <text x="508" y="410" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Peça avaliação do dano (banda de rodagem vs. lateral)</text>
+  <text x="508" y="430" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Se houver troca, confira medida, carga e velocidade no manual</text>
+  <text x="508" y="450" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Recoloque o pneu titular e confira o aperto das porcas</text>
+  <text x="508" y="470" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">Avalie balanceamento e alinhamento se houve impacto.</text>
+
+  <!-- Left Arrow 4 -> 5 -->
+  <line x1="492" y1="407" x2="460" y2="407" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="460,401 448,407 460,413" fill="#16324f"/>
+
+  <!-- Step 5 (Left-bottom) -->
+  <rect x="32" y="326" width="416" height="162" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="48" y="340" width="76" height="24" rx="6" fill="#16324f"/>
+  <text x="86" y="356" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#ffffff">ETAPA 5</text>
+  <text x="48" y="386" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Recolher, calibrar e registrar</text>
+  <text x="48" y="410" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Guarde o estepe calibrado na pressão indicada pelo manual</text>
+  <text x="48" y="430" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Confira se macaco, chave e triângulo voltaram ao lugar</text>
+  <text x="48" y="450" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Anote data, quilometragem, serviço feito e valor pago</text>
+  <text x="48" y="470" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">O registro ajuda a acompanhar desgaste e próximas trocas.</text>
+
+  <!-- Footer note -->
+  <text x="480" y="532" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Limites de velocidade, distância, pressão e eixo variam conforme o projeto do veículo. Consulte sempre o manual do proprietário.</text>
+</svg>

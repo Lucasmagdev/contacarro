@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t48 d48">
+  <title id="t48">Mapa de observações por roda para levar à avaliação técnica</title>
+  <desc id="d48">Esquema de quatro quadrantes representando as quatro rodas do veículo com os campos de observação objetiva a anotar antes da oficina, sem antecipar diagnóstico mecânico.</desc>
+  <rect width="960" height="560" fill="#f8fafc"/>
+  <rect x="28" y="22" width="904" height="70" rx="12" fill="#16324f"/>
+  <text x="52" y="52" fill="#f8fafc" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold">Mapa de observações por roda (sem conclusões mecânicas)</text>
+  <text x="52" y="76" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">O que anotar em cada posição antes de levar o carro à avaliação profissional</text>
+
+  <!-- Center vehicle schematic -->
+  <rect x="424" y="148" width="112" height="316" rx="28" fill="#e0e7ff" stroke="#16324f" stroke-width="2"/>
+  <text x="480" y="182" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold">FRENTE</text>
+  <polygon points="480,156 470,168 490,168" fill="#16324f"/>
+  <text x="480" y="302" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold">Registre</text>
+  <text x="480" y="320" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">fatos visuais,</text>
+  <text x="480" y="336" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">não causas.</text>
+  <text x="480" y="446" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">TRASEIRA</text>
+
+  <!-- Wheels -->
+  <rect x="406" y="176" width="18" height="58" rx="5" fill="#16324f"/>
+  <rect x="536" y="176" width="18" height="58" rx="5" fill="#16324f"/>
+  <rect x="406" y="366" width="18" height="58" rx="5" fill="#16324f"/>
+  <rect x="536" y="366" width="18" height="58" rx="5" fill="#16324f"/>
+
+  <!-- Connectors -->
+  <line x1="364" y1="205" x2="406" y2="205" stroke="#16324f" stroke-width="2"/>
+  <line x1="554" y1="205" x2="596" y2="205" stroke="#16324f" stroke-width="2"/>
+  <line x1="364" y1="395" x2="406" y2="395" stroke="#16324f" stroke-width="2"/>
+  <line x1="554" y1="395" x2="596" y2="395" stroke="#16324f" stroke-width="2"/>
+
+  <!-- Card FL -->
+  <rect x="36" y="118" width="328" height="174" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="56" y="146" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold">Dianteira Esquerda (DE)</text>
+  <text x="56" y="172" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Região mais gasta: interna, centro ou externa</text>
+  <text x="56" y="194" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Foto com moeda/referência e luz lateral</text>
+  <text x="56" y="216" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Pressão medida a frio + DOT da unidade</text>
+  <text x="56" y="238" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Sintoma percebido (puxada, ruído, vibração)</text>
+  <text x="56" y="268" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold">Anotar se já veio de outra posição em rodízio.</text>
+
+  <!-- Card FR -->
+  <rect x="596" y="118" width="328" height="174" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="616" y="146" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold">Dianteira Direita (DD)</text>
+  <text x="616" y="172" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Comparar simetria com a dianteira esquerda</text>
+  <text x="616" y="194" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Registrar marcas de impacto em guia/buraco</text>
+  <text x="616" y="216" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Anotar presença de "escamação" ao tato</text>
+  <text x="616" y="238" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Data e km da última calibragem e rodízio</text>
+  <text x="616" y="268" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold">Foto frontal da banda + foto da lateral.</text>
+
+  <!-- Card RL -->
+  <rect x="36" y="314" width="328" height="174" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="56" y="342" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold">Traseira Esquerda (TE)</text>
+  <text x="56" y="368" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Verificar desgaste em blocos ou bordas</text>
+  <text x="56" y="390" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Anotar se costuma rodar com carga no porta-malas</text>
+  <text x="56" y="412" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Pressão medida a frio + DOT da unidade</text>
+  <text x="56" y="434" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Histórico de conserto de furo ou vulcanização</text>
+  <text x="56" y="464" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold">Indicar quando essa unidade foi para o eixo traseiro.</text>
+
+  <!-- Card RR -->
+  <rect x="596" y="314" width="328" height="174" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="616" y="342" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold">Traseira Direita (TD)</text>
+  <text x="616" y="368" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Comparar altura de sulco com a traseira esquerda</text>
+  <text x="616" y="390" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Registrar ruído em velocidade constante</text>
+  <text x="616" y="412" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Conferir data do último alinhamento/balanceamento</text>
+  <text x="616" y="434" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Levar laudos e notas fiscais de serviços anteriores</text>
+  <text x="616" y="464" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold">O diagnóstico depende de medição presencial no elevador.</text>
+
+  <text x="480" y="534" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Mapa de apoio ao registro do motorista. A causa do desgaste só deve ser definida após inspeção física de pneus, geometria e suspensão.</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="t072 d072">
+  <title id="t072">Matriz de decisão entre tag de pedágio e pagamento avulso</title>
+  <desc id="d072">Matriz dois por dois cruzando frequência de uso de rodovias pedagiadas com presença ou ausência de mensalidade fixa na tag, destacando o que comparar em cada cenário.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="12"/>
+  <rect x="24" y="20" width="912" height="58" rx="10" fill="#16324f"/>
+  <text x="480" y="47" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#ffffff">Tag de pedágio vs. pagamento avulso: matriz de decisão</text>
+  <text x="480" y="67" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">Confronto entre estrutura de custo da tag e frequência real de passagem</text>
+
+  <!-- Column headers -->
+  <rect x="190" y="96" width="356" height="40" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1.2"/>
+  <text x="368" y="121" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Uso esporádico (poucas viagens/ano)</text>
+
+  <rect x="564" y="96" width="356" height="40" rx="8" fill="#dcfce7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="742" y="121" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Uso frequente (rotina ou viagens mensais)</text>
+
+  <!-- Row headers -->
+  <rect x="32" y="150" width="144" height="186" rx="8" fill="#e0e7ff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="104" y="222" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Tag SEM</text>
+  <text x="104" y="242" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">mensalidade fixa</text>
+  <text x="104" y="266" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">(isenção, banco ou</text>
+  <text x="104" y="282" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">plano por uso)</text>
+
+  <rect x="32" y="352" width="144" height="186" rx="8" fill="#fef3c7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="104" y="424" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Tag COM</text>
+  <text x="104" y="444" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">mensalidade fixa</text>
+  <text x="104" y="468" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">(cobrança mensal</text>
+  <text x="104" y="484" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">mesmo sem viajar)</text>
+
+  <!-- Quadrant 1: Top-Left -->
+  <rect x="190" y="150" width="356" height="186" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="206" y="164" width="324" height="28" rx="6" fill="#dbeafe"/>
+  <text x="368" y="183" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Tag sem fixa pode empatar ou superar</text>
+  <text x="208" y="216" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Evita pagar mensalidade em meses parados.</text>
+  <text x="208" y="238" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Facilita passagem em pórticos free flow.</text>
+  <text x="208" y="260" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Checar no contrato: taxa de adesão, envio,</text>
+  <text x="208" y="278" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">recarga mínima ou tarifa por inatividade.</text>
+  <text x="208" y="308" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Se houver taxas ocultas: avulso ganha.</text>
+
+  <!-- Quadrant 2: Top-Right -->
+  <rect x="564" y="150" width="356" height="186" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="580" y="164" width="324" height="28" rx="6" fill="#dcfce7"/>
+  <text x="742" y="183" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Cenário mais favorável à tag</text>
+  <text x="582" y="216" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Soma praticidade sem custo fixo mensal.</text>
+  <text x="582" y="238" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Pode habilitar descontos vigentes do trecho</text>
+  <text x="592" y="256" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">(básico ou usuário frequente, se houver).</text>
+  <text x="582" y="282" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Checar: cobertura nas rodovias da sua rota</text>
+  <text x="582" y="300" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">e limite de isenção ou regras da operadora.</text>
+
+  <!-- Quadrant 3: Bottom-Left -->
+  <rect x="190" y="352" width="356" height="186" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="206" y="366" width="324" height="28" rx="6" fill="#fee2e2"/>
+  <text x="368" y="385" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Pagamento avulso tende a custar menos</text>
+  <text x="208" y="418" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Mensalidade pesa muito no custo por viagem.</text>
+  <text x="208" y="440" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Eventuais descontos não cobrem a taxa fixa.</text>
+  <text x="208" y="464" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Exceção: se o motorista prioriza conforto e</text>
+  <text x="208" y="482" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">aceita pagar pela conveniência nas filas.</text>
+  <text x="208" y="512" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Atenção: em free flow, lembre de pagar no prazo.</text>
+
+  <!-- Quadrant 4: Bottom-Right -->
+  <rect x="564" y="352" width="356" height="186" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="580" y="366" width="324" height="28" rx="6" fill="#fef3c7"/>
+  <text x="742" y="385" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Depende da conta: desconto vs. mensalidade</text>
+  <text x="582" y="418" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Calcule o ponto de equilíbrio:</text>
+  <text x="592" y="438" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Mensalidade ÷ Economia por passagem</text>
+  <text x="582" y="464" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Se o desconto do trecho superar a taxa,</text>
+  <text x="592" y="482" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">a tag reduz o gasto líquido mensal.</text>
+  <text x="582" y="508" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Sem desconto na rota, compare o valor do tempo.</text>
+
+  <text x="480" y="568" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">ContaCarro • Sempre confirme tarifas, regras de desconto e termos vigentes da concessionária e da operadora.</text>
+</svg>

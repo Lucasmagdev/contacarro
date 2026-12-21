@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="t058 d058">
+  <title id="t058">Ficha de grupos de trajetos e variáveis controladas para comparar motor frio e uso contínuo</title>
+  <desc id="d058">Ficha comparativa dividida em Grupo 1 de trajetos curtos com partidas a frio, Grupo 2 de trajetos contínuos após aquecimento, caixa de variáveis mantidas constantes e lembrete de limites de comparação e segurança.</desc>
+  <rect width="960" height="580" fill="#f8fafc" rx="14"/>
+  <rect x="24" y="20" width="912" height="72" fill="#16324f" rx="10"/>
+  <text x="46" y="52" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Ficha de comparação: trajetos curtos vs. percursos contínuos</text>
+  <text x="46" y="76" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Agrupe abastecimentos por perfil de uso antes de concluir que o consumo do carro piorou</text>
+
+  <!-- Left Card: Grupo 1 -->
+  <rect x="24" y="108" width="444" height="248" fill="#ffffff" rx="10" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="24" y="108" width="444" height="40" fill="#fef3c7" rx="10"/>
+  <text x="44" y="133" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">Grupo 1 — Predomínio de trajetos curtos e motor frio</text>
+  <text x="44" y="172" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">O que entra neste bloco:</text>
+  <text x="44" y="196" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">• Deslocamentos de poucos minutos com longas pausas entre eles</text>
+  <text x="44" y="218" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">• Muitas partidas com o motor ainda em temperatura ambiente</text>
+  <text x="44" y="240" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">• Maior proporção de paradas, semáforos e manobras</text>
+  <rect x="44" y="260" width="404" height="76" fill="#f8fafc" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="58" y="282" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Campos mínimos para registrar na ficha:</text>
+  <text x="58" y="302" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">1. Hodômetro inicial e final (km) | 2. Litros do tanque cheio</text>
+  <text x="58" y="322" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">3. Quantidade estimada de partidas a frio no período</text>
+
+  <!-- Right Card: Grupo 2 -->
+  <rect x="492" y="108" width="444" height="248" fill="#ffffff" rx="10" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="492" y="108" width="444" height="40" fill="#dcfce7" rx="10"/>
+  <text x="512" y="133" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">Grupo 2 — Percursos contínuos com motor aquecido</text>
+  <text x="512" y="172" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">O que entra neste bloco:</text>
+  <text x="512" y="196" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">• Trajetos mais longos em que o motor atinge temperatura de trabalho</text>
+  <text x="512" y="218" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">• Menos partidas a frio por centena de quilômetros rodados</text>
+  <text x="512" y="240" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">• Fluxo mais estável em avenidas expressas ou rodovias</text>
+  <rect x="512" y="260" width="404" height="76" fill="#f8fafc" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="526" y="282" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Como ler a comparação entre grupos:</text>
+  <text x="526" y="302" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Compare Grupo 1 com Grupo 1 ao longo das semanas</text>
+  <text x="526" y="322" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Evite comparar uma semana curta contra uma viagem longa</text>
+
+  <!-- Controlled variables box -->
+  <rect x="24" y="372" width="912" height="122" fill="#e0e7ff" rx="10" stroke="#16324f" stroke-width="1"/>
+  <text x="44" y="398" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">Variáveis que precisam permanecer parecidas nos dois grupos</text>
+  <rect x="44" y="412" width="204" height="66" fill="#ffffff" rx="8"/>
+  <text x="146" y="438" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Combustível</text>
+  <text x="146" y="460" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Mesmo tipo (sem alternar)</text>
+
+  <rect x="266" y="412" width="204" height="66" fill="#ffffff" rx="8"/>
+  <text x="368" y="438" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Método de medição</text>
+  <text x="368" y="460" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Tanque cheio no 1º desarme</text>
+
+  <rect x="488" y="412" width="204" height="66" fill="#ffffff" rx="8"/>
+  <text x="590" y="438" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Pneus e carga</text>
+  <text x="590" y="460" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Calibragem do manual</text>
+
+  <rect x="710" y="412" width="206" height="66" fill="#ffffff" rx="8"/>
+  <text x="813" y="438" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Clima e ar-condicionado</text>
+  <text x="813" y="460" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Anotar uso e trânsito</text>
+
+  <!-- Safety footer -->
+  <rect x="24" y="510" width="912" height="50" fill="#fee2e2" rx="8"/>
+  <text x="480" y="532" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#991b1b">Limite de segurança e análise:</text>
+  <text x="480" y="550" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Não existe percentual universal de aumento em motor frio. Não faça testes inseguros nem ignore alertas de temperatura no painel.</text>
+</svg>

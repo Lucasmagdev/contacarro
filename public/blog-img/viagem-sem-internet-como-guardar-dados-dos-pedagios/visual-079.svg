@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t79 d79">
+  <title id="t79">Checklist visual de pedágios em viagem sem internet</title>
+  <desc id="d79">Linha do tempo em três fases — antes de sair, durante o trecho sem sinal e depois que a internet volta — para guardar dados e comprovantes de pedágio com segurança.</desc>
+  <rect width="960" height="560" rx="16" fill="#f8fafc"/>
+  <rect x="28" y="24" width="904" height="66" rx="12" fill="#16324f"/>
+  <text x="480" y="53" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#ffffff">Viagem sem internet: checklist para registrar pedágios</text>
+  <text x="480" y="77" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Três fases simples para não perder comprovantes nem esquecer consultas oficiais após o trajeto</text>
+
+  <!-- Setas entre fases -->
+  <line x1="316" y1="280" x2="344" y2="280" stroke="#16324f" stroke-width="3"/>
+  <polygon points="344,273 356,280 344,287" fill="#16324f"/>
+  <line x1="636" y1="280" x2="664" y2="280" stroke="#16324f" stroke-width="3"/>
+  <polygon points="664,273 676,280 664,287" fill="#16324f"/>
+
+  <!-- Fase 1: Antes -->
+  <rect x="36" y="114" width="280" height="352" rx="14" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="52" y="130" width="248" height="40" rx="8" fill="#16324f"/>
+  <text x="176" y="155" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#ffffff">1. ANTES DE SAIR</text>
+
+  <rect x="52" y="186" width="248" height="62" rx="8" fill="#ffffff"/>
+  <text x="64" y="208" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">• Mapear rodovias e concessões</text>
+  <text x="64" y="226" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Anote concessionárias e se há</text>
+  <text x="64" y="241" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">pórtico eletrônico (free flow).</text>
+
+  <rect x="52" y="260" width="248" height="62" rx="8" fill="#ffffff"/>
+  <text x="64" y="282" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">• Salvar links oficiais em nota</text>
+  <text x="64" y="300" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Guarde os endereços para checar</text>
+  <text x="64" y="315" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">tarifas e placa quando tiver sinal.</text>
+
+  <rect x="52" y="334" width="248" height="62" rx="8" fill="#ffffff"/>
+  <text x="64" y="356" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">• Preparar kit físico e local</text>
+  <text x="64" y="374" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Envelope no porta-luvas + nota</text>
+  <text x="64" y="389" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">local no celular com placa e data.</text>
+
+  <text x="176" y="438" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Cheque também saldo/status da tag</text>
+
+  <!-- Fase 2: Durante -->
+  <rect x="356" y="114" width="280" height="352" rx="14" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="372" y="130" width="248" height="40" rx="8" fill="#16324f"/>
+  <text x="496" y="155" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#ffffff">2. DURANTE O TRAJETO</text>
+
+  <rect x="372" y="186" width="248" height="62" rx="8" fill="#ffffff"/>
+  <text x="384" y="208" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">• Registrar em parada segura</text>
+  <text x="384" y="226" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Nunca anote dirigindo; use</text>
+  <text x="384" y="241" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">passageiro ou parada no posto.</text>
+
+  <rect x="372" y="260" width="248" height="62" rx="8" fill="#ffffff"/>
+  <text x="384" y="282" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">• Anotar 5 dados mínimos</text>
+  <text x="384" y="300" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Rodovia/km, praça ou pórtico,</text>
+  <text x="384" y="315" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">hora, meio pago e valor.</text>
+
+  <rect x="372" y="334" width="248" height="62" rx="8" fill="#ffffff"/>
+  <text x="384" y="356" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">• Fotografar recibo térmico</text>
+  <text x="384" y="374" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">O papel apaga com calor e luz;</text>
+  <text x="384" y="389" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">foto local preserva a leitura.</text>
+
+  <text x="496" y="438" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Tudo fica salvo no aparelho sem rede</text>
+
+  <!-- Fase 3: Depois -->
+  <rect x="676" y="114" width="248" height="352" rx="14" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="690" y="130" width="220" height="40" rx="8" fill="#16324f"/>
+  <text x="800" y="155" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#ffffff">3. DEPOIS (COM SINAL)</text>
+
+  <rect x="690" y="186" width="220" height="62" rx="8" fill="#ffffff"/>
+  <text x="702" y="208" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">• Consultar canais oficiais</text>
+  <text x="702" y="226" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Cheque pórticos sem tag no</text>
+  <text x="702" y="241" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">prazo da concessionária.</text>
+
+  <rect x="690" y="260" width="220" height="62" rx="8" fill="#ffffff"/>
+  <text x="702" y="282" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">• Bater com extrato da tag</text>
+  <text x="702" y="300" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Compare cada anotação com</text>
+  <text x="702" y="315" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">cartão, tag e recibos.</text>
+
+  <rect x="690" y="334" width="220" height="62" rx="8" fill="#ffffff"/>
+  <text x="702" y="356" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">• Arquivar e consolidar</text>
+  <text x="702" y="374" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Renomeie fotos e lance o</text>
+  <text x="702" y="389" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">total no controle da viagem.</text>
+
+  <text x="800" y="438" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Guarde protocolos de pagamento</text>
+
+  <!-- Rodapé -->
+  <rect x="36" y="488" width="888" height="48" rx="10" fill="#e0e7ff"/>
+  <text x="480" y="517" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Dica de segurança: o registro local serve de apoio até você validar cada passagem no canal oficial da concessionária ou operadora.</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="t050 d050">
+  <title id="t050">Matriz de critérios da etiqueta de pneus do Inmetro para a mesma medida</title>
+  <desc id="d050">Tabela visual comparando os três critérios da etiqueta do Inmetro — resistência ao rolamento, aderência em pista molhada e ruído externo — com o que cada critério mede em ensaio padronizado, como usar na comparação entre pneus compatíveis e o que ele não garante no uso real.</desc>
+  <rect width="960" height="580" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="48" y="50" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Etiqueta de pneu (Inmetro): matriz para comparar a mesma medida</text>
+  <text x="48" y="74" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Primeiro iguale medida, índice de carga e código de velocidade; depois compare os 3 critérios oficiais</text>
+
+  <!-- Prerequisite bar -->
+  <rect x="24" y="102" width="912" height="44" rx="8" fill="#fef3c7" stroke="#16324f" stroke-width="1"/>
+  <text x="480" y="129" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Pré-requisito obrigatório: mesma medida, mesmo índice de carga e código de velocidade compatível com o manual</text>
+
+  <!-- Column headers -->
+  <rect x="24" y="160" width="210" height="40" rx="6" fill="#16324f"/>
+  <text x="129" y="185" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">Critério na etiqueta</text>
+
+  <rect x="242" y="160" width="230" height="40" rx="6" fill="#16324f"/>
+  <text x="357" y="185" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">O que avalia no ensaio</text>
+
+  <rect x="480" y="160" width="224" height="40" rx="6" fill="#16324f"/>
+  <text x="592" y="185" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">Como usar na decisão</text>
+
+  <rect x="712" y="160" width="224" height="40" rx="6" fill="#16324f"/>
+  <text x="824" y="185" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="bold" fill="#ffffff">O que não garante</text>
+
+  <!-- Row 1: Resistência ao rolamento -->
+  <rect x="24" y="208" width="210" height="106" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="38" y="236" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">1. Resistência ao</text>
+  <text x="38" y="254" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">rolamento</text>
+  <text x="38" y="280" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Classificação por letras</text>
+  <text x="38" y="298" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">na etiqueta do PBE/Inmetro</text>
+
+  <rect x="242" y="208" width="230" height="106" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="256" y="236" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">Energia dissipada pelo pneu</text>
+  <text x="256" y="256" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">ao rolar em teste controlado,</text>
+  <text x="256" y="276" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">ligada à eficiência energética</text>
+  <text x="256" y="296" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">em condição padronizada.</text>
+
+  <rect x="480" y="208" width="224" height="106" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="494" y="236" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">Serve para desempatar</text>
+  <text x="494" y="256" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">modelos da mesma medida</text>
+  <text x="494" y="276" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">quando o foco inclui reduzir</text>
+  <text x="494" y="296" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">perdas de rolamento.</text>
+
+  <rect x="712" y="208" width="224" height="106" rx="8" fill="#fee2e2" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="726" y="236" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">Não assegura ganho fixo</text>
+  <text x="726" y="256" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">em km/l: calibragem, trânsito,</text>
+  <text x="726" y="276" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">peso e estilo de condução</text>
+  <text x="726" y="296" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">pesam muito no consumo.</text>
+
+  <!-- Row 2: Aderência em pista molhada -->
+  <rect x="24" y="324" width="210" height="106" rx="8" fill="#dcfce7" stroke="#16324f" stroke-width="1"/>
+  <text x="38" y="352" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">2. Aderência em</text>
+  <text x="38" y="370" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">pista molhada</text>
+  <text x="38" y="396" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Classificação por letras</text>
+  <text x="38" y="414" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">ligada à frenagem no molhado</text>
+
+  <rect x="242" y="324" width="230" height="106" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="256" y="352" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">Desempenho de frenagem</text>
+  <text x="256" y="372" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">em piso molhado segundo</text>
+  <text x="256" y="392" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">protocolo técnico do ensaio</text>
+  <text x="256" y="412" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">exigido pelo programa.</text>
+
+  <rect x="480" y="324" width="224" height="106" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="494" y="352" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">Critério central para quem</text>
+  <text x="494" y="372" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">pega chuva frequente ou</text>
+  <text x="494" y="392" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">prioriza margem de segurança</text>
+  <text x="494" y="412" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">em frenagens no molhado.</text>
+
+  <rect x="712" y="324" width="224" height="106" rx="8" fill="#fee2e2" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="726" y="352" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">Não substitui manutenção</text>
+  <text x="726" y="372" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">de freios, amortecedores,</text>
+  <text x="726" y="392" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">sulcos em dia nem direção</text>
+  <text x="726" y="412" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">prudente sob aquaplanagem.</text>
+
+  <!-- Row 3: Ruído externo -->
+  <rect x="24" y="440" width="210" height="100" rx="8" fill="#e0e7ff" stroke="#16324f" stroke-width="1"/>
+  <text x="38" y="468" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">3. Ruído externo</text>
+  <text x="38" y="492" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Valor em decibéis (dB)</text>
+  <text x="38" y="510" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">e ondas sonoras na etiqueta</text>
+
+  <rect x="242" y="440" width="230" height="100" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="256" y="468" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">Nível de ruído de passagem</text>
+  <text x="256" y="488" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">medido fora do veículo em</text>
+  <text x="256" y="508" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">pista de ensaio padronizada.</text>
+
+  <rect x="480" y="440" width="224" height="100" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="494" y="468" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">Ajuda a comparar emissão</text>
+  <text x="494" y="488" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">sonora entre modelos de</text>
+  <text x="494" y="508" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">desempenho semelhante.</text>
+
+  <rect x="712" y="440" width="224" height="100" rx="8" fill="#fee2e2" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="726" y="468" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">Não mede ruído interno da</text>
+  <text x="726" y="488" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">cabine nem prevê durabilidade,</text>
+  <text x="726" y="508" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">conforto em buracos ou preço.</text>
+
+  <text x="480" y="564" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">A etiqueta do Inmetro/PBE não informa quilometragem esperada de durabilidade; avalie também garantia, data de fabricação e histórico de uso.</text>
+</svg>

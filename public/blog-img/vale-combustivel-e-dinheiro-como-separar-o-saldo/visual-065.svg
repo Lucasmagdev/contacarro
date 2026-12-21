@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-065 desc-065">
+  <title id="title-065">Fluxo de saldo inicial, compras e saldo disponível no vale-combustível</title>
+  <desc id="desc-065">Diagrama de fluxo em quatro etapas mostrando um exemplo hipotético: saldo inicial de R$ 240,00 no vale-combustível, primeiro abastecimento de R$ 150,00 pago integralmente no vale, segundo abastecimento de R$ 180,00 dividido em R$ 90,00 do vale e R$ 90,00 em dinheiro ou débito, e fechamento mensal de R$ 330,00 sem dupla contagem.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <text x="48" y="54" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#16324f">Fluxo de controle: vale-combustível + complemento pessoal</text>
+  <text x="48" y="82" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">Cenário ilustrativo mensal (valores hipotéticos) para evitar contabilizar recarga e compra duas vezes</text>
+
+  <!-- Step 1 -->
+  <rect x="48" y="120" width="192" height="220" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="66" y="152" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">1. SALDO INICIAL</text>
+  <text x="66" y="188" font-family="DejaVu Sans,sans-serif" font-size="26" font-weight="700" fill="#16324f">R$ 240,00</text>
+  <text x="66" y="218" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Crédito disponível</text>
+  <text x="66" y="236" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">no cartão-benefício</text>
+  <rect x="64" y="264" width="160" height="56" rx="8" fill="#f8fafc"/>
+  <text x="74" y="286" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Não lançar como gasto</text>
+  <text x="74" y="305" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">É apenas reserva de saldo.</text>
+
+  <!-- Arrow 1 -->
+  <line x1="240" y1="230" x2="270" y2="230" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="270,223 284,230 270,237" fill="#16324f"/>
+
+  <!-- Step 2 -->
+  <rect x="284" y="120" width="204" height="220" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="302" y="152" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">2. ABASTECIMENTO 1</text>
+  <text x="302" y="188" font-family="DejaVu Sans,sans-serif" font-size="26" font-weight="700" fill="#16324f">R$ 150,00</text>
+  <text x="302" y="216" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">25 L a R$ 6,00/L (nota 1)</text>
+  <text x="302" y="242" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Origem: 100% vale</text>
+  <rect x="300" y="264" width="172" height="56" rx="8" fill="#f8fafc"/>
+  <text x="310" y="286" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Saldo restante no vale:</text>
+  <text x="310" y="306" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">R$ 90,00</text>
+
+  <!-- Arrow 2 -->
+  <line x1="488" y1="230" x2="518" y2="230" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="518,223 532,230 518,237" fill="#16324f"/>
+
+  <!-- Step 3 -->
+  <rect x="532" y="120" width="204" height="220" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="550" y="152" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">3. ABASTECIMENTO 2</text>
+  <text x="550" y="188" font-family="DejaVu Sans,sans-serif" font-size="26" font-weight="700" fill="#16324f">R$ 180,00</text>
+  <text x="550" y="216" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">30 L a R$ 6,00/L (nota 2)</text>
+  <text x="550" y="242" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Pagamento misto:</text>
+  <rect x="548" y="260" width="172" height="62" rx="8" fill="#f8fafc"/>
+  <text x="558" y="282" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Vale: R$ 90,00 (zera)</text>
+  <text x="558" y="304" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Bolso próprio: R$ 90,00</text>
+
+  <!-- Arrow 3 -->
+  <line x1="736" y1="230" x2="766" y2="230" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="766,223 780,230 766,237" fill="#16324f"/>
+
+  <!-- Step 4 -->
+  <rect x="780" y="120" width="132" height="220" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="794" y="152" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">4. SALDO FINAL</text>
+  <text x="794" y="188" font-family="DejaVu Sans,sans-serif" font-size="26" font-weight="700" fill="#16324f">R$ 0,00</text>
+  <text x="794" y="218" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Disponível no</text>
+  <text x="794" y="236" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">cartão-vale</text>
+  <rect x="792" y="264" width="108" height="56" rx="8" fill="#f8fafc"/>
+  <text x="802" y="286" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Total rodado:</text>
+  <text x="802" y="305" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">55 L no mês</text>
+
+  <!-- Bottom reconciliation bar -->
+  <rect x="48" y="376" width="864" height="122" rx="12" fill="#16324f"/>
+  <text x="74" y="408" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Fechamento mensal conciliado (sem contar duas vezes)</text>
+  <rect x="74" y="424" width="256" height="56" rx="8" fill="#dbeafe"/>
+  <text x="88" y="446" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Custo real do carro no mês</text>
+  <text x="88" y="468" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">R$ 330,00 (R$ 150 + R$ 180)</text>
+
+  <rect x="352" y="424" width="268" height="56" rx="8" fill="#dcfce7"/>
+  <text x="366" y="446" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Divisão por fonte pagadora</text>
+  <text x="366" y="468" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">Vale R$ 240 + Bolso R$ 90</text>
+
+  <rect x="642" y="424" width="246" height="56" rx="8" fill="#fee2e2"/>
+  <text x="656" y="446" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Erro a evitar (dupla contagem)</text>
+  <text x="656" y="468" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Somar R$ 240 + R$ 330 = R$ 570</text>
+</svg>

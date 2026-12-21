@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="t42 d42">
+  <title id="t42">Laudo esquemático de alinhamento com leitura antes, referência e depois</title>
+  <desc id="d42">Modelo esquemático de ficha de alinhamento mostrando cabeçalho de identificação do veículo, tabela com medições antes, faixa de referência do fabricante e medições depois, além das perguntas essenciais para a oficina explicar.</desc>
+  <rect width="960" height="590" rx="16" fill="#f8fafc"/>
+  <rect x="28" y="22" width="904" height="72" rx="12" fill="#16324f"/>
+  <text x="52" y="53" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Laudo esquemático de alinhamento: o que conferir</text>
+  <text x="52" y="77" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Esquema ilustrativo sem valores universais: as tolerâncias válidas são sempre as do fabricante para a versão exata do veículo.</text>
+
+  <!-- Cabeçalho da ficha -->
+  <rect x="28" y="110" width="904" height="74" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="48" y="135" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">1. Identificação obrigatória no topo do laudo</text>
+  <text x="48" y="159" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Modelo, ano e versão exata  |  Aro/medida dos pneus  |  Data e odômetro  |  Calibragem conferida antes da leitura</text>
+  <text x="48" y="176" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#16324f">Por quê? Selecionar outra versão ou motorização no software muda a referência de fábrica.</text>
+
+  <!-- Cabeçalho da tabela -->
+  <rect x="28" y="200" width="210" height="40" rx="6" fill="#16324f"/>
+  <rect x="246" y="200" width="218" height="40" rx="6" fill="#16324f"/>
+  <rect x="472" y="200" width="224" height="40" rx="6" fill="#16324f"/>
+  <rect x="704" y="200" width="228" height="40" rx="6" fill="#16324f"/>
+  <text x="133" y="225" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Ângulo / Eixo</text>
+  <text x="355" y="225" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Medição ANTES</text>
+  <text x="584" y="225" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Referência do veículo</text>
+  <text x="818" y="225" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Medição DEPOIS</text>
+
+  <!-- Linha 1: Convergência -->
+  <rect x="28" y="248" width="210" height="68" rx="8" fill="#e0e7ff"/>
+  <text x="44" y="276" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Convergência</text>
+  <text x="44" y="296" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Dianteira (esq. / dir. / total)</text>
+  <rect x="246" y="248" width="218" height="68" rx="8" fill="#fee2e2"/>
+  <text x="355" y="276" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#991b1b">Fora da faixa</text>
+  <text x="355" y="296" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Mostra como o carro entrou</text>
+  <rect x="472" y="248" width="224" height="68" rx="8" fill="#fef3c7"/>
+  <text x="584" y="276" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Mínimo — Alvo — Máximo</text>
+  <text x="584" y="296" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Conforme manual / banco técnico</text>
+  <rect x="704" y="248" width="228" height="68" rx="8" fill="#dcfce7"/>
+  <text x="818" y="276" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#166534">Dentro da tolerância</text>
+  <text x="818" y="296" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Conferir simetria entre lados</text>
+
+  <!-- Linha 2: Câmber e Cáster -->
+  <rect x="28" y="324" width="210" height="68" rx="8" fill="#e0e7ff"/>
+  <text x="44" y="352" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Câmber e Cáster</text>
+  <text x="44" y="372" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Lado esquerdo e direito</text>
+  <rect x="246" y="324" width="218" height="68" rx="8" fill="#fef3c7"/>
+  <text x="355" y="352" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Leitura registrada</text>
+  <text x="355" y="372" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Sinaliza diferença entre lados</text>
+  <rect x="472" y="324" width="224" height="68" rx="8" fill="#fef3c7"/>
+  <text x="584" y="352" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Faixa + diferença máx.</text>
+  <text x="584" y="372" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Verificar se há ajuste de fábrica</text>
+  <rect x="704" y="324" width="228" height="68" rx="8" fill="#dbeafe"/>
+  <text x="818" y="352" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Ajustado ou justificado</text>
+  <text x="818" y="372" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Se fixo, pedir parecer escrito</text>
+
+  <!-- Linha 3: Eixo traseiro -->
+  <rect x="28" y="400" width="210" height="68" rx="8" fill="#e0e7ff"/>
+  <text x="44" y="428" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Eixo traseiro</text>
+  <text x="44" y="448" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Quando o equipamento lê</text>
+  <rect x="246" y="400" width="218" height="68" rx="8" fill="#dbeafe"/>
+  <text x="355" y="428" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Leitura de referência</text>
+  <text x="355" y="448" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Afeta o ângulo de impulso</text>
+  <rect x="472" y="400" width="224" height="68" rx="8" fill="#fef3c7"/>
+  <text x="584" y="428" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Conforme projeto do eixo</text>
+  <text x="584" y="448" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Eixo rígido costuma ser fixo</text>
+  <rect x="704" y="400" width="228" height="68" rx="8" fill="#dcfce7"/>
+  <text x="818" y="428" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#166534">Explicado ao motorista</text>
+  <text x="818" y="448" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Desvio exige checar suspensão</text>
+
+  <!-- Rodapé -->
+  <rect x="28" y="486" width="904" height="82" rx="10" fill="#16324f"/>
+  <text x="48" y="512" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="700" fill="#f8fafc">O que pedir para a oficina anotar ou explicar na entrega:</text>
+  <text x="48" y="535" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">1) Quais ângulos foram efetivamente ajustados;  2) Se algum item ficou fora da faixa e qual componente impediu a correção;</text>
+  <text x="48" y="555" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">3) Cópia impressa ou foto legível do laudo completo para comparar na próxima revisão.</text>
+</svg>

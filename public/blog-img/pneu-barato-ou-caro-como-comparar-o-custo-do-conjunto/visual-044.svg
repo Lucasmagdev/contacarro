@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t44 d44">
+  <title id="t44">Diagrama do preço anunciado do pneu até o custo do conjunto instalado</title>
+  <desc id="d44">Fluxo em camadas mostrando todos os componentes que somam do preço unitário do pneu até o custo total do conjunto instalado, junto da base técnica obrigatória de comparação.</desc>
+  <rect width="960" height="540" rx="16" fill="#f8fafc"/>
+  <rect x="28" y="22" width="904" height="72" rx="12" fill="#16324f"/>
+  <text x="52" y="53" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Do preço do pneu ao custo real do conjunto instalado</text>
+  <text x="52" y="77" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Comparar apenas o valor unitário anunciado distorce a conta quando frete, montagem e serviços ficam fora do pacote.</text>
+
+  <!-- Ponte acumulativa (5 passos + total) -->
+  <!-- Passo 1 -->
+  <rect x="28" y="132" width="136" height="176" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="96" y="158" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">1. Pneus</text>
+  <text x="96" y="186" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Preço unitário</text>
+  <text x="96" y="204" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">× quantidade</text>
+  <text x="96" y="222" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">(2 ou 4 itens)</text>
+  <text x="96" y="264" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Mesma medida</text>
+  <text x="96" y="280" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">e índices</text>
+
+  <text x="176" y="226" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#16324f">+</text>
+
+  <!-- Passo 2 -->
+  <rect x="188" y="132" width="128" height="176" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="252" y="158" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">2. Frete</text>
+  <text x="252" y="186" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Entrega em casa,</text>
+  <text x="252" y="204" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">retirada ou envio</text>
+  <text x="252" y="222" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">à loja parceira</text>
+  <text x="252" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Peso encarece</text>
+
+  <text x="328" y="226" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#16324f">+</text>
+
+  <!-- Passo 3 -->
+  <rect x="340" y="132" width="136" height="176" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="408" y="158" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">3. Montagem</text>
+  <text x="408" y="186" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Desmontar antigos,</text>
+  <text x="408" y="204" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">montar novos e</text>
+  <text x="408" y="222" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">trocar válvulas</text>
+  <text x="408" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Checar por roda</text>
+
+  <text x="488" y="226" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#16324f">+</text>
+
+  <!-- Passo 4 -->
+  <rect x="500" y="132" width="136" height="176" rx="10" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="568" y="158" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">4. Serviços</text>
+  <text x="568" y="186" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Balanceamento das</text>
+  <text x="568" y="204" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">rodas e alinhamento</text>
+  <text x="568" y="222" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">quando indicado</text>
+  <text x="568" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Pedir itemizado</text>
+
+  <text x="648" y="226" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#16324f">=</text>
+
+  <!-- Total -->
+  <rect x="660" y="118" width="272" height="204" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="2"/>
+  <text x="796" y="150" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">CUSTO DO CONJUNTO</text>
+  <text x="796" y="172" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#166534">INSTALADO NO CARRO</text>
+  <line x1="684" y1="188" x2="908" y2="188" stroke="#16324f" stroke-width="1"/>
+  <text x="680" y="214" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Permite comparar loja física</text>
+  <text x="680" y="232" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">  e compra online na mesma base</text>
+  <text x="680" y="256" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Evita surpresa no balcão</text>
+  <text x="680" y="280" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Inclui descarte dos pneus</text>
+  <text x="680" y="298" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">  usados (conferir se é gratuito)</text>
+
+  <!-- Faixa inferior: Base técnica obrigatória -->
+  <rect x="28" y="348" width="904" height="164" rx="12" fill="#16324f"/>
+  <text x="52" y="378" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Antes de comparar preço, iguale a base técnica (sem ela a conta não é equivalente):</text>
+
+  <rect x="52" y="396" width="272" height="94" rx="8" fill="#dbeafe"/>
+  <text x="68" y="420" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Medida e índices do manual</text>
+  <text x="68" y="442" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Largura, perfil, aro, índice de carga</text>
+  <text x="68" y="460" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">e símbolo de velocidade compatíveis</text>
+  <text x="68" y="478" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">com o especificado pelo fabricante.</text>
+
+  <rect x="344" y="396" width="272" height="94" rx="8" fill="#fef3c7"/>
+  <text x="360" y="420" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Etiqueta Inmetro / PBE</text>
+  <text x="360" y="442" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Compare as notas oficiais de</text>
+  <text x="360" y="460" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">resistência ao rolamento, aderência</text>
+  <text x="360" y="478" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">em pista molhada e ruído externo.</text>
+
+  <rect x="636" y="396" width="272" height="94" rx="8" fill="#dcfce7"/>
+  <text x="652" y="420" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Garantia e condições</text>
+  <text x="652" y="442" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Verifique selo de certificação, nota</text>
+  <text x="652" y="460" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">fiscal, política de troca e prazo de</text>
+  <text x="652" y="478" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">garantia do fabricante no Brasil.</text>
+</svg>

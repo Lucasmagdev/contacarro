@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t076 d076">
+  <title id="t076">Fluxo de separação de fatura única de tag por placa mascarada</title>
+  <desc id="d076">Fluxo mostrando como uma fatura única hipotética de R$ 214,00 é filtrada por placa mascarada e identificador da tag para separar gastos de dois veículos e mensalidades.</desc>
+  <rect width="960" height="560" fill="#f8fafc" rx="16"/>
+  <rect x="28" y="24" width="904" height="66" fill="#16324f" rx="12"/>
+  <text x="48" y="54" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700">Fluxo: do extrato único ao rateio por placa mascarada</text>
+  <text x="48" y="76" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Exemplo ilustrativo de fatura mensal de R$ 214,00 com dois veículos vinculados à mesma conta</text>
+
+  <!-- Caixa 1: Fatura única -->
+  <rect x="28" y="166" width="210" height="200" fill="#ffffff" stroke="#16324f" stroke-width="2" rx="12"/>
+  <rect x="28" y="166" width="210" height="40" fill="#16324f" rx="12"/>
+  <text x="133" y="191" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">1. Extrato único</text>
+  <text x="44" y="232" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Total da fatura mensal:</text>
+  <text x="44" y="260" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700">R$ 214,00</text>
+  <text x="44" y="292" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Pedágios dos 2 carros</text>
+  <text x="44" y="314" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Estacionamentos</text>
+  <text x="44" y="336" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Mensalidades das tags</text>
+
+  <!-- Seta 1 -> 2 -->
+  <line x1="238" y1="266" x2="292" y2="266" stroke="#16324f" stroke-width="3"/>
+  <polygon points="292,260 304,266 292,272" fill="#16324f"/>
+
+  <!-- Caixa 2: Filtro -->
+  <rect x="304" y="166" width="220" height="200" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2" rx="12"/>
+  <text x="414" y="198" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">2. Filtro no extrato</text>
+  <rect x="322" y="216" width="184" height="42" fill="#ffffff" rx="8"/>
+  <text x="414" y="241" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">Placa mascarada</text>
+  <rect x="322" y="268" width="184" height="42" fill="#ffffff" rx="8"/>
+  <text x="414" y="293" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">ID / número da tag</text>
+  <text x="414" y="338" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Separar lançamentos diretos</text>
+  <text x="414" y="354" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">das tarifas fixas da conta</text>
+
+  <!-- Setas 2 -> 3 -->
+  <line x1="524" y1="210" x2="588" y2="164" stroke="#16324f" stroke-width="3"/>
+  <polygon points="584,159 598,158 591,170" fill="#16324f"/>
+
+  <line x1="524" y1="266" x2="588" y2="266" stroke="#16324f" stroke-width="3"/>
+  <polygon points="588,260 600,266 588,272" fill="#16324f"/>
+
+  <line x1="524" y1="322" x2="588" y2="380" stroke="#16324f" stroke-width="3"/>
+  <polygon points="591,374 598,387 584,385" fill="#16324f"/>
+
+  <!-- Saída A: Carro 1 -->
+  <rect x="600" y="112" width="332" height="106" fill="#dbeafe" stroke="#16324f" rx="10"/>
+  <text x="618" y="138" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">Carro A — Placa ***-1A23</text>
+  <text x="618" y="160" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Pedágios (R$ 68,00) + Estacionamento (R$ 20,00)</text>
+  <text x="618" y="180" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">+ Mensalidade da tag (R$ 20,00)</text>
+  <text x="618" y="204" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">Subtotal Carro A: R$ 108,00</text>
+
+  <!-- Saída B: Carro 2 -->
+  <rect x="600" y="232" width="332" height="106" fill="#dcfce7" stroke="#16a34a" rx="10"/>
+  <text x="618" y="258" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">Carro B — Placa ***-9B87</text>
+  <text x="618" y="280" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Pedágios (R$ 86,00) + Estacionamento (R$ 0,00)</text>
+  <text x="618" y="300" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">+ Mensalidade da tag (R$ 20,00)</text>
+  <text x="618" y="324" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">Subtotal Carro B: R$ 106,00</text>
+
+  <!-- Saída C: Divergências -->
+  <rect x="600" y="352" width="332" height="94" fill="#fef3c7" stroke="#d97706" rx="10"/>
+  <text x="618" y="378" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">Itens sem placa ou divergentes</text>
+  <text x="618" y="400" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Se houver lançamento sem identificação ou</text>
+  <text x="618" y="418" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">associado ao carro errado, abrir protocolo</text>
+  <text x="618" y="436" fill="#92400e" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">na operadora antes de fechar o rateio.</text>
+
+  <!-- Fechamento -->
+  <rect x="28" y="468" width="904" height="68" fill="#ffffff" stroke="#cbd5e1" rx="12"/>
+  <text x="48" y="496" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Prova dos nove do fechamento: R$ 108,00 (***-1A23) + R$ 106,00 (***-9B87) = R$ 214,00</text>
+  <text x="48" y="518" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">A soma das partes deve fechar exatamente com o valor cobrado na fatura única antes de arquivar o mês.</text>
+</svg>

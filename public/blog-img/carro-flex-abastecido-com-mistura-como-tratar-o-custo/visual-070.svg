@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t070 d070">
+  <title id="t070">Entradas conhecidas e composição não observada em tanque flex misto</title>
+  <desc id="d070">Diagrama em duas colunas comparando os dados comprovados do abastecimento que permitem calcular o custo por quilômetro do ciclo misto com as variáveis desconhecidas que impedem atribuir o rendimento a um combustível puro.</desc>
+  <defs>
+    <marker id="arr70" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16324f"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="#f8fafc" rx="12"/>
+  <rect x="24" y="20" width="912" height="58" rx="10" fill="#16324f"/>
+  <text x="480" y="47" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700" fill="#ffffff">Tanque flex com mistura: o que você conhece vs. o que é incerto</text>
+  <text x="480" y="67" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">Separe o custo financeiro real do ciclo da estimativa de consumo por combustível puro</text>
+
+  <!-- Left panel: Known -->
+  <rect x="36" y="100" width="420" height="270" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="36" y="100" width="420" height="44" rx="12" fill="#16324f"/>
+  <text x="246" y="127" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Entradas conhecidas (comprovadas)</text>
+
+  <rect x="56" y="160" width="380" height="54" rx="8" fill="#ffffff" stroke="#16324f" stroke-width="1"/>
+  <text x="72" y="182" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Valor pago no caixa (R$)</text>
+  <text x="72" y="201" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Registrado na nota fiscal ou cupom de cada parada.</text>
+
+  <rect x="56" y="226" width="380" height="54" rx="8" fill="#ffffff" stroke="#16324f" stroke-width="1"/>
+  <text x="72" y="248" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Litros abastecidos (L)</text>
+  <text x="72" y="267" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Volume exato que entrou na bomba em cada abastecimento.</text>
+
+  <rect x="56" y="292" width="380" height="54" rx="8" fill="#ffffff" stroke="#16324f" stroke-width="1"/>
+  <text x="72" y="314" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Distância percorrida (km)</text>
+  <text x="72" y="333" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Diferença do odômetro entre dois tanques cheios.</text>
+
+  <!-- Right panel: Unknown -->
+  <rect x="504" y="100" width="420" height="270" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="504" y="100" width="420" height="44" rx="12" fill="#475569"/>
+  <text x="714" y="127" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Composição não observada (incerta)</text>
+
+  <rect x="524" y="160" width="380" height="54" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="540" y="182" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Volume residual anterior no tanque</text>
+  <text x="540" y="201" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">O marcador do painel não mede litros exatos restantes.</text>
+
+  <rect x="524" y="226" width="380" height="54" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="540" y="248" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Proporção real etanol / gasolina</text>
+  <text x="540" y="267" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">A mistura muda a cada reposição parcial ou troca de tipo.</text>
+
+  <rect x="524" y="292" width="380" height="54" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="540" y="314" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Fase de adaptação da injeção</text>
+  <text x="540" y="333" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">O módulo ajusta a queima após a entrada do novo combustível.</text>
+
+  <!-- Arrows down to conclusions -->
+  <line x1="246" y1="370" x2="246" y2="408" stroke="#16324f" stroke-width="2" marker-end="url(#arr70)"/>
+  <line x1="714" y1="370" x2="714" y2="408" stroke="#16324f" stroke-width="2" marker-end="url(#arr70)"/>
+
+  <!-- Bottom boxes -->
+  <rect x="36" y="412" width="420" height="84" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="246" y="438" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">O que você PODE calcular com rigor</text>
+  <text x="246" y="460" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Gasto financeiro total e R$/km do ciclo misto</text>
+  <text x="246" y="480" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Consumo médio (km/L) daquele ciclo misto</text>
+
+  <rect x="504" y="412" width="420" height="84" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="714" y="438" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">O que NÃO deve fazer com esse número</text>
+  <text x="714" y="460" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Atribuir o km/L do ciclo a etanol puro ou gasolina pura</text>
+  <text x="714" y="480" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Decidir qual combustível compensa usando ciclo misto</text>
+
+  <text x="480" y="520" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">ContaCarro • Modelo conceitual para controle financeiro de veículos flex.</text>
+</svg>

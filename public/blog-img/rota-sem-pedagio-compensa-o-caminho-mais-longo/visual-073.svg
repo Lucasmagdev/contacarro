@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t073 d073">
+  <title id="t073">Comparativo entre rota com pedágio e rota sem pedágio</title>
+  <desc id="d073">Diagrama de duas rotas hipotéticas mostrando distância, consumo, combustível, pedágio, tempo estimado e resultado financeiro em dois cenários de consumo.</desc>
+  <rect width="960" height="560" fill="#f8fafc" rx="16"/>
+  <rect x="28" y="24" width="904" height="66" fill="#16324f" rx="12"/>
+  <text x="48" y="54" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700">Rota com pedágio vs. rota sem pedágio (cenário ilustrativo)</text>
+  <text x="48" y="76" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Exemplo hipotético com combustível a R$ 6,00/L para demonstrar o peso da distância e do consumo</text>
+
+  <!-- Rota A -->
+  <rect x="28" y="110" width="436" height="310" fill="#ffffff" stroke="#16324f" stroke-width="2" rx="12"/>
+  <rect x="28" y="110" width="436" height="44" fill="#dbeafe" rx="12"/>
+  <text x="48" y="138" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Rota A: rodovia pedagiada (direta)</text>
+
+  <circle cx="64" cy="184" r="10" fill="#16324f"/>
+  <line x1="74" y1="184" x2="416" y2="184" stroke="#16324f" stroke-width="4"/>
+  <circle cx="426" cy="184" r="10" fill="#16324f"/>
+  <rect x="206" y="168" width="84" height="30" fill="#fef3c7" stroke="#d97706" rx="6"/>
+  <text x="248" y="188" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">Pedágio</text>
+
+  <rect x="48" y="214" width="188" height="52" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+  <text x="60" y="234" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Distância total</text>
+  <text x="60" y="255" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">120 km</text>
+
+  <rect x="256" y="214" width="188" height="52" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+  <text x="268" y="234" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Tempo estimado</text>
+  <text x="268" y="255" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">1h30</text>
+
+  <rect x="48" y="280" width="188" height="52" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+  <text x="60" y="300" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Combustível (12 km/L)</text>
+  <text x="60" y="321" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">10 L = R$ 60,00</text>
+
+  <rect x="256" y="280" width="188" height="52" fill="#fef3c7" stroke="#f59e0b" rx="8"/>
+  <text x="268" y="300" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Pedágio hipotético</text>
+  <text x="268" y="321" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">R$ 24,00</text>
+
+  <rect x="48" y="346" width="396" height="56" fill="#dcfce7" stroke="#16a34a" rx="8"/>
+  <text x="64" y="370" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">Custo direto total (combustível + pedágio)</text>
+  <text x="64" y="392" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">R$ 84,00</text>
+
+  <!-- Rota B -->
+  <rect x="496" y="110" width="436" height="310" fill="#ffffff" stroke="#16324f" stroke-width="2" rx="12"/>
+  <rect x="496" y="110" width="436" height="44" fill="#e0e7ff" rx="12"/>
+  <text x="516" y="138" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Rota B: desvio sem pedágio (+36 km)</text>
+
+  <circle cx="532" cy="184" r="10" fill="#16324f"/>
+  <path d="M542 184 Q714 148 884 184" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="8 6"/>
+  <circle cx="894" cy="184" r="10" fill="#16324f"/>
+  <text x="714" y="196" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">Trecho maior (+45 min)</text>
+
+  <rect x="516" y="214" width="188" height="52" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+  <text x="528" y="234" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Distância total</text>
+  <text x="528" y="255" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">156 km (+36 km)</text>
+
+  <rect x="724" y="214" width="188" height="52" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+  <text x="736" y="234" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Tempo estimado</text>
+  <text x="736" y="255" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">2h15 (+45 min)</text>
+
+  <rect x="516" y="280" width="396" height="52" fill="#dcfce7" stroke="#16a34a" rx="8"/>
+  <text x="528" y="300" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Se mantiver 12 km/L (13 L × R$ 6,00)</text>
+  <text x="528" y="321" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">R$ 78,00 (economiza R$ 6,00 em 45 min extras)</text>
+
+  <rect x="516" y="346" width="396" height="56" fill="#fee2e2" stroke="#dc2626" rx="8"/>
+  <text x="528" y="370" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Se o consumo cair para 10 km/L (15,6 L × R$ 6,00)</text>
+  <text x="528" y="392" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">R$ 93,60 (fica R$ 9,60 mais cara que a Rota A)</text>
+
+  <!-- Rodapé -->
+  <rect x="28" y="440" width="904" height="96" fill="#ffffff" stroke="#cbd5e1" rx="12"/>
+  <text x="48" y="468" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Antes de escolher o desvio, verifique quatro fatores fora da conta rápida:</text>
+  <text x="48" y="494" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">1. Condição do pavimento, sinalização e iluminação do trecho alternativo.</text>
+  <text x="48" y="516" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">2. Paradas urbanas, serras e trânsito que derrubam o consumo real, além do desgaste extra por km rodado.</text>
+</svg>

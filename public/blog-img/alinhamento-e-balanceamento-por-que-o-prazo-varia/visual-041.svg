@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t41 d41">
+  <title id="t41">Linha do atendimento de alinhamento e balanceamento com variáveis de duração</title>
+  <desc id="d41">Linha do tempo em cinco etapas do atendimento na oficina, mostrando o que acontece em cada fase e quais fatores ampliam o prazo final de entrega do veículo.</desc>
+  <rect width="960" height="540" rx="16" fill="#f8fafc"/>
+  <rect x="28" y="24" width="904" height="74" rx="12" fill="#16324f"/>
+  <text x="52" y="56" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Alinhamento e balanceamento: etapas do prazo na oficina</text>
+  <text x="52" y="81" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">O tempo total não depende só da máquina: fila de box, inspeção prévia e ajustes extras mudam a entrega.</text>
+
+  <!-- Linha conectora -->
+  <line x1="112" y1="168" x2="848" y2="168" stroke="#16324f" stroke-width="4" stroke-dasharray="8 6"/>
+
+  <!-- Etapa 1 -->
+  <circle cx="112" cy="168" r="24" fill="#16324f"/>
+  <text x="112" y="175" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">1</text>
+  <rect x="34" y="206" width="156" height="122" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="112" y="232" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Recepção e fila</text>
+  <text x="112" y="254" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Abertura da OS e</text>
+  <text x="112" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">espera por box ou</text>
+  <text x="112" y="290" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">rampa livre.</text>
+  <rect x="34" y="344" width="156" height="156" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+  <text x="112" y="368" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">O que alonga</text>
+  <text x="46" y="392" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Chegada sem hora</text>
+  <text x="46" y="410" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">  marcada</text>
+  <text x="46" y="432" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Picos de sábado e</text>
+  <text x="46" y="450" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">  véspera de feriado</text>
+  <text x="46" y="472" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Só uma rampa ativa</text>
+
+  <!-- Etapa 2 -->
+  <circle cx="296" cy="168" r="24" fill="#16324f"/>
+  <text x="296" y="175" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">2</text>
+  <rect x="218" y="206" width="156" height="122" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="296" y="232" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Inspeção prévia</text>
+  <text x="296" y="254" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Checagem de folgas,</text>
+  <text x="296" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">pneus, calibragem e</text>
+  <text x="296" y="290" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">condição das rodas.</text>
+  <rect x="218" y="344" width="156" height="156" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="296" y="368" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">O que alonga</text>
+  <text x="230" y="392" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Folga em terminal,</text>
+  <text x="230" y="410" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">  pivô ou bucha</text>
+  <text x="230" y="432" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Espera de aprovação</text>
+  <text x="230" y="450" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">  de reparo prévio</text>
+  <text x="230" y="472" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Roda empenada</text>
+
+  <!-- Etapa 3 -->
+  <circle cx="480" cy="168" r="24" fill="#16324f"/>
+  <text x="480" y="175" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">3</text>
+  <rect x="402" y="206" width="156" height="122" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="232" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Balanceamento</text>
+  <text x="480" y="254" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Retirada das rodas,</text>
+  <text x="480" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">medição na máquina</text>
+  <text x="480" y="290" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">e contrapesos.</text>
+  <rect x="402" y="344" width="156" height="156" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+  <text x="480" y="368" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">O que alonga</text>
+  <text x="414" y="392" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• 4 ou 5 rodas em vez</text>
+  <text x="414" y="410" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">  de apenas 2</text>
+  <text x="414" y="432" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Rodízio e troca de</text>
+  <text x="414" y="450" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">  válvulas juntos</text>
+  <text x="414" y="472" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Limpeza de cola</text>
+
+  <!-- Etapa 4 -->
+  <circle cx="664" cy="168" r="24" fill="#16324f"/>
+  <text x="664" y="175" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">4</text>
+  <rect x="586" y="206" width="156" height="122" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="664" y="232" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Alinhamento</text>
+  <text x="664" y="254" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Montagem dos sensores,</text>
+  <text x="664" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">leitura e ajuste dos</text>
+  <text x="664" y="290" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">ângulos reguláveis.</text>
+  <rect x="586" y="344" width="156" height="156" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="664" y="368" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">O que alonga</text>
+  <text x="598" y="392" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Eixo traseiro com</text>
+  <text x="598" y="410" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">  ajuste independente</text>
+  <text x="598" y="432" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Parafusos oxidados</text>
+  <text x="598" y="450" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">  ou travados</text>
+  <text x="598" y="472" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Centralizar volante</text>
+
+  <!-- Etapa 5 -->
+  <circle cx="848" cy="168" r="24" fill="#16324f"/>
+  <text x="848" y="175" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">5</text>
+  <rect x="770" y="206" width="156" height="122" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="848" y="232" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Conferência</text>
+  <text x="848" y="254" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Emissão do laudo,</text>
+  <text x="848" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">teste rápido quando</text>
+  <text x="848" y="290" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">necessário e entrega.</text>
+  <rect x="770" y="344" width="156" height="156" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.2"/>
+  <text x="848" y="368" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">O que alonga</text>
+  <text x="782" y="392" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Repetir leitura após</text>
+  <text x="782" y="410" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">  volante torto</text>
+  <text x="782" y="432" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Calibração de sensor</text>
+  <text x="782" y="450" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">  de ângulo (se houver)</text>
+  <text x="782" y="472" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">• Explicação do laudo</text>
+</svg>

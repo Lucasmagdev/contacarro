@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="t47 d47">
+  <title id="t47">Árvore de verificação antes de aprovar a troca de pneus aos pares</title>
+  <desc id="d47">Fluxograma em árvore de decisão mostrando os pontos a confirmar no manual do veículo, na compatibilidade técnica e na inspeção do conjunto antes de decidir entre trocar dois ou quatro pneus.</desc>
+  <rect width="960" height="580" fill="#f8fafc"/>
+  <rect x="28" y="22" width="904" height="70" rx="12" fill="#16324f"/>
+  <text x="52" y="52" fill="#f8fafc" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold">Árvore de verificação: trocar dois pneus ou o jogo completo?</text>
+  <text x="52" y="76" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Sequência de conferência baseada no manual do veículo e na condição real do conjunto atual</text>
+
+  <!-- Step 1: Manual -->
+  <rect x="250" y="112" width="460" height="66" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="138" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold">1. Conferir o manual do veículo</text>
+  <text x="480" y="160" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Há restrição para troca parcial (ex.: tração integral) ou regra de montagem?</text>
+
+  <!-- Branches from Step 1 -->
+  <line x1="360" y1="178" x2="210" y2="218" stroke="#16324f" stroke-width="2"/>
+  <line x1="600" y1="178" x2="660" y2="218" stroke="#16324f" stroke-width="2"/>
+
+  <!-- Left branch: Restriction -->
+  <rect x="44" y="218" width="320" height="84" rx="10" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="204" y="244" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold">Manual exige conjunto uniforme</text>
+  <text x="204" y="264" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Seguir o limite de diferença indicado</text>
+  <text x="204" y="282" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">pela montadora e validar com técnico.</text>
+
+  <!-- Right branch: Step 2 Compatibility -->
+  <rect x="420" y="218" width="496" height="84" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="668" y="244" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold">2. Conferir especificação dos 2 pneus mantidos</text>
+  <text x="668" y="264" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Medida, índice de carga, símbolo de velocidade e tipo de construção</text>
+  <text x="668" y="282" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">estão dentro do homologado para o carro e compatíveis no mesmo eixo?</text>
+
+  <!-- Branches from Step 2 -->
+  <line x1="668" y1="302" x2="668" y2="338" stroke="#16324f" stroke-width="2"/>
+
+  <!-- Step 3: Physical condition -->
+  <rect x="380" y="338" width="536" height="74" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="648" y="364" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold">3. Avaliar condição real dos 2 pneus que ficam</text>
+  <text x="648" y="384" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Sulco acima do TWI, desgaste uniforme, sem bolhas, cortes ou deformação?</text>
+  <text x="648" y="401" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Conferir também a etiqueta Inmetro/PBE e a posição recomendada no manual.</text>
+
+  <!-- Final outcomes -->
+  <line x1="510" y1="412" x2="270" y2="452" stroke="#16324f" stroke-width="2"/>
+  <line x1="760" y1="412" x2="720" y2="452" stroke="#16324f" stroke-width="2"/>
+
+  <rect x="44" y="452" width="420" height="84" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="254" y="478" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold">Tudo confirmado: aprovar troca em par</text>
+  <text x="254" y="498" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Montar conforme orientação do manual/fabricante,</text>
+  <text x="254" y="516" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">registrar DOT, posição, km e conferir alinhamento.</text>
+
+  <rect x="496" y="452" width="420" height="84" rx="10" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="706" y="478" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold">Há dano, desgaste limite ou incompatibilidade</text>
+  <text x="706" y="498" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Reavaliar orçamento para os 4 pneus e investigar</text>
+  <text x="706" y="516" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">possível causa mecânica antes de rodar com novos.</text>
+
+  <text x="480" y="562" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Roteiro de verificação documental e visual; não substitui a orientação específica do manual do veículo nem laudo técnico.</text>
+</svg>

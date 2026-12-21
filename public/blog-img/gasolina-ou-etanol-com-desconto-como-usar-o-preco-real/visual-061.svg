@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t061 d061">
+  <title id="t061">Fluxo do preço anunciado ao valor líquido elegível</title>
+  <desc id="d061">Fluxograma em cinco etapas mostrando como sair do preço anunciado na placa até o custo real por quilômetro: preço na bomba, conferência de regras da oferta, aplicação do desconto garantido, preço líquido por litro e divisão pelo consumo próprio.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <text x="48" y="54" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#16324f">Do preço anunciado ao valor líquido elegível</text>
+  <text x="48" y="82" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">Fluxo de conferência antes de comparar gasolina e etanol com desconto (valores ilustrativos)</text>
+
+  <!-- Step 1 -->
+  <rect x="48" y="118" width="160" height="175" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="64" y="148" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">1. Preço na bomba</text>
+  <text x="64" y="176" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Anote o valor cheio</text>
+  <text x="64" y="194" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">sem promoções.</text>
+  <rect x="64" y="218" width="128" height="56" rx="8" fill="#f8fafc"/>
+  <text x="74" y="242" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Ex.: R$ 6,00/L</text>
+  <text x="74" y="262" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">40 L = R$ 240,00</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="208" y1="205" x2="234" y2="205" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="234,199 246,205 234,211" fill="#16324f"/>
+
+  <!-- Step 2 -->
+  <rect x="248" y="118" width="168" height="175" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="264" y="148" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">2. Regras da oferta</text>
+  <text x="264" y="174" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">- Teto de litros ou R$</text>
+  <text x="264" y="194" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">- Meio de pagamento</text>
+  <text x="264" y="214" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">- Validade do cupom</text>
+  <rect x="264" y="228" width="136" height="46" rx="8" fill="#f8fafc"/>
+  <text x="274" y="248" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Ex.: R$ 0,25/L</text>
+  <text x="274" y="265" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">teto de 30 litros</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="416" y1="205" x2="442" y2="205" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="442,199 454,205 442,211" fill="#16324f"/>
+
+  <!-- Step 3 -->
+  <rect x="456" y="118" width="168" height="175" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="472" y="148" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">3. Benefício real</text>
+  <text x="472" y="174" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Abata só o que entra</text>
+  <text x="472" y="192" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">de fato e sem taxas</text>
+  <text x="472" y="210" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">nesta compra.</text>
+  <rect x="472" y="228" width="136" height="46" rx="8" fill="#f8fafc"/>
+  <text x="482" y="248" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">30 L x R$ 0,25</text>
+  <text x="482" y="265" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">= R$ 7,50 abatidos</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="624" y1="205" x2="650" y2="205" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="650,199 662,205 650,211" fill="#16324f"/>
+
+  <!-- Step 4 -->
+  <rect x="664" y="118" width="248" height="175" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="680" y="148" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">4. Preço líquido e custo/km</text>
+  <text x="680" y="174" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Total pago: R$ 232,50 / 40 L</text>
+  <text x="680" y="194" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Preço líquido: R$ 5,81/L</text>
+  <text x="680" y="216" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">(não R$ 5,75/L da placa)</text>
+  <rect x="680" y="228" width="216" height="46" rx="8" fill="#f8fafc"/>
+  <text x="690" y="248" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Divida pelo seu km/L real</text>
+  <text x="690" y="265" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Ex.: 5,8125 / 12,0 = R$ 0,48/km</text>
+
+  <!-- Bottom warning panel -->
+  <rect x="48" y="328" width="864" height="164" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.2"/>
+  <text x="72" y="362" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Três filtros que evitam conta distorcida</text>
+  <rect x="72" y="382" width="256" height="86" rx="8" fill="#f8fafc"/>
+  <text x="86" y="406" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Cashback com prazo</text>
+  <text x="86" y="426" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Se o crédito expirar ou exigir</text>
+  <text x="86" y="442" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">compra mínima que você não</text>
+  <text x="86" y="458" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">fará, conte como R$ 0,00.</text>
+
+  <rect x="352" y="382" width="256" height="86" rx="8" fill="#f8fafc"/>
+  <text x="366" y="406" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Taxa do pagamento</text>
+  <text x="366" y="426" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Diferença de preço no crédito,</text>
+  <text x="366" y="442" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">juros ou anuidade reduzem o</text>
+  <text x="366" y="458" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">desconto efetivo na bomba.</text>
+
+  <rect x="632" y="382" width="256" height="86" rx="8" fill="#f8fafc"/>
+  <text x="646" y="406" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Consumo do seu carro</text>
+  <text x="646" y="426" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Use o preço líquido de ambos</text>
+  <text x="646" y="442" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">os combustíveis com a média</text>
+  <text x="646" y="458" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">que seu veículo faz na rotina.</text>
+</svg>

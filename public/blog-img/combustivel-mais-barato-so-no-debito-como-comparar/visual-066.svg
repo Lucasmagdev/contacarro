@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-066 desc-066">
+  <title id="title-066">Tabela visual de ofertas de combustível por meio de pagamento</title>
+  <desc id="desc-066">Tabela comparativa visual lado a lado para um abastecimento hipotético de 40 litros comparando três condições: débito, Pix ou dinheiro a R$ 5,85 por litro totalizando R$ 234,00; cartão de crédito à vista a R$ 6,05 por litro totalizando R$ 242,00; e aplicativo do posto com cadastro a R$ 5,79 por litro totalizando R$ 231,60.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <text x="48" y="52" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#16324f">Preço por meio de pagamento: comparação lado a lado</text>
+  <text x="48" y="80" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">Cenário ilustrativo para o mesmo abastecimento de 40 litros no mesmo posto (valores hipotéticos)</text>
+
+  <!-- Table Header -->
+  <rect x="48" y="106" width="864" height="46" rx="8" fill="#16324f"/>
+  <text x="68" y="135" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Meio de pagamento</text>
+  <text x="275" y="135" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Preço/L</text>
+  <text x="385" y="135" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Total (40 L)</text>
+  <text x="515" y="135" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Diferença vs. débito</text>
+  <text x="695" y="135" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Condição efetiva</text>
+
+  <!-- Row 1: Debito / Pix / Dinheiro -->
+  <rect x="48" y="162" width="864" height="92" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="68" y="198" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Débito / Pix / Dinheiro</text>
+  <text x="68" y="222" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Referência à vista na bomba</text>
+  <text x="275" y="208" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#16324f">R$ 5,85</text>
+  <text x="385" y="208" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#16324f">R$ 234,00</text>
+  <text x="515" y="208" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">Base (R$ 0,00)</text>
+  <text x="695" y="198" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Saída imediata de caixa;</text>
+  <text x="695" y="218" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">sem cadastro em app.</text>
+
+  <!-- Row 2: Credito a vista -->
+  <rect x="48" y="266" width="864" height="92" rx="10" fill="#fee2e2" stroke="#16324f" stroke-width="1.2"/>
+  <text x="68" y="302" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Cartão de crédito</text>
+  <text x="68" y="326" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Preço de tabela sem desconto</text>
+  <text x="275" y="312" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#16324f">R$ 6,05</text>
+  <text x="385" y="312" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#16324f">R$ 242,00</text>
+  <text x="515" y="312" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">+R$ 8,00 (+R$ 0,20/L)</text>
+  <text x="695" y="302" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Pagamento na fatura;</text>
+  <text x="695" y="322" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">exige conferir valor total.</text>
+
+  <!-- Row 3: App do posto -->
+  <rect x="48" y="370" width="864" height="92" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.2"/>
+  <text x="68" y="406" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">App / clube do posto</text>
+  <text x="68" y="430" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Preço promocional condicionado</text>
+  <text x="275" y="416" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#16324f">R$ 5,79</text>
+  <text x="385" y="416" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700" fill="#16324f">R$ 231,60</text>
+  <text x="515" y="416" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">-R$ 2,40 (-R$ 0,06/L)</text>
+  <text x="695" y="406" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Sujeito a limite de litros,</text>
+  <text x="695" y="426" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">cadastro e regras vigentes.</text>
+
+  <!-- Footer Note -->
+  <rect x="48" y="476" width="864" height="44" rx="8" fill="#fef3c7"/>
+  <text x="68" y="503" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Impacto em 4 tanques/mês (160 L): R$ 936,00 no débito vs. R$ 968,00 no crédito (diferença de R$ 32,00 no mês).</text>
+</svg>

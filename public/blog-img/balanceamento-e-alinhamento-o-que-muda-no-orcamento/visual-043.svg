@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t43 d43">
+  <title id="t43">Quadro comparativo entre alinhamento e balanceamento no orçamento</title>
+  <desc id="d43">Comparação visual lado a lado entre alinhamento e balanceamento mostrando problema avaliado, operação realizada, forma de cobrança e extras que alteram o orçamento.</desc>
+  <rect width="960" height="540" rx="16" fill="#f8fafc"/>
+  <rect x="28" y="22" width="904" height="70" rx="12" fill="#16324f"/>
+  <text x="52" y="52" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Alinhamento x Balanceamento: o que muda no orçamento</text>
+  <text x="52" y="75" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Serviços complementares que resolvem causas distintas e costumam ter critérios diferentes de cobrança.</text>
+
+  <!-- Coluna Esquerda: Alinhamento -->
+  <rect x="28" y="108" width="440" height="404" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="28" y="108" width="440" height="46" rx="12" fill="#16324f"/>
+  <text x="248" y="137" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">ALINHAMENTO (Geometria)</text>
+
+  <rect x="46" y="168" width="404" height="72" rx="8" fill="#f8fafc"/>
+  <text x="62" y="191" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Problema avaliado</text>
+  <text x="62" y="211" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Ângulos das rodas em relação ao solo e ao eixo do carro</text>
+  <text x="62" y="228" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">(volante desalinhado, carro puxando, desgaste irregular).</text>
+
+  <rect x="46" y="250" width="404" height="72" rx="8" fill="#f8fafc"/>
+  <text x="62" y="273" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Operação no box</text>
+  <text x="62" y="293" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Leitura nos sensores na rampa e regulagem dos pontos</text>
+  <text x="62" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">previstos pelo fabricante, com laudo de antes e depois.</text>
+
+  <rect x="46" y="332" width="404" height="72" rx="8" fill="#dcfce7"/>
+  <text x="62" y="355" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Como costuma ser cobrado</text>
+  <text x="62" y="375" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Por serviço (eixo dianteiro ou 4 rodas, conforme projeto</text>
+  <text x="62" y="392" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">da suspensão do modelo).</text>
+
+  <rect x="46" y="414" width="404" height="82" rx="8" fill="#fef3c7"/>
+  <text x="62" y="437" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Extras que exigem diagnóstico</text>
+  <text x="62" y="457" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Troca de terminais, pivôs ou buchas com folga; ajuste</text>
+  <text x="62" y="474" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">adicional de câmber/cáster apenas quando justificável.</text>
+
+  <!-- Coluna Direita: Balanceamento -->
+  <rect x="492" y="108" width="440" height="404" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="492" y="108" width="440" height="46" rx="12" fill="#16324f"/>
+  <text x="712" y="137" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#f8fafc">BALANCEAMENTO (Roda + Pneu)</text>
+
+  <rect x="510" y="168" width="404" height="72" rx="8" fill="#f8fafc"/>
+  <text x="526" y="191" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Problema avaliado</text>
+  <text x="526" y="211" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Distribuição desigual de massa no conjunto roda/pneu</text>
+  <text x="526" y="228" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">(trepidação no volante ou na carroceria em velocidade).</text>
+
+  <rect x="510" y="250" width="404" height="72" rx="8" fill="#f8fafc"/>
+  <text x="526" y="273" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Operação no box</text>
+  <text x="526" y="293" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Desmontagem das rodas, giro na balanceadora e aplicação</text>
+  <text x="526" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">de contrapesos (de garra ou adesivos) até zerar desvio.</text>
+
+  <rect x="510" y="332" width="404" height="72" rx="8" fill="#dcfce7"/>
+  <text x="526" y="355" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Como costuma ser cobrado</text>
+  <text x="526" y="375" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Por roda (2, 4 ou 5 rodas) ou em pacote fechado;</text>
+  <text x="526" y="392" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">conferir se os contrapesos já entram no valor.</text>
+
+  <rect x="510" y="414" width="404" height="82" rx="8" fill="#fee2e2"/>
+  <text x="526" y="437" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Extras que podem aparecer</text>
+  <text x="526" y="457" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Troca de válvulas (bicos), rodízio de pneus, desempenho</text>
+  <text x="526" y="474" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">de roda amassada ou cobrança por chumbo adesivo.</text>
+</svg>

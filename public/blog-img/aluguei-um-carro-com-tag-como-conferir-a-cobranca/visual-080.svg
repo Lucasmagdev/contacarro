@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="t80 d80">
+  <title id="t80">Decomposição da fatura de pedágio com tag em carro alugado</title>
+  <desc id="d80">Esquema visual decompondo a cobrança de tag enviada pela locadora em tarifa das concessionárias, taxa de serviço contratada e possíveis itens divergentes que exigem contestação.</desc>
+  <rect width="960" height="590" rx="16" fill="#f8fafc"/>
+  <rect x="28" y="24" width="904" height="66" rx="12" fill="#16324f"/>
+  <text x="480" y="53" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Carro alugado com tag: decomposição da cobrança da locadora</text>
+  <text x="480" y="77" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Separe cada bloco antes de pagar ou contestar para saber exatamente o que é tarifa e o que é serviço</text>
+
+  <!-- Barra superior: Valor total -->
+  <rect x="40" y="112" width="880" height="64" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="2"/>
+  <text x="480" y="140" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">TOTAL COBRADO PELA LOCADORA (FATURA / CARTÃO)</text>
+  <text x="480" y="161" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Pode chegar dias após a devolução por causa do prazo de repasse entre rodovia, operadora e locadora</text>
+
+  <!-- Linhas conectoras -->
+  <line x1="480" y1="176" x2="480" y2="202" stroke="#16324f" stroke-width="2"/>
+  <line x1="180" y1="202" x2="780" y2="202" stroke="#16324f" stroke-width="2"/>
+  <line x1="180" y1="202" x2="180" y2="224" stroke="#16324f" stroke-width="2"/>
+  <line x1="480" y1="202" x2="480" y2="224" stroke="#16324f" stroke-width="2"/>
+  <line x1="780" y1="202" x2="780" y2="224" stroke="#16324f" stroke-width="2"/>
+
+  <!-- Bloco 1: Tarifa de passagem -->
+  <rect x="40" y="224" width="280" height="214" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="180" y="252" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">1. Tarifa de passagem</text>
+  <text x="180" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#475569">(Repasse da concessionária)</text>
+  <rect x="56" y="288" width="248" height="132" rx="8" fill="#ffffff"/>
+  <text x="68" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Praça ou pórtico e rodovia</text>
+  <text x="68" y="332" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Data e horário da passagem</text>
+  <text x="68" y="354" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Valor oficial da categoria</text>
+  <text x="68" y="376" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Estacionamentos com tag</text>
+  <text x="68" y="402" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#475569">Cheque: bate com sua rota?</text>
+
+  <!-- Bloco 2: Taxa de serviço -->
+  <rect x="340" y="224" width="280" height="214" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="252" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">2. Taxa de serviço da tag</text>
+  <text x="480" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#475569">(Regra do contrato da locadora)</text>
+  <rect x="356" y="288" width="248" height="132" rx="8" fill="#ffffff"/>
+  <text x="368" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Diária de conveniência ou</text>
+  <text x="368" y="332" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Percentual/taxa por uso</text>
+  <text x="368" y="354" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Eventual teto por contrato</text>
+  <text x="368" y="376" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Regra de ativação da tag</text>
+  <text x="368" y="402" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#475569">Cheque: estava no contrato?</text>
+
+  <!-- Bloco 3: Itens contestáveis -->
+  <rect x="640" y="224" width="280" height="214" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="780" y="252" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">3. Alertas para contestar</text>
+  <text x="780" y="272" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#475569">(Divergências a comprovar)</text>
+  <rect x="656" y="288" width="248" height="132" rx="8" fill="#ffffff"/>
+  <text x="668" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#991b1b">• Passagem fora da locação</text>
+  <text x="668" y="332" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#991b1b">• Cobrança sem detalhamento</text>
+  <text x="668" y="354" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#991b1b">• Duplicidade (tag + cabine)</text>
+  <text x="668" y="376" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#991b1b">• Taxa não contratada</text>
+  <text x="668" y="402" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#991b1b">Ação: enviar contrato e recibos</text>
+
+  <!-- Faixa de documentos de prova -->
+  <rect x="40" y="464" width="880" height="96" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="480" y="492" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Documentos mínimos para conferir e contestar com segurança</text>
+  <text x="480" y="516" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">1) Contrato de locação com regras da tag  |  2) Vistoria de retirada e devolução (data, hora e placa)</text>
+  <text x="480" y="538" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">3) Demonstrativo detalhado da locadora  |  4) Recibos manuais ou comprovante de cartão se pagou na cabine</text>
+</svg>

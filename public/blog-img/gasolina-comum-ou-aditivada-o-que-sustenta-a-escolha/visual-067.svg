@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-067 desc-067">
+  <title id="title-067">Mapa de evidências: gasolina comum ou aditivada</title>
+  <desc id="desc-067">Mapa de evidências dividido em três pilares para decidir entre gasolina comum e aditivada: compatibilidade e especificação da ANP, evidências de benefício e limites segundo o manual do veículo, e impacto real no custo em um cenário ilustrativo de 45 litros com diferença de R$ 0,20 por litro.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="16"/>
+  <text x="48" y="52" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#16324f">Mapa de evidências: gasolina comum vs. aditivada</text>
+  <text x="48" y="80" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">Como separar especificação oficial, orientação do fabricante e diferença real na bomba</text>
+
+  <!-- Column 1: Compatibilidade / ANP -->
+  <rect x="48" y="108" width="276" height="332" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="48" y="108" width="276" height="48" rx="12" fill="#16324f"/>
+  <text x="68" y="138" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">1. Compatibilidade (ANP)</text>
+  <text x="66" y="182" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Mesma gasolina base</text>
+  <text x="66" y="202" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Ambas são Gasolina C com</text>
+  <text x="66" y="219" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">teor de etanol anidro vigente.</text>
+
+  <text x="66" y="254" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Mesma octanagem mínima</text>
+  <text x="66" y="274" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Exigência mínima IAD 87</text>
+  <text x="66" y="291" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">(aditivada não vira premium).</text>
+
+  <text x="66" y="326" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Manual manda na escolha</text>
+  <text x="66" y="346" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Verifique se o fabricante pede</text>
+  <text x="66" y="363" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">comum, aditivada ou premium.</text>
+
+  <rect x="64" y="384" width="244" height="40" rx="8" fill="#f8fafc"/>
+  <text x="76" y="409" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Critério: conformidade técnica</text>
+
+  <!-- Column 2: Beneficio e limites -->
+  <rect x="342" y="108" width="276" height="332" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="342" y="108" width="276" height="48" rx="12" fill="#16324f"/>
+  <text x="362" y="138" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">2. Benefício e limites</text>
+  <text x="360" y="182" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">O que o aditivo faz</text>
+  <text x="360" y="202" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Pacote detergente/dispersante</text>
+  <text x="360" y="219" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">ajuda no controle de depósitos.</text>
+
+  <text x="360" y="254" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">O que NÃO está garantido</text>
+  <text x="360" y="274" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Não há promessa universal de</text>
+  <text x="360" y="291" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">menor consumo ou potência.</text>
+
+  <text x="360" y="326" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Atenção à procedência</text>
+  <text x="360" y="346" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Fórmula varia por distribuidora;</text>
+  <text x="360" y="363" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">posto confiável pesa primeiro.</text>
+
+  <rect x="358" y="384" width="244" height="40" rx="8" fill="#f8fafc"/>
+  <text x="370" y="409" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Critério: manutenção preventiva</text>
+
+  <!-- Column 3: Custo ilustrativo -->
+  <rect x="636" y="108" width="276" height="332" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="636" y="108" width="276" height="48" rx="12" fill="#16324f"/>
+  <text x="656" y="138" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#f8fafc">3. Custo (hipotético)</text>
+  <text x="654" y="182" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Tanque de 45 litros</text>
+  <text x="654" y="204" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">Comum (R$ 5,90/L): R$ 265,50</text>
+  <text x="654" y="224" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">Aditivada (R$ 6,10/L): R$ 274,50</text>
+
+  <text x="654" y="258" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Diferença direta</text>
+  <text x="654" y="278" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">+R$ 0,20 por litro</text>
+  <text x="654" y="296" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">+R$ 9,00 por abastecimento</text>
+
+  <text x="654" y="330" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Em 3 tanques/mês (135 L)</text>
+  <text x="654" y="350" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">R$ 796,50 vs. R$ 823,50</text>
+  <text x="654" y="368" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Diferença mensal: +R$ 27,00</text>
+
+  <rect x="652" y="384" width="244" height="40" rx="8" fill="#f8fafc"/>
+  <text x="664" y="409" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Critério: preço real na nota</text>
+
+  <!-- Bottom decision strip -->
+  <rect x="48" y="464" width="864" height="96" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="72" y="496" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">Resumo prático para registrar no controle do carro</text>
+  <text x="72" y="520" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Anote o tipo abastecido (comum ou aditivada), o posto, os litros e o hodômetro. Só assim você mede no próprio uso</text>
+  <text x="72" y="540" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">se a diferença de preço cabe no orçamento, sem depender de promessas comerciais genéricas.</text>
+</svg>
