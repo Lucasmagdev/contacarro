@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="t083 d083">
+  <title id="t083">Matriz de decisão para dividir despesas do carro por posse ou por uso</title>
+  <desc id="d083">Matriz comparando quatro grupos de despesas automotivas (fixas de posse, seguro com perfil de condutores, manutenção por desgaste e variáveis de rodagem), indicando o critério usual e a justificativa prática.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="16"/>
+  <rect x="24" y="20" width="912" height="64" rx="12" fill="#16324f"/>
+  <text x="48" y="48" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Matriz de divisão: quando seguir a posse e quando seguir o uso</text>
+  <text x="48" y="70" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Referência prática para acordos de carro compartilhado (sem efeito jurídico automático)</text>
+
+  <!-- Cabeçalho das colunas -->
+  <rect x="32" y="102" width="230" height="42" rx="8" fill="#16324f"/>
+  <text x="147" y="128" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Grupo de despesa</text>
+
+  <rect x="272" y="102" width="220" height="42" rx="8" fill="#16324f"/>
+  <text x="382" y="128" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Critério mais coerente</text>
+
+  <rect x="502" y="102" width="426" height="42" rx="8" fill="#16324f"/>
+  <text x="715" y="128" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Justificativa e ponto de atenção</text>
+
+  <!-- Linha 1: Fixas de posse -->
+  <rect x="32" y="156" width="230" height="90" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.2"/>
+  <text x="48" y="186" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">IPVA e licenciamento</text>
+  <text x="48" y="208" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Tributos e taxas anuais</text>
+  <text x="48" y="226" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">do registro do veículo</text>
+
+  <rect x="272" y="156" width="220" height="90" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="382" y="196" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Posse (ou disponibilidade)</text>
+  <text x="382" y="218" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Ex.: 50%/50% entre donos</text>
+
+  <rect x="502" y="156" width="426" height="90" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="520" y="184" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">Ocorrem mesmo com o carro parado na garagem.</text>
+  <text x="520" y="206" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Se apenas um é dono e o outro usa com frequência,</text>
+  <text x="520" y="224" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">só entra no rateio se houver combinado prévio expresso.</text>
+
+  <!-- Linha 2: Seguro e garagem -->
+  <rect x="32" y="258" width="230" height="90" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="48" y="288" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Seguro e vaga fixa</text>
+  <text x="48" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Proteção patrimonial e</text>
+  <text x="48" y="328" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">mensalidade de garagem</text>
+
+  <rect x="272" y="258" width="220" height="90" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="382" y="298" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Posse ou critério misto</text>
+  <text x="382" y="320" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Ajustar se houver agravo</text>
+
+  <rect x="502" y="258" width="426" height="90" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="520" y="286" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">Base fixa pela posse; conferir condutores na apólice.</text>
+  <text x="520" y="308" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Se incluir um condutor encarecer o prêmio, o grupo pode</text>
+  <text x="520" y="326" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">combinar que essa diferença fique com quem a gerou.</text>
+
+  <!-- Linha 3: Manutenção e pneus -->
+  <rect x="32" y="360" width="230" height="90" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="48" y="390" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Revisões, pneus e freios</text>
+  <text x="48" y="412" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Itens de desgaste por km</text>
+  <text x="48" y="430" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">ou tempo de uso</text>
+
+  <rect x="272" y="360" width="220" height="90" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="382" y="400" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Proporcional ao uso (km)</text>
+  <text x="382" y="422" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Ou fundo comum por uso</text>
+
+  <rect x="502" y="360" width="426" height="90" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="520" y="388" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">Quem roda mais antecipa o desgaste de peças.</text>
+  <text x="520" y="410" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Danos pontuais por descuido costumam ficar com quem</text>
+  <text x="520" y="428" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">dirigia no momento, conforme o acordo do grupo.</text>
+
+  <!-- Linha 4: Variáveis -->
+  <rect x="32" y="462" width="230" height="90" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="48" y="492" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Combustível, pedágio</text>
+  <text x="48" y="514" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Estacionamento avulso e</text>
+  <text x="48" y="532" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">multas de trajeto</text>
+
+  <rect x="272" y="462" width="220" height="90" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="382" y="502" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">100% uso efetivo</text>
+  <text x="382" y="524" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Individual por viagem</text>
+
+  <rect x="502" y="462" width="426" height="90" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="520" y="490" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">Ligação direta com quem dirigiu ou participou do trajeto.</text>
+  <text x="520" y="512" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Fácil de comprovar com cupons fiscais, faturas de tag e</text>
+  <text x="520" y="530" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">registro de hodômetro ou data da viagem.</text>
+</svg>

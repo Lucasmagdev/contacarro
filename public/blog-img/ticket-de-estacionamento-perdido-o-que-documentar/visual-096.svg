@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t096 d096">
+  <title id="t096">Mapa de evidências alternativas quando o ticket de estacionamento é perdido</title>
+  <desc id="d096">Diagrama radial com quatro grupos de evidências legítimas que o motorista pode reunir para esclarecer o horário de entrada e a permanência após perder o ticket de estacionamento, sem inventar comprovantes.</desc>
+
+  <rect width="960" height="540" fill="#f8fafc" rx="14"/>
+  <rect x="24" y="20" width="912" height="66" rx="10" fill="#16324f"/>
+  <text x="480" y="48" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Ticket de estacionamento perdido: mapa de evidências alternativas</text>
+  <text x="480" y="72" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Reúna registros reais de horário e permanência antes de aceitar ou questionar a cobrança</text>
+
+  <!-- Conectores ao nó central -->
+  <line x1="330" y1="215" x2="400" y2="265" stroke="#16324f" stroke-width="2.2"/>
+  <line x1="630" y1="215" x2="560" y2="265" stroke="#16324f" stroke-width="2.2"/>
+  <line x1="330" y1="395" x2="400" y2="335" stroke="#16324f" stroke-width="2.2"/>
+  <line x1="630" y1="395" x2="560" y2="335" stroke="#16324f" stroke-width="2.2"/>
+
+  <!-- Nó central -->
+  <rect x="360" y="252" width="240" height="96" rx="14" fill="#16324f"/>
+  <text x="480" y="286" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Ticket perdido</text>
+  <text x="480" y="308" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">Objetivo: demonstrar</text>
+  <text x="480" y="326" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">horário real de permanência</text>
+
+  <!-- Bloco Superior Esquerdo -->
+  <rect x="34" y="108" width="310" height="142" rx="10" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.8"/>
+  <text x="52" y="135" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#1e3a8a">1. Registros do próprio pátio</text>
+  <text x="52" y="162" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Consulta da placa nas câmeras</text>
+  <text x="64" y="180" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">ou cancela eletrônica (OCR)</text>
+  <text x="52" y="204" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Controle interno de entrada por</text>
+  <text x="64" y="222" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">horário, modelo e cor do carro</text>
+
+  <!-- Bloco Superior Direito -->
+  <rect x="616" y="108" width="310" height="142" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="1.8"/>
+  <text x="634" y="135" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#166534">2. Comprovantes de consumo e agenda</text>
+  <text x="634" y="162" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Nota fiscal ou cupom com hora</text>
+  <text x="646" y="180" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">de compras feitas no local</text>
+  <text x="634" y="204" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Protocolo de consulta, exame,</text>
+  <text x="646" y="222" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">cinema ou atendimento agendado</text>
+
+  <!-- Bloco Inferior Esquerdo -->
+  <rect x="34" y="352" width="310" height="142" rx="10" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.8"/>
+  <text x="52" y="379" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#3730a3">3. Rastro digital do deslocamento</text>
+  <text x="52" y="406" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Histórico de rota no app de mapas</text>
+  <text x="64" y="424" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">(horário de chegada ao endereço)</text>
+  <text x="52" y="448" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Foto da vaga ou da coluna feita</text>
+  <text x="64" y="466" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">ao estacionar (com data/hora)</text>
+
+  <!-- Bloco Inferior Direito -->
+  <rect x="616" y="352" width="310" height="142" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="1.8"/>
+  <text x="634" y="379" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#92400e">4. Documentação do atendimento</text>
+  <text x="634" y="406" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Foto da tabela de preços e da</text>
+  <text x="646" y="424" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">regra afixada para perda de ticket</text>
+  <text x="634" y="448" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Recibo discriminado do valor pago</text>
+  <text x="646" y="466" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">e protocolo, se houver divergência</text>
+
+  <!-- Rodapé de cautela -->
+  <rect x="34" y="504" width="892" height="24" rx="6" fill="#fee2e2"/>
+  <text x="480" y="520" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#991b1b">Atenção: nunca altere ou fabrique comprovantes; direitos e contestação dependem de consulta atual a órgãos oficiais de defesa do consumidor.</text>
+</svg>

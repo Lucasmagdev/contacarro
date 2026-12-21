@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t090 d090">
+  <title id="t090">Fluxo de despesa proposta, aceita ou pendente no carro compartilhado</title>
+  <desc id="d090">Fluxograma mostrando o caminho de uma despesa compartilhada: registro com comprovante, conferência contra o combinado, separação entre saldo aceito para fechamento imediato e item pendente com justificativa para revisão posterior.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <rect x="28" y="24" width="904" height="66" rx="12" fill="#16324f"/>
+  <text x="52" y="54" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Fechamento de gastos em discussão: fluxo de status</text>
+  <text x="52" y="77" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Como fechar o saldo acordado sem travar a conta por causa de um item pendente</text>
+
+  <!-- Etapa 1: Proposta -->
+  <rect x="44" y="130" width="210" height="128" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="62" y="158" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">1. Despesa proposta</text>
+  <text x="62" y="182" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Data, valor e quem pagou</text>
+  <text x="62" y="202" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Comprovante anexado</text>
+  <text x="62" y="222" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Motivo do gasto</text>
+  <text x="62" y="244" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Status inicial: Em aberto</text>
+
+  <!-- Seta 1 -> 2 -->
+  <line x1="254" y1="194" x2="306" y2="194" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="306,188 318,194 306,200" fill="#16324f"/>
+
+  <!-- Etapa 2: Conferência -->
+  <rect x="318" y="130" width="246" height="128" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="336" y="158" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">2. Checagem rápida</text>
+  <text x="336" y="182" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Tem comprovante legível?</text>
+  <text x="336" y="202" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Bate com a regra do grupo?</text>
+  <text x="336" y="222" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Não está duplicada no mês?</text>
+  <text x="336" y="244" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Todos concordam?</text>
+
+  <!-- Ramificação SIM (superior) -->
+  <path d="M 564 170 L 616 170 L 616 150 L 656 150" fill="none" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="656,144 668,150 656,156" fill="#16324f"/>
+  <rect x="576" y="138" width="44" height="22" rx="6" fill="#dcfce7"/>
+  <text x="586" y="153" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">SIM</text>
+
+  <!-- Caixa Aceita -->
+  <rect x="668" y="112" width="252" height="106" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="686" y="138" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">3A. Despesa aceita</text>
+  <text x="686" y="160" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Entra no saldo fechado do período.</text>
+  <text x="686" y="180" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Rateio quitado na data combinada.</text>
+  <text x="686" y="202" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Fim do ciclo para este item</text>
+
+  <!-- Ramificação NÃO (inferior) -->
+  <path d="M 564 222 L 616 222 L 616 296 L 656 296" fill="none" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="656,290 668,296 656,302" fill="#16324f"/>
+  <rect x="574" y="248" width="48" height="22" rx="6" fill="#fee2e2"/>
+  <text x="584" y="263" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">NÃO</text>
+
+  <!-- Caixa Pendente -->
+  <rect x="668" y="244" width="252" height="126" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="686" y="270" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">3B. Despesa pendente</text>
+  <text x="686" y="292" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Fica fora do saldo fechado atual.</text>
+  <text x="686" y="312" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Registra justificativa e prazo de</text>
+  <text x="686" y="330" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">apresentação do documento.</text>
+  <text x="686" y="354" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Não vira dívida automática</text>
+
+  <!-- Caixa inferior de resolução -->
+  <rect x="44" y="396" width="876" height="114" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="66" y="424" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">4. Desfecho transparente para os itens pendentes (após revisão em conjunto)</text>
+
+  <rect x="66" y="440" width="264" height="52" rx="8" fill="#dcfce7"/>
+  <text x="80" y="462" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Aprovada depois</text>
+  <text x="80" y="480" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Entra no acerto seguinte com recibo.</text>
+
+  <rect x="348" y="440" width="264" height="52" rx="8" fill="#dbeafe"/>
+  <text x="362" y="462" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Rateio parcial combinado</text>
+  <text x="362" y="480" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Grupo define novo valor em consenso.</text>
+
+  <rect x="630" y="440" width="268" height="52" rx="8" fill="#fee2e2"/>
+  <text x="644" y="462" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Retirada da divisão</text>
+  <text x="644" y="480" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Fica como custo individual, sem atrito.</text>
+</svg>

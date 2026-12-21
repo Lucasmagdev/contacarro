@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-098 desc-098">
+  <title id="title-098">Checklist ilustrado da reserva de vaga online: do anúncio ao comprovante</title>
+  <desc id="desc-098">Quatro etapas de verificação antes de pagar uma reserva de estacionamento online: dados do estabelecimento, janela de entrada e permanência, regras de cancelamento e custos extras, e conferência do comprovante salvo.</desc>
+  <rect width="960" height="590" rx="16" fill="#f8fafc"/>
+  <rect x="28" y="24" width="904" height="72" rx="12" fill="#16324f"/>
+  <text x="52" y="55" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#ffffff">Reserva de vaga online: checklist do anúncio ao comprovante</text>
+  <text x="52" y="80" font-family="DejaVu Sans,sans-serif" font-size="13.5" fill="#dbeafe">Confira cada bloco antes de confirmar o pagamento para reduzir imprevistos na chegada</text>
+
+  <!-- Card 1 -->
+  <rect x="34" y="120" width="434" height="196" rx="12" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.5"/>
+  <rect x="52" y="138" width="32" height="32" rx="8" fill="#16324f"/>
+  <text x="68" y="160" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#ffffff">1</text>
+  <text x="98" y="160" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Estabelecimento e acesso</text>
+  <text x="56" y="196" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Endereço exato e qual portão recebe a reserva</text>
+  <text x="56" y="222" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Horário de funcionamento do pátio no dia</text>
+  <text x="56" y="248" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Restrição de altura, porte do carro ou manobrista</text>
+  <text x="56" y="274" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Se há vaga coberta, descoberta ou rotativa</text>
+  <text x="56" y="300" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Fonte: anúncio + informações oficiais do local</text>
+
+  <!-- Card 2 -->
+  <rect x="492" y="120" width="434" height="196" rx="12" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+  <rect x="510" y="138" width="32" height="32" rx="8" fill="#16324f"/>
+  <text x="526" y="160" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#ffffff">2</text>
+  <text x="556" y="160" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Janela de entrada e permanência</text>
+  <text x="514" y="196" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Horário mínimo e máximo para entrar</text>
+  <text x="514" y="222" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Tolerância de atraso e regra de no-show</text>
+  <text x="514" y="248" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Permissão ou bloqueio para sair e retornar</text>
+  <text x="514" y="274" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Como é cobrado o tempo excedente no local</text>
+  <text x="514" y="300" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#92400e">Atenção: não presuma vaga reservada fora da janela</text>
+
+  <!-- Card 3 -->
+  <rect x="34" y="338" width="434" height="196" rx="12" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+  <rect x="52" y="356" width="32" height="32" rx="8" fill="#16324f"/>
+  <text x="68" y="378" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#ffffff">3</text>
+  <text x="98" y="378" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Cancelamento, alteração e taxas</text>
+  <text x="56" y="414" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Prazo para cancelar ou remarcar sem multa</text>
+  <text x="56" y="440" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Forma e prazo de estorno em caso de desistência</text>
+  <text x="56" y="466" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Taxa da plataforma separada da tarifa do pátio</text>
+  <text x="56" y="492" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Canal de suporte se a cancela não reconhecer</text>
+  <text x="56" y="518" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#991b1b">Cheque os termos antes de concluir o pagamento</text>
+
+  <!-- Card 4 -->
+  <rect x="492" y="338" width="434" height="196" rx="12" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+  <rect x="510" y="356" width="32" height="32" rx="8" fill="#16324f"/>
+  <text x="526" y="378" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#ffffff">4</text>
+  <text x="556" y="378" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Comprovante e validação na entrada</text>
+  <text x="514" y="414" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Código, QR Code ou placa cadastrada sem erro</text>
+  <text x="514" y="440" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Valor total pago, data e período discriminados</text>
+  <text x="514" y="466" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Cópia salva offline (PDF ou captura de tela)</text>
+  <text x="514" y="492" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">✓ Atenção à tag ativa para evitar cobrança dupla</text>
+  <text x="514" y="518" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#166534">Guarde até conferir a fatura e encerrar o uso</text>
+
+  <!-- Footer note -->
+  <text x="480" y="566" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">As condições variam conforme o contrato do estabelecimento e os termos da plataforma intermediadora.</text>
+</svg>

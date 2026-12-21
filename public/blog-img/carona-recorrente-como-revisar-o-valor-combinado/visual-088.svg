@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-088 desc-088">
+  <title id="title-088">Linha do tempo do acordo de carona recorrente e eventos de revisão</title>
+  <desc id="desc-088">Linha do tempo em quatro etapas para revisar o valor da carona recorrente: 1. Acordo inicial com trajeto e frequência; 2. Registro contínuo de comprovantes e presenças; 3. Ocorrência de gatilho objetivo como mudança de rota, preço real do combustível ou pedágio; 4. Recálculo transparente e nova data de vigência.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="12"/>
+  <rect x="0" y="0" width="960" height="72" fill="#16324f" rx="12"/>
+  <rect x="0" y="56" width="960" height="16" fill="#16324f"/>
+  <text x="36" y="34" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Linha do tempo: quando e como revisar a carona recorrente</text>
+  <text x="36" y="56" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Gatilhos objetivos baseados em trajeto, presença e comprovantes — sem índice automático inventado</text>
+
+  <!-- Linha principal horizontal -->
+  <line x1="90" y1="264" x2="870" y2="264" stroke="#16324f" stroke-width="4"/>
+
+  <!-- Nó 1 -->
+  <circle cx="135" cy="264" r="22" fill="#dbeafe" stroke="#16324f" stroke-width="3"/>
+  <text x="135" y="270" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">1</text>
+  <line x1="135" y1="242" x2="135" y2="206" stroke="#16324f" stroke-width="2"/>
+  <rect x="36" y="102" width="198" height="104" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="50" y="126" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Acordo inicial</text>
+  <text x="50" y="148" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Trajeto e km/dia</text>
+  <text x="50" y="166" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Dias na semana</text>
+  <text x="50" y="184" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Itens incluídos na cota</text>
+
+  <!-- Nó 2 -->
+  <circle cx="365" cy="264" r="22" fill="#e0e7ff" stroke="#16324f" stroke-width="3"/>
+  <text x="365" y="270" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">2</text>
+  <line x1="365" y1="286" x2="365" y2="322" stroke="#16324f" stroke-width="2"/>
+  <rect x="266" y="322" width="198" height="114" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="280" y="346" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Rotina documentada</text>
+  <text x="280" y="368" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Cupons de combustível</text>
+  <text x="280" y="386" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Recibos de pedágio</text>
+  <text x="280" y="404" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Controle de presenças</text>
+  <text x="280" y="422" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">  e faltas no mês</text>
+
+  <!-- Nó 3 -->
+  <circle cx="595" cy="264" r="22" fill="#fef3c7" stroke="#16324f" stroke-width="3"/>
+  <text x="595" y="270" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">3</text>
+  <line x1="595" y1="242" x2="595" y2="206" stroke="#16324f" stroke-width="2"/>
+  <rect x="496" y="102" width="214" height="104" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="510" y="126" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Gatilho de revisão</text>
+  <text x="510" y="148" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Mudança de rota ou desvio</text>
+  <text x="510" y="166" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Novo pedágio ou tarifa</text>
+  <text x="510" y="184" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Alta/queda real nos cupons</text>
+
+  <!-- Nó 4 -->
+  <circle cx="825" cy="264" r="22" fill="#dcfce7" stroke="#16324f" stroke-width="3"/>
+  <text x="825" y="270" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">4</text>
+  <line x1="825" y1="286" x2="825" y2="322" stroke="#16324f" stroke-width="2"/>
+  <rect x="726" y="322" width="198" height="114" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="740" y="346" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Novo valor combinado</text>
+  <text x="740" y="368" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Conta aberta em grupo</text>
+  <text x="740" y="386" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Data de início definida</text>
+  <text x="740" y="404" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Sem cobrança retroativa</text>
+  <text x="740" y="422" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">  fora do combinado</text>
+
+  <!-- Faixa inferior de alerta -->
+  <rect x="36" y="462" width="888" height="44" rx="8" fill="#ffffff" stroke="#16324f" stroke-width="1"/>
+  <text x="54" y="489" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f"><tspan font-weight="bold">Regra de ouro:</tspan> revise para cima ou para baixo quando os custos reais mudarem e avise antes do novo ciclo começar.</text>
+
+  <text x="36" y="526" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Fluxo ilustrativo para acordos informais de carona. Cada grupo define livremente critérios e periodicidade.</text>
+</svg>

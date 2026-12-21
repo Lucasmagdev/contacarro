@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-087 desc-087">
+  <title id="title-087">Calendário de uso comum e exclusivo em carro dividido</title>
+  <desc id="desc-087">Calendário ilustrativo de duas semanas mostrando dias de uso comum em azul, três dias de viagem pessoal exclusiva em âmbar com marco de hodômetro e tanque cheio na saída e na volta, e dia de fechamento do ciclo em verde, acompanhado da separação entre despesas comuns e extras.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="12"/>
+  <rect x="0" y="0" width="960" height="72" fill="#16324f" rx="12"/>
+  <rect x="0" y="56" width="960" height="16" fill="#16324f"/>
+  <text x="36" y="34" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Calendário de uso comum x uso pessoal exclusivo</text>
+  <text x="36" y="56" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Como isolar uma viagem particular no carro dividido sem misturar com a rotina</text>
+
+  <!-- Cabeçalho dos dias da semana -->
+  <text x="36" y="106" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Exemplo ilustrativo de quinzena no carro compartilhado</text>
+
+  <!-- Grid 7 colunas x 2 linhas -->
+  <!-- Labels dias -->
+  <text x="86" y="132" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#475569">Seg</text>
+  <text x="214" y="132" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#475569">Ter</text>
+  <text x="342" y="132" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#475569">Qua</text>
+  <text x="470" y="132" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#475569">Qui</text>
+  <text x="598" y="132" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#475569">Sex</text>
+  <text x="726" y="132" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#475569">Sáb</text>
+  <text x="854" y="132" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#475569">Dom</text>
+
+  <!-- Semana 1 -->
+  <rect x="36" y="142" width="116" height="76" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="46" y="162" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 1</text>
+  <text x="46" y="184" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Uso comum</text>
+
+  <rect x="164" y="142" width="116" height="76" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="174" y="162" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 2</text>
+  <text x="174" y="184" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Uso comum</text>
+
+  <rect x="292" y="142" width="116" height="76" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="302" y="162" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 3</text>
+  <text x="302" y="184" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Uso comum</text>
+
+  <rect x="420" y="142" width="116" height="76" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="430" y="162" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 4</text>
+  <text x="430" y="184" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Tanque cheio</text>
+  <text x="430" y="200" font-family="DejaVu Sans,sans-serif" font-size="10" fill="#16324f">(marco inicial)</text>
+
+  <!-- Bloco uso exclusivo: Sex, Sáb, Dom -->
+  <rect x="548" y="142" width="116" height="76" rx="8" fill="#fef3c7" stroke="#16324f" stroke-width="2"/>
+  <text x="558" y="162" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 5 (Saída)</text>
+  <text x="558" y="182" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#16324f">Uso exclusivo</text>
+  <text x="558" y="198" font-family="DejaVu Sans,sans-serif" font-size="10" fill="#475569">Foto km inicial</text>
+
+  <rect x="676" y="142" width="116" height="76" rx="8" fill="#fef3c7" stroke="#16324f" stroke-width="2"/>
+  <text x="686" y="162" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 6</text>
+  <text x="686" y="182" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#16324f">Uso exclusivo</text>
+  <text x="686" y="198" font-family="DejaVu Sans,sans-serif" font-size="10" fill="#475569">Recibos à parte</text>
+
+  <rect x="804" y="142" width="116" height="76" rx="8" fill="#fef3c7" stroke="#16324f" stroke-width="2"/>
+  <text x="814" y="162" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 7 (Volta)</text>
+  <text x="814" y="182" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#16324f">Tanque cheio</text>
+  <text x="814" y="198" font-family="DejaVu Sans,sans-serif" font-size="10" fill="#475569">Foto km final</text>
+
+  <!-- Semana 2 -->
+  <rect x="36" y="232" width="116" height="76" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="46" y="252" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 8</text>
+  <text x="46" y="274" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Volta à rotina</text>
+
+  <rect x="164" y="232" width="116" height="76" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="174" y="252" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 9</text>
+  <text x="174" y="274" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Uso comum</text>
+
+  <rect x="292" y="232" width="116" height="76" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="302" y="252" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 10</text>
+  <text x="302" y="274" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Uso comum</text>
+
+  <rect x="420" y="232" width="116" height="76" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="430" y="252" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 11</text>
+  <text x="430" y="274" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Uso comum</text>
+
+  <rect x="548" y="232" width="116" height="76" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="558" y="252" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 12</text>
+  <text x="558" y="274" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Uso comum</text>
+
+  <rect x="676" y="232" width="116" height="76" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="686" y="252" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 13</text>
+  <text x="686" y="274" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Uso comum</text>
+
+  <rect x="804" y="232" width="116" height="76" rx="8" fill="#dcfce7" stroke="#16324f" stroke-width="2"/>
+  <text x="814" y="252" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Dia 14</text>
+  <text x="814" y="272" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#16324f">Fechamento</text>
+  <text x="814" y="288" font-family="DejaVu Sans,sans-serif" font-size="10" fill="#475569">Conferir extrato</text>
+
+  <!-- Dois baldes de custo na base -->
+  <rect x="36" y="334" width="430" height="164" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="36" y="334" width="430" height="36" rx="10" fill="#dbeafe"/>
+  <rect x="36" y="358" width="430" height="12" fill="#dbeafe"/>
+  <text x="54" y="358" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Balde A — Despesas comuns (rateadas)</text>
+  <text x="54" y="394" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Abastecimentos da rotina compartilhada</text>
+  <text x="54" y="418" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Lavagem e manutenção de uso recorrente</text>
+  <text x="54" y="442" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Custos fixos combinados pelo grupo</text>
+  <text x="54" y="476" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Divisão conforme a regra já acordada entre os usuários.</text>
+
+  <rect x="490" y="334" width="430" height="164" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="490" y="334" width="430" height="36" rx="10" fill="#fef3c7"/>
+  <rect x="490" y="358" width="430" height="12" fill="#fef3c7"/>
+  <text x="508" y="358" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Balde B — Despesas exclusivas (100% de quem usou)</text>
+  <text x="508" y="394" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Reabastecimento para devolver no nível de saída</text>
+  <text x="508" y="418" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Pedágios (avulsos ou filtrados por data na fatura da tag)</text>
+  <text x="508" y="442" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Estacionamentos e limpeza extra ligada à viagem</text>
+  <text x="508" y="476" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Isolados por data/hora para não entrarem no rateio comum.</text>
+
+  <text x="36" y="524" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Esquema ilustrativo. O marco de tanque cheio na saída e na volta elimina estimativas subjetivas de consumo.</text>
+</svg>

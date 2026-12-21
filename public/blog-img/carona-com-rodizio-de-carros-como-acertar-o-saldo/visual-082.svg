@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="t082 d082">
+  <title id="t082">Quadro de viagens no rodízio de carros e acerto do saldo líquido</title>
+  <desc id="d082">Quadro ilustrativo de 5 dias de carona alternando dois carros com custos diferentes, mostrando quanto cada participante bancou, quanto consumiu em viagens e o saldo líquido a pagar ou receber.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="16"/>
+  <rect x="24" y="20" width="912" height="64" rx="12" fill="#16324f"/>
+  <text x="48" y="48" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Rodízio de carros: viagens da semana e saldo líquido</text>
+  <text x="48" y="70" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Cenário ilustrativo de 5 dias úteis | Total do período: R$ 180,00 entre Marina, Paulo e Tiago</text>
+
+  <!-- Bloco 1: Quadro de viagens por carro -->
+  <rect x="32" y="102" width="896" height="196" rx="12" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="32" y="102" width="896" height="36" rx="10" fill="#dbeafe"/>
+  <text x="50" y="125" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">1. Registro de viagens por veículo e presença</text>
+
+  <text x="50" y="160" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Dias</text>
+  <text x="190" y="160" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Carro usado</text>
+  <text x="360" y="160" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Custo efetivo</text>
+  <text x="510" y="160" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Quem viajou</text>
+  <text x="745" y="160" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Cota por pessoa</text>
+  <line x1="48" y1="168" x2="912" y2="168" stroke="#cbd5e1" stroke-width="1"/>
+
+  <text x="50" y="196" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Dias 1, 2 e 3</text>
+  <text x="190" y="196" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">Carro de Marina</text>
+  <text x="360" y="196" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">R$ 90,00 (3 × R$ 30)</text>
+  <text x="510" y="196" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Marina, Paulo, Tiago (3)</text>
+  <text x="745" y="196" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">R$ 30,00 cada</text>
+  <line x1="48" y1="208" x2="912" y2="208" stroke="#e2e8f0" stroke-width="1"/>
+
+  <text x="50" y="236" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Dia 4</text>
+  <text x="190" y="236" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">Carro de Paulo*</text>
+  <text x="360" y="236" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">R$ 45,00</text>
+  <text x="510" y="236" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Marina, Paulo, Tiago (3)</text>
+  <text x="745" y="236" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">R$ 15,00 cada</text>
+  <line x1="48" y1="248" x2="912" y2="248" stroke="#e2e8f0" stroke-width="1"/>
+
+  <text x="50" y="274" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Dia 5</text>
+  <text x="190" y="274" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">Carro de Paulo</text>
+  <text x="360" y="274" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">R$ 45,00</text>
+  <text x="510" y="274" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Paulo, Tiago (2)</text>
+  <text x="745" y="274" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">R$ 22,50 cada</text>
+
+  <text x="50" y="293" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">*No Dia 4, Tiago pagou R$ 20,00 de pedágio/estacionamento direto no caixa; Paulo arcou com os R$ 25,00 restantes do dia.</text>
+
+  <!-- Bloco 2: Balanço individual -->
+  <text x="36" y="330" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">2. Saldo por participante (o que bancou − o que consumiu)</text>
+
+  <!-- Marina -->
+  <rect x="32" y="346" width="286" height="156" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="50" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" fill="#16324f">Marina</text>
+  <text x="50" y="400" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Bancou no período: R$ 90,00</text>
+  <text x="50" y="422" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Consumiu (4 dias): R$ 45,00</text>
+  <rect x="50" y="440" width="250" height="44" rx="8" fill="#ffffff"/>
+  <text x="175" y="467" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Saldo: +R$ 45,00 (recebe)</text>
+
+  <!-- Paulo -->
+  <rect x="337" y="346" width="286" height="156" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="355" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" fill="#16324f">Paulo</text>
+  <text x="355" y="400" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Bancou no período: R$ 70,00</text>
+  <text x="355" y="422" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Consumiu (5 dias): R$ 67,50</text>
+  <rect x="355" y="440" width="250" height="44" rx="8" fill="#ffffff"/>
+  <text x="480" y="467" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Saldo: +R$ 2,50 (recebe)</text>
+
+  <!-- Tiago -->
+  <rect x="642" y="346" width="286" height="156" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="660" y="374" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" fill="#16324f">Tiago</text>
+  <text x="660" y="400" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Bancou no período: R$ 20,00</text>
+  <text x="660" y="422" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Consumiu (5 dias): R$ 67,50</text>
+  <rect x="660" y="440" width="250" height="44" rx="8" fill="#ffffff"/>
+  <text x="785" y="467" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Saldo: −R$ 47,50 (paga)</text>
+
+  <!-- Rodapé de acerto -->
+  <rect x="32" y="520" width="896" height="50" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="550" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Acerto final em 2 transferências: Tiago paga R$ 45,00 para Marina e R$ 2,50 para Paulo (soma dos saldos = R$ 0,00)</text>
+</svg>

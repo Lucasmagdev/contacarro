@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t092 d092">
+  <title id="t092">Gráfico comparativo de custo por hora versus diária avulsa em cenário hipotético</title>
+  <desc id="d092">Gráfico de barras comparando o custo acumulado por hora (15 reais na primeira hora e 10 reais por hora adicional) contra a diária avulsa fixa de 45 reais de 1 a 6 horas de permanência, mostrando o empate em 4 horas e a vantagem da diária a partir de 5 horas.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <rect x="28" y="24" width="904" height="66" rx="12" fill="#16324f"/>
+  <text x="52" y="54" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Por hora vs. diária avulsa: ponto de virada (exemplo hipotético)</text>
+  <text x="52" y="77" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Por hora: R$ 15 (1ª h) + R$ 10/h adicional | Diária avulsa (entrada única): R$ 45</text>
+
+  <!-- Área do gráfico -->
+  <rect x="28" y="108" width="904" height="318" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Legenda -->
+  <rect x="52" y="124" width="16" height="16" rx="3" fill="#16324f"/>
+  <text x="76" y="137" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Cobrança por hora</text>
+  <line x1="250" y1="132" x2="290" y2="132" stroke="#dc2626" stroke-width="3" stroke-dasharray="6,4"/>
+  <text x="298" y="137" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Linha da diária avulsa (R$ 45,00)</text>
+
+  <!-- Grade horizontal (escala: y=376 é R$0; cada R$10 = 30px; R$70 = y=166) -->
+  <line x1="88" y1="376" x2="892" y2="376" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="48" y="380" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">R$ 0</text>
+  <line x1="88" y1="316" x2="892" y2="316" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="42" y="320" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">R$ 20</text>
+  <line x1="88" y1="256" x2="892" y2="256" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="42" y="260" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">R$ 40</text>
+  <line x1="88" y1="196" x2="892" y2="196" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="42" y="200" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">R$ 60</text>
+
+  <!-- Barras (1h=15 -> 45px, 2h=25 -> 75px, 3h=35 -> 105px, 4h=45 -> 135px, 5h=55 -> 165px, 6h=65 -> 195px) -->
+  <!-- 1h -->
+  <rect x="122" y="331" width="76" height="45" rx="6" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="140" y="324" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">R$ 15</text>
+  <text x="150" y="398" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">1h</text>
+
+  <!-- 2h -->
+  <rect x="250" y="301" width="76" height="75" rx="6" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="268" y="294" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">R$ 25</text>
+  <text x="278" y="398" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">2h</text>
+
+  <!-- 3h -->
+  <rect x="378" y="271" width="76" height="105" rx="6" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="396" y="264" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">R$ 35</text>
+  <text x="406" y="398" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">3h</text>
+
+  <!-- 4h (Empate = 45 -> y=241) -->
+  <rect x="506" y="241" width="76" height="135" rx="6" fill="#fef3c7" stroke="#16324f" stroke-width="2"/>
+  <text x="524" y="232" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">R$ 45</text>
+  <text x="512" y="260" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Empate</text>
+  <text x="534" y="398" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">4h</text>
+
+  <!-- 5h (55 -> y=211) -->
+  <rect x="634" y="211" width="76" height="165" rx="6" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="652" y="204" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">R$ 55</text>
+  <text x="662" y="398" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">5h</text>
+
+  <!-- 6h (65 -> y=181) -->
+  <rect x="762" y="181" width="76" height="195" rx="6" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="780" y="174" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">R$ 65</text>
+  <text x="790" y="398" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">6h</text>
+
+  <!-- Linha da diária R$ 45 -> y = 376 - 135 = 241 -->
+  <line x1="88" y1="241" x2="892" y2="241" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7,5"/>
+  <rect x="716" y="216" width="168" height="22" rx="6" fill="#fee2e2"/>
+  <text x="726" y="231" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">Diária fixa: R$ 45,00</text>
+
+  <!-- Rodapé explicativo -->
+  <rect x="28" y="440" width="442" height="76" rx="12" fill="#dcfce7"/>
+  <text x="48" y="468" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Até 3 horas: tarifa por hora custa menos</text>
+  <text x="48" y="492" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Em 2h, economiza R$ 20 frente à diária; em 3h, economiza R$ 10.</text>
+
+  <rect x="490" y="440" width="442" height="76" rx="12" fill="#e0e7ff"/>
+  <text x="510" y="468" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Acima de 4 horas: diária passa a compensar</text>
+  <text x="510" y="492" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Desde que você não precise sair e voltar no meio do período.</text>
+</svg>

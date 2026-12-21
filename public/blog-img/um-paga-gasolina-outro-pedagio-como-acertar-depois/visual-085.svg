@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-085 desc-085">
+  <title id="title-085">Diagrama de saldos líquidos em carona com pagadores diferentes</title>
+  <desc id="desc-085">Cenário ilustrativo com três participantes: Ana pagou R$ 240,00 de gasolina, Bruno pagou R$ 90,00 de pedágio e Carla pagou R$ 0,00. Total de R$ 330,00 e cota igual de R$ 110,00 por pessoa. Saldos líquidos: Ana recebe R$ 130,00; Bruno transfere R$ 20,00 e Carla transfere R$ 110,00 direto para Ana.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="12"/>
+  <rect x="0" y="0" width="960" height="72" fill="#16324f" rx="12"/>
+  <rect x="0" y="56" width="960" height="16" fill="#16324f"/>
+  <text x="36" y="34" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Saldos líquidos na carona: consolidar antes de transferir</text>
+  <text x="36" y="56" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Cenário ilustrativo com 3 participantes e divisão igualitária (total R$ 330,00 | cota R$ 110,00 cada)</text>
+
+  <!-- Etapa 1: Quem adiantou o quê -->
+  <text x="36" y="106" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">1. Gastos adiantados na viagem</text>
+
+  <!-- Ana -->
+  <rect x="36" y="120" width="276" height="104" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="54" y="146" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Ana (gasolina)</text>
+  <text x="54" y="172" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#16324f">Pagou R$ 240,00</text>
+  <text x="54" y="200" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Cota individual: R$ 110,00</text>
+
+  <!-- Bruno -->
+  <rect x="342" y="120" width="276" height="104" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="360" y="146" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Bruno (pedágio)</text>
+  <text x="360" y="172" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#16324f">Pagou R$ 90,00</text>
+  <text x="360" y="200" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Cota individual: R$ 110,00</text>
+
+  <!-- Carla -->
+  <rect x="648" y="120" width="276" height="104" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="666" y="146" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Carla (sem adiantamento)</text>
+  <text x="666" y="172" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#16324f">Pagou R$ 0,00</text>
+  <text x="666" y="200" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Cota individual: R$ 110,00</text>
+
+  <!-- Setas para baixo -->
+  <line x1="174" y1="224" x2="174" y2="262" stroke="#475569" stroke-width="2"/>
+  <polygon points="168,256 180,256 174,268" fill="#475569"/>
+  <line x1="480" y1="224" x2="480" y2="262" stroke="#475569" stroke-width="2"/>
+  <polygon points="474,256 486,256 480,268" fill="#475569"/>
+  <line x1="786" y1="224" x2="786" y2="262" stroke="#475569" stroke-width="2"/>
+  <polygon points="780,256 792,256 786,268" fill="#475569"/>
+
+  <!-- Etapa 2: Saldo líquido (Pagou - Cota) -->
+  <text x="36" y="286" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">2. Saldo líquido de cada pessoa (valor pago menos a cota)</text>
+
+  <rect x="36" y="300" width="276" height="82" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="54" y="328" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Ana: + R$ 130,00</text>
+  <text x="54" y="350" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">240,00 − 110,00 = crédito a receber</text>
+  <text x="54" y="370" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Não faz transferência</text>
+
+  <rect x="342" y="300" width="276" height="82" rx="10" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="360" y="328" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Bruno: − R$ 20,00</text>
+  <text x="360" y="350" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">90,00 − 110,00 = saldo a completar</text>
+  <text x="360" y="370" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Transfere R$ 20,00 para Ana</text>
+
+  <rect x="648" y="300" width="276" height="82" rx="10" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="666" y="328" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Carla: − R$ 110,00</text>
+  <text x="666" y="350" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">0,00 − 110,00 = cota integral</text>
+  <text x="666" y="370" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Transfere R$ 110,00 para Ana</text>
+
+  <!-- Etapa 3: Acerto final -->
+  <rect x="36" y="408" width="888" height="96" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="56" y="436" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">3. Acerto final com apenas 2 transferências (sem cobrança duplicada)</text>
+
+  <rect x="56" y="452" width="260" height="36" rx="8" fill="#dbeafe"/>
+  <text x="72" y="475" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Bruno → Ana: R$ 20,00</text>
+
+  <rect x="336" y="452" width="270" height="36" rx="8" fill="#e0e7ff"/>
+  <text x="352" y="475" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Carla → Ana: R$ 110,00</text>
+
+  <rect x="626" y="452" width="278" height="36" rx="8" fill="#dcfce7"/>
+  <text x="642" y="475" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Todos ficam com R$ 110,00 pagos</text>
+
+  <text x="36" y="526" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Valores fictícios para fins ilustrativos. A soma dos saldos positivos (+130) sempre iguala a soma dos negativos (−20 e −110).</text>
+</svg>

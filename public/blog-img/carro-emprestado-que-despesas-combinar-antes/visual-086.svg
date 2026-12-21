@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-086 desc-086">
+  <title id="title-086">Ficha de entrega e devolução de carro emprestado</title>
+  <desc id="desc-086">Ficha visual em três blocos para combinar despesas de carro emprestado: Entrega com hodômetro, nível de combustível e estado geral; Regras de despesas para combustível, pedágio, estacionamento e limpeza; Devolução e pendências com leitura final, comprovantes e eventos posteriores.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="12"/>
+  <rect x="0" y="0" width="960" height="72" fill="#16324f" rx="12"/>
+  <rect x="0" y="56" width="960" height="16" fill="#16324f"/>
+  <text x="36" y="34" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Ficha de entrega e devolução: pontos de acordo no empréstimo</text>
+  <text x="36" y="56" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Checklist visual para alinhar custos e registros antes de entregar a chave</text>
+
+  <!-- Coluna 1: Entrega -->
+  <rect x="36" y="96" width="280" height="428" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="36" y="96" width="280" height="44" rx="10" fill="#dbeafe"/>
+  <rect x="36" y="128" width="280" height="12" fill="#dbeafe"/>
+  <text x="54" y="124" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">1. Na entrega da chave</text>
+
+  <rect x="54" y="160" width="18" height="18" rx="4" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="82" y="174" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Data e horário de saída</text>
+  <text x="82" y="192" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Define início do período de uso</text>
+
+  <rect x="54" y="220" width="18" height="18" rx="4" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="82" y="234" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Foto do painel</text>
+  <text x="82" y="252" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Hodômetro e marcador do tanque</text>
+
+  <rect x="54" y="280" width="18" height="18" rx="4" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="82" y="294" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Tag de pedágio e cartão</text>
+  <text x="82" y="312" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Confirmar se está ativa ou inativa</text>
+
+  <rect x="54" y="340" width="18" height="18" rx="4" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="82" y="354" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Estado visual e limpeza</text>
+  <text x="82" y="372" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Registrar riscos prévios e interior</text>
+
+  <rect x="54" y="400" width="18" height="18" rx="4" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="82" y="414" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Contato e documentos</text>
+  <text x="82" y="432" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">CRLV, contato de emergência</text>
+
+  <rect x="54" y="460" width="244" height="46" rx="8" fill="#dbeafe"/>
+  <text x="66" y="480" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#16324f">Dica: envie as fotos por mensagem</text>
+  <text x="66" y="496" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">para manter data e hora registrados.</text>
+
+  <!-- Coluna 2: Regras de despesas -->
+  <rect x="340" y="96" width="280" height="428" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="340" y="96" width="280" height="44" rx="10" fill="#fef3c7"/>
+  <rect x="340" y="128" width="280" height="12" fill="#fef3c7"/>
+  <text x="358" y="124" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">2. Regras de despesas</text>
+
+  <rect x="358" y="156" width="244" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="370" y="176" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Combustível</text>
+  <text x="370" y="194" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Devolver no mesmo nível ou cheio?</text>
+  <text x="370" y="209" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Qual combustível usar no posto?</text>
+
+  <rect x="358" y="230" width="244" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="370" y="250" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Pedágio e estacionamento</text>
+  <text x="370" y="268" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Pagamento avulso ou reembolso da</text>
+  <text x="370" y="283" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">fatura da tag com extrato?</text>
+
+  <rect x="358" y="304" width="244" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="370" y="324" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Limpeza após o uso</text>
+  <text x="370" y="342" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Quando lavar (estrada de terra,</text>
+  <text x="370" y="357" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">praia, transporte de pets/carga)?</text>
+
+  <rect x="358" y="378" width="244" height="62" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="370" y="398" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Ocorrências e imprevistos</text>
+  <text x="370" y="416" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Como avisar sobre pneu, pane,</text>
+  <text x="370" y="431" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">avaria ou autuação de trânsito?</text>
+
+  <rect x="358" y="454" width="244" height="52" rx="8" fill="#fee2e2"/>
+  <text x="370" y="474" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#16324f">Atenção: seguro e responsabilidade</text>
+  <text x="370" y="490" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Consulte a apólice antes; acordo</text>
+  <text x="370" y="502" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">informal não substitui contrato.</text>
+
+  <!-- Coluna 3: Devolução e pendências -->
+  <rect x="644" y="96" width="280" height="428" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="644" y="96" width="280" height="44" rx="10" fill="#dcfce7"/>
+  <rect x="644" y="128" width="280" height="12" fill="#dcfce7"/>
+  <text x="662" y="124" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">3. Devolução e pendências</text>
+
+  <rect x="662" y="160" width="18" height="18" rx="4" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="690" y="174" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Foto final do painel</text>
+  <text x="690" y="192" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Comparar km rodados e tanque</text>
+
+  <rect x="662" y="220" width="18" height="18" rx="4" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="690" y="234" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Conferência de recibos</text>
+  <text x="690" y="252" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Abastecimento, lavagem e avulsos</text>
+
+  <rect x="662" y="280" width="18" height="18" rx="4" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="690" y="294" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Lançamentos futuros</text>
+  <text x="690" y="312" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Extrato da tag de pedágio após uso</text>
+
+  <rect x="662" y="340" width="18" height="18" rx="4" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="690" y="354" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Notificações posteriores</text>
+  <text x="690" y="372" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Guardar data/hora para conferência</text>
+
+  <rect x="662" y="400" width="18" height="18" rx="4" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="690" y="414" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Ok de encerramento</text>
+  <text x="690" y="432" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Confirmar acertos pendentes e fim</text>
+
+  <rect x="662" y="460" width="244" height="46" rx="8" fill="#e0e7ff"/>
+  <text x="674" y="480" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#16324f">Registro organizado evita desgaste</text>
+  <text x="674" y="496" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">entre familiares, amigos ou colegas.</text>
+
+  <text x="36" y="562" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Modelo educativo de organização pessoal. Não substitui contrato formal nem define cobertura de seguro.</text>
+</svg>
