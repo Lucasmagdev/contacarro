@@ -55,12 +55,7 @@ export const PAID_BENEFITS = [
 ] as const;
 
 /** Benefícios anunciados que ainda não existem no app: aparecem com o selo "Em breve" (não prometer como disponível). */
-export const SOON_BENEFITS: readonly string[] = [
-  "Foto do comprovante em cada gasto",
-  "Lembretes por WhatsApp e e-mail",
-  "Relatório em PDF (mensal e anual)",
-  "Histórico ilimitado (grátis: últimos 12 meses)",
-];
+export const SOON_BENEFITS: readonly string[] = [];
 
 /** Plano pago ativo (inclui pagamento pendente: o acesso só cai quando a assinatura é cancelada). */
 export function isPaidPlan(plan: string, status: string): boolean {
