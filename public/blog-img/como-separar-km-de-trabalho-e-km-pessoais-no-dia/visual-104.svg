@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-104 desc-104">
+  <title id="title-104">Linha do dia com segmentos de quilometragem classificados por finalidade</title>
+  <desc id="desc-104">Linha do tempo horizontal de um dia hipotético com cinco trechos consecutivos entre 42.100 km e 42.184 km, totalizando 62 km de trabalho e 22 km pessoais, fechando os 84 km do painel sem diferença.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="28" y="22" width="904" height="72" rx="12" fill="#16324f"/>
+  <text x="52" y="54" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#f8fafc">Linha do dia: como separar km de trabalho e km pessoais</text>
+  <text x="52" y="78" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Cenário hipotético de um dia completo (42.100 km a 42.184 km = 84 km totais no odômetro)</text>
+
+  <!-- Legend -->
+  <rect x="28" y="110" width="18" height="18" rx="4" fill="#dbeafe" stroke="#16324f" stroke-width="1.2"/>
+  <text x="54" y="124" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Trecho de trabalho</text>
+  <rect x="230" y="110" width="18" height="18" rx="4" fill="#fef3c7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="256" y="124" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Trecho pessoal</text>
+  <text x="410" y="124" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">Cada segmento registra leitura inicial, leitura final e finalidade.</text>
+
+  <!-- Timeline horizontal bar -->
+  <line x1="48" y1="226" x2="912" y2="226" stroke="#16324f" stroke-width="3"/>
+
+  <!-- Segment 1: 42100 -> 42118 (18 km Trabalho) -->
+  <rect x="44" y="152" width="160" height="148" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.4"/>
+  <text x="124" y="176" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Trecho 1</text>
+  <text x="124" y="196" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Casa → Cliente A</text>
+  <text x="124" y="220" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">42.100 → 42.118</text>
+  <rect x="74" y="236" width="100" height="26" rx="6" fill="#16324f"/>
+  <text x="124" y="254" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="bold" fill="#f8fafc">18 km</text>
+  <text x="124" y="284" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Trabalho</text>
+
+  <!-- Segment 2: 42118 -> 42143 (25 km Trabalho) -->
+  <rect x="220" y="152" width="160" height="148" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.4"/>
+  <text x="300" y="176" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Trecho 2</text>
+  <text x="300" y="196" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Cliente A → B</text>
+  <text x="300" y="220" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">42.118 → 42.143</text>
+  <rect x="250" y="236" width="100" height="26" rx="6" fill="#16324f"/>
+  <text x="300" y="254" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="bold" fill="#f8fafc">25 km</text>
+  <text x="300" y="284" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Trabalho</text>
+
+  <!-- Segment 3: 42143 -> 42151 (8 km Pessoal) -->
+  <rect x="396" y="152" width="160" height="148" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.4"/>
+  <text x="476" y="176" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Trecho 3</text>
+  <text x="476" y="196" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Parada pessoal</text>
+  <text x="476" y="220" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">42.143 → 42.151</text>
+  <rect x="426" y="236" width="100" height="26" rx="6" fill="#475569"/>
+  <text x="476" y="254" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="bold" fill="#f8fafc">8 km</text>
+  <text x="476" y="284" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Pessoal</text>
+
+  <!-- Segment 4: 42151 -> 42170 (19 km Trabalho) -->
+  <rect x="572" y="152" width="160" height="148" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.4"/>
+  <text x="652" y="176" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Trecho 4</text>
+  <text x="652" y="196" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Retorno → Escritório</text>
+  <text x="652" y="220" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">42.151 → 42.170</text>
+  <rect x="602" y="236" width="100" height="26" rx="6" fill="#16324f"/>
+  <text x="652" y="254" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="bold" fill="#f8fafc">19 km</text>
+  <text x="652" y="284" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Trabalho</text>
+
+  <!-- Segment 5: 42170 -> 42184 (14 km Pessoal) -->
+  <rect x="748" y="152" width="168" height="148" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.4"/>
+  <text x="832" y="176" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Trecho 5</text>
+  <text x="832" y="196" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Escritório → Casa</text>
+  <text x="832" y="220" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">42.170 → 42.184</text>
+  <rect x="782" y="236" width="100" height="26" rx="6" fill="#475569"/>
+  <text x="832" y="254" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="bold" fill="#f8fafc">14 km</text>
+  <text x="832" y="284" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Pessoal</text>
+
+  <!-- Summary boxes -->
+  <rect x="28" y="330" width="286" height="88" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.2"/>
+  <text x="48" y="358" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Subtotal trabalho</text>
+  <text x="48" y="384" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#16324f">62 km</text>
+  <text x="48" y="406" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">18 + 25 + 19 km documentados</text>
+
+  <rect x="337" y="330" width="286" height="88" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="357" y="358" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Subtotal pessoal</text>
+  <text x="357" y="384" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#16324f">22 km</text>
+  <text x="357" y="406" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">8 + 14 km documentados</text>
+
+  <rect x="646" y="330" width="286" height="88" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="666" y="358" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Conferência do painel</text>
+  <text x="666" y="384" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#16324f">84 km (diferença 0)</text>
+  <text x="666" y="406" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">42.184 − 42.100 = 62 + 22 km</text>
+
+  <!-- Footer -->
+  <rect x="28" y="438" width="904" height="78" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1"/>
+  <text x="48" y="466" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Sinal de alerta na conferência diária</text>
+  <text x="48" y="490" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">Se a soma dos trechos não bater com o odômetro final menos o inicial, existe um trecho esquecido — marque como "não classificado" até conferir.</text>
+</svg>

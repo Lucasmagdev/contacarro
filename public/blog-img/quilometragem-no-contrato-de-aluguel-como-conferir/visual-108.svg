@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-108 desc-108">
+  <title id="title-108">Régua de quilometragem contratada, utilizada e cobrada no aluguel</title>
+  <desc id="desc-108">Gráfico de régua comparativa em cenário hipotético de aluguel de carro: retirada em 21.340 km, devolução em 22.990 km, total de 1.650 km rodados, sendo 1.250 km cobertos pela franquia contratual e 400 km excedentes cobráveis.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <rect x="0" y="0" width="960" height="78" fill="#16324f" rx="16"/>
+  <rect x="0" y="56" width="960" height="22" fill="#16324f"/>
+  <text x="40" y="36" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700">Quilometragem no aluguel: régua de conferência do excedente</text>
+  <text x="40" y="61" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Exemplo hipotético para reproduzir a conta (não representa franquia universal)</text>
+
+  <!-- Top boxes: Vistoria Retirada & Devolução -->
+  <rect x="44" y="104" width="272" height="84" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.4"/>
+  <text x="64" y="130" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">1. VISTORIA DE RETIRADA</text>
+  <text x="64" y="158" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700">21.340 km</text>
+  <text x="64" y="178" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Registrado no check-out com foto</text>
+
+  <rect x="344" y="104" width="272" height="84" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.4"/>
+  <text x="364" y="130" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">2. VISTORIA DE DEVOLUÇÃO</text>
+  <text x="364" y="158" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700">22.990 km</text>
+  <text x="364" y="178" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Registrado no check-in com foto</text>
+
+  <rect x="644" y="104" width="272" height="84" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.4"/>
+  <text x="664" y="130" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">3. TOTAL UTILIZADO</text>
+  <text x="664" y="158" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700">1.650 km</text>
+  <text x="664" y="178" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">22.990 − 21.340 = 1.650 km</text>
+
+  <!-- Ruler bar area -->
+  <text x="44" y="226" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Comparação na régua: franquia incluída vs. excedente cobrado</text>
+
+  <!-- Total ruler width = 872px (from x=44 to x=916) representing 1650 km -->
+  <!-- 1250 / 1650 * 872 = 660.6 -> 661 px; 400 / 1650 * 872 = 211.4 -> 211 px -->
+  <rect x="44" y="246" width="661" height="64" rx="8" fill="#dcfce7" stroke="#16324f" stroke-width="1.6"/>
+  <text x="374" y="274" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">Franquia contratual incluída: 1.250 km</text>
+  <text x="374" y="296" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Exemplo: 5 diárias elegíveis × 250 km/dia (custo extra: R$ 0,00)</text>
+
+  <rect x="705" y="246" width="211" height="64" rx="8" fill="#fee2e2" stroke="#16324f" stroke-width="1.6"/>
+  <text x="810" y="274" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Excedente: 400 km</text>
+  <text x="810" y="296" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">1.650 − 1.250 km</text>
+
+  <!-- Scale ticks -->
+  <line x1="44" y1="322" x2="916" y2="322" stroke="#475569" stroke-width="1.5"/>
+  <line x1="44" y1="316" x2="44" y2="330" stroke="#16324f" stroke-width="2"/>
+  <text x="44" y="346" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">0 km</text>
+
+  <line x1="705" y1="316" x2="705" y2="330" stroke="#16324f" stroke-width="2"/>
+  <text x="705" y="346" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">1.250 km (limite)</text>
+
+  <line x1="916" y1="316" x2="916" y2="330" stroke="#16324f" stroke-width="2"/>
+  <text x="916" y="346" text-anchor="end" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">1.650 km (rodado)</text>
+
+  <!-- Bottom calculation summary -->
+  <rect x="44" y="376" width="872" height="128" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.4"/>
+  <text x="66" y="405" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Conferência da cobrança no fechamento (valores hipotéticos)</text>
+  <text x="66" y="431" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14">• Fórmula: (km devolução − km retirada − franquia contratada) × tarifa por km excedente</text>
+  <text x="66" y="455" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">• Conta ilustrativa: (22.990 − 21.340 − 1.250) × R$ 1,20 = 400 × R$ 1,20 = R$ 480,00</text>
+  <text x="66" y="481" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Sempre valide no contrato se a franquia é diária, mensal ou fechada por período e se há regras próprias para horas extras ou prorrogação.</text>
+</svg>

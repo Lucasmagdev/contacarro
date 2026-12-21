@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-118 desc-118">
+  <title id="title-118">Mapa de gastos adicionais durante a indisponibilidade do carro na oficina</title>
+  <desc id="desc-118">Esquema de cálculo do custo de ficar sem o carro na oficina, somando transporte alternativo e despesas acessórias, descontando economias parciais de uso e destacando custos fixos que continuam correndo.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="16"/>
+  <rect x="28" y="24" width="904" height="72" fill="#16324f" rx="12"/>
+  <text x="52" y="54" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Mapa do custo de ficar sem o carro na oficina</text>
+  <text x="52" y="80" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#dbeafe">Como apurar o impacto líquido no orçamento pessoal durante os dias de indisponibilidade</text>
+
+  <!-- Bloco 1: Gastos extras diretos -->
+  <rect x="28" y="118" width="276" height="236" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <rect x="28" y="118" width="276" height="44" fill="#fee2e2" rx="12"/>
+  <rect x="28" y="148" width="276" height="14" fill="#fee2e2"/>
+  <text x="46" y="146" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#16324f">+ 1. Transporte substituto</text>
+  <text x="46" y="186" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Corridas por aplicativo ou táxi</text>
+  <text x="46" y="212" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Transporte público adicional</text>
+  <text x="46" y="238" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Diárias de carro alugado</text>
+  <text x="46" y="264" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Combustível do carro locado</text>
+  <text x="46" y="290" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Proteções e taxas de locação</text>
+  <rect x="44" y="308" width="244" height="32" fill="#f8fafc" rx="6"/>
+  <text x="54" y="328" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Base: recibos e faturas do período</text>
+
+  <!-- Sinal + -->
+  <circle cx="323" cy="236" r="15" fill="#16324f"/>
+  <text x="323" y="242" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#ffffff">+</text>
+
+  <!-- Bloco 2: Despesas acessórias -->
+  <rect x="342" y="118" width="276" height="236" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <rect x="342" y="118" width="276" height="44" fill="#fef3c7" rx="12"/>
+  <rect x="342" y="148" width="276" height="14" fill="#fef3c7"/>
+  <text x="360" y="146" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#16324f">+ 2. Gastos acessórios</text>
+  <text x="360" y="186" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Guincho não coberto por plano</text>
+  <text x="360" y="212" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Entregas ou fretes substitutos</text>
+  <text x="360" y="238" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Deslocamentos extras à oficina</text>
+  <text x="360" y="264" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Estacionamento de carro locado</text>
+  <text x="360" y="290" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Pedágios em rotas alteradas</text>
+  <rect x="358" y="308" width="244" height="32" fill="#f8fafc" rx="6"/>
+  <text x="368" y="328" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Apenas o que ocorreu por causa da parada</text>
+
+  <!-- Sinal - -->
+  <circle cx="637" cy="236" r="15" fill="#16324f"/>
+  <text x="637" y="242" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#ffffff">-</text>
+
+  <!-- Bloco 3: Economias parciais -->
+  <rect x="656" y="118" width="276" height="236" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <rect x="656" y="118" width="276" height="44" fill="#dcfce7" rx="12"/>
+  <rect x="656" y="148" width="276" height="14" fill="#dcfce7"/>
+  <text x="674" y="146" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#16324f">- 3. Economias parciais</text>
+  <text x="674" y="186" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Combustível não consumido</text>
+  <text x="674" y="212" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Estacionamento avulso evitado</text>
+  <text x="674" y="238" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Pedágios não pagos no trajeto</text>
+  <text x="674" y="264" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Desgaste variável suspenso</text>
+  <rect x="672" y="308" width="244" height="32" fill="#f8fafc" rx="6"/>
+  <text x="682" y="328" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Evita superestimar o custo extra</text>
+
+  <!-- Resultado e custos fixos -->
+  <rect x="28" y="378" width="520" height="184" fill="#dbeafe" stroke="#16324f" stroke-width="1.5" rx="12"/>
+  <text x="50" y="410" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#16324f">= Impacto líquido de caixa no período</text>
+  <text x="50" y="438" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#1e293b">Fórmula prática: (Transporte substituto + Gastos acessórios)</text>
+  <text x="50" y="460" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#1e293b">- Economias parciais = Custo líquido de ficar sem o carro.</text>
+  <rect x="50" y="480" width="476" height="62" fill="#ffffff" rx="8"/>
+  <text x="64" y="502" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#16324f">Atenção ao uso profissional:</text>
+  <text x="64" y="522" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">Perda de receita não é automática; exige registro separado e comprovação.</text>
+
+  <rect x="568" y="378" width="364" height="184" fill="#e0e7ff" stroke="#94a3b8" stroke-width="1.5" rx="12"/>
+  <text x="588" y="410" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#16324f">Custos que seguem ativos</text>
+  <text x="588" y="436" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Seguro e assistência contratados</text>
+  <text x="588" y="460" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• IPVA e licenciamento do ano</text>
+  <text x="588" y="484" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Parcela de financiamento ou consórcio</text>
+  <text x="588" y="508" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">• Mensalidade fixa de garagem</text>
+  <text x="588" y="542" font-family="DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Não são gasto novo, mas pesam no mês.</text>
+</svg>

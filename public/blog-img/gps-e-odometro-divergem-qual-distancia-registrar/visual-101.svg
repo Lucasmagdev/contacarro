@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title-101 desc-101">
+  <title id="title-101">Fontes de distância: odômetro do painel versus GPS</title>
+  <desc id="desc-101">Diagrama comparativo mostrando o que o odômetro do painel e o GPS medem, por que podem divergir e em quais usos cada fonte deve ser registrada sem alterar a leitura original.</desc>
+  <rect width="960" height="560" fill="#f8fafc"/>
+  <rect x="28" y="24" width="904" height="72" rx="12" fill="#16324f"/>
+  <text x="52" y="56" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#f8fafc">GPS e odômetro divergem: qual fonte usar em cada registro</text>
+  <text x="52" y="80" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Mantenha cada leitura vinculada à sua origem; nunca altere o painel para igualar o mapa</text>
+
+  <!-- Left column: Odometro -->
+  <rect x="28" y="116" width="436" height="314" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="28" y="116" width="436" height="44" rx="12" fill="#16324f"/>
+  <text x="48" y="144" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" fill="#f8fafc">Odômetro do painel (leitura do veículo)</text>
+
+  <rect x="46" y="176" width="400" height="66" rx="8" fill="#f8fafc"/>
+  <text x="60" y="198" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Como mede</text>
+  <text x="60" y="218" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">Conta o deslocamento pelo sistema do próprio carro,</text>
+  <text x="60" y="234" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">sujeito a pneus, calibragem e calibração de fábrica.</text>
+
+  <rect x="46" y="254" width="400" height="100" rx="8" fill="#dcfce7"/>
+  <text x="60" y="276" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Usos apropriados como referência principal</text>
+  <text x="60" y="298" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#16324f">• Histórico de manutenção e revisões do manual</text>
+  <text x="60" y="318" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#16324f">• Lembretes por quilometragem acumulada</text>
+  <text x="60" y="338" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#16324f">• Conferência de franquia em contrato de locação</text>
+
+  <rect x="46" y="366" width="400" height="48" rx="8" fill="#fef3c7"/>
+  <text x="60" y="387" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="bold" fill="#16324f">Evidência recomendada:</text>
+  <text x="60" y="405" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Foto datada do painel + unidade (km) registrada no ato.</text>
+
+  <!-- Right column: GPS -->
+  <rect x="496" y="116" width="436" height="314" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="496" y="116" width="436" height="44" rx="12" fill="#16324f"/>
+  <text x="516" y="144" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="bold" fill="#f8fafc">GPS / aplicativo de mapa (rota externa)</text>
+
+  <rect x="514" y="176" width="400" height="66" rx="8" fill="#f8fafc"/>
+  <text x="528" y="198" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Como mede</text>
+  <text x="528" y="218" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">Estima a distância por pontos de satélite e mapa,</text>
+  <text x="528" y="234" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">sujeito a túneis, desvios, manobras e perda de sinal.</text>
+
+  <rect x="514" y="254" width="400" height="100" rx="8" fill="#dcfce7"/>
+  <text x="528" y="276" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Usos apropriados como referência auxiliar</text>
+  <text x="528" y="298" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#16324f">• Planejar percurso antes de sair</text>
+  <text x="528" y="318" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#16324f">• Conferir se houve desvio grande ou erro de digitação</text>
+  <text x="528" y="338" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#16324f">• Documentar trajeto quando há exigência externa</text>
+
+  <rect x="514" y="366" width="400" height="48" rx="8" fill="#fef3c7"/>
+  <text x="528" y="387" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="bold" fill="#16324f">Evidência recomendada:</text>
+  <text x="528" y="405" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Captura do trajeto salvo com data, origem e destino.</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="28" y="448" width="904" height="88" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1"/>
+  <text x="50" y="476" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Regra de ouro quando houver divergência (exemplo ilustrativo: painel 148 km vs. GPS 143 km)</text>
+  <text x="50" y="499" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">1. Preserve a leitura real do odômetro no histórico do carro.  2. Anote o valor do GPS em campo separado, identificando a fonte.</text>
+  <text x="50" y="520" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">3. Se a diferença crescer de repente em trajetos conhecidos, verifique calibragem, medida de pneus ou erro de anotação.</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-120 desc-120">
+  <title id="title-120">Matriz de urgência técnica e previsibilidade de gasto na manutenção do carro</title>
+  <desc id="desc-120">Matriz 2 por 2 que classifica serviços do carro conforme a urgência técnica e segurança no eixo vertical e a previsibilidade do gasto no eixo horizontal, separando revisão prevista, urgência imediata, imprevisto não urgente e item programável.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="16"/>
+  <rect x="28" y="24" width="904" height="72" fill="#16324f" rx="12"/>
+  <text x="52" y="54" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Matriz: urgência técnica x previsibilidade do gasto</text>
+  <text x="52" y="80" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#dbeafe">Como separar revisão prevista e reparo urgente no plano sem abrir mão da segurança</text>
+
+  <!-- Eixo Y label -->
+  <rect x="28" y="122" width="44" height="392" fill="#e2e8f0" rx="10"/>
+  <text x="50" y="318" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#16324f" transform="rotate(-90 50 318)">URGÊNCIA TÉCNICA E SEGURANÇA (BAIXA -> ALTA)</text>
+
+  <!-- Cabeçalhos X (topo) -->
+  <rect x="88" y="114" width="414" height="34" fill="#16324f" rx="8"/>
+  <text x="295" y="136" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">BAIXA PREVISIBILIDADE (IMPREVISTO)</text>
+
+  <rect x="518" y="114" width="414" height="34" fill="#16324f" rx="8"/>
+  <text x="725" y="136" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">ALTA PREVISIBILIDADE (PREVISTO)</text>
+
+  <!-- Quadrante Superior Esquerdo: Alta urgência + Baixa previsibilidade -->
+  <rect x="88" y="160" width="414" height="172" fill="#fee2e2" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <text x="108" y="188" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#16324f">1. Reparo urgente imprevisto</text>
+  <text x="108" y="212" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">Falha súbita que afeta segurança, dirigibilidade</text>
+  <text x="108" y="230" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">ou pode agravar dano mecânico se rodar.</text>
+  <rect x="108" y="248" width="374" height="68" fill="#ffffff" rx="8"/>
+  <text x="122" y="270" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#16324f">Ação no plano:</text>
+  <text x="122" y="290" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">Prioridade máxima. Acione reserva dedicada e</text>
+  <text x="122" y="306" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">reorganize itens não urgentes do mês.</text>
+
+  <!-- Quadrante Superior Direito: Alta urgência + Alta previsibilidade -->
+  <rect x="518" y="160" width="414" height="172" fill="#fef3c7" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <text x="538" y="188" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#16324f">2. Item previsto que venceu o prazo</text>
+  <text x="538" y="212" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">Componente de desgaste esperado (ex.: freios,</text>
+  <text x="538" y="230" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">pneus ou correia) já no limite técnico.</text>
+  <rect x="538" y="248" width="374" height="68" fill="#ffffff" rx="8"/>
+  <text x="552" y="270" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#16324f">Ação no plano:</text>
+  <text x="552" y="290" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">Tratar como urgente agora, mas puxar para o</text>
+  <text x="552" y="306" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">calendário previsto no próximo ciclo.</text>
+
+  <!-- Quadrante Inferior Esquerdo: Baixa urgência + Baixa previsibilidade -->
+  <rect x="88" y="346" width="414" height="168" fill="#e0e7ff" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <text x="108" y="374" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#16324f">3. Imprevisto sem risco imediato</text>
+  <text x="108" y="398" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">Defeito inesperado de conforto ou acabamento</text>
+  <text x="108" y="416" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">confirmado como seguro em avaliação técnica.</text>
+  <rect x="108" y="434" width="374" height="64" fill="#ffffff" rx="8"/>
+  <text x="122" y="456" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#16324f">Ação no plano:</text>
+  <text x="122" y="476" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">Cotar com calma e agendar sem comprometer</text>
+  <text x="122" y="492" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">segurança nem revisões obrigatórias.</text>
+
+  <!-- Quadrante Inferior Direito: Baixa urgência + Alta previsibilidade -->
+  <rect x="518" y="346" width="414" height="168" fill="#dcfce7" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <text x="538" y="374" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#16324f">4. Revisão prevista no calendário</text>
+  <text x="538" y="398" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">Itens do manual do proprietário acompanhados</text>
+  <text x="538" y="416" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#334155">por tempo ou quilometragem com antecedência.</text>
+  <rect x="538" y="434" width="374" height="64" fill="#ffffff" rx="8"/>
+  <text x="552" y="456" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#16324f">Ação no plano:</text>
+  <text x="552" y="476" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">Provisionar no orçamento mensal e executar</text>
+  <text x="552" y="492" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">na janela indicada pelo fabricante.</text>
+
+  <!-- Rodapé -->
+  <rect x="88" y="528" width="844" height="42" fill="#dbeafe" rx="10"/>
+  <text x="510" y="554" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Regra de ouro: segurança e avaliação técnica definem o "quando"; previsibilidade define "de qual verba sai".</text>
+</svg>

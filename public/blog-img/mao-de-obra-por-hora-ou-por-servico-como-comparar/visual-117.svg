@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-117 desc-117">
+  <title id="title-117">Quadro comparativo de mão de obra por hora e por serviço com escopo controlado</title>
+  <desc id="desc-117">Comparação entre cobrança por hora técnica e cobrança fechada por serviço na oficina, destacando como o preço é formado, onde está o risco de variação e quais controles de escopo equilibram a comparação.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="16"/>
+  <rect x="28" y="24" width="904" height="72" fill="#16324f" rx="12"/>
+  <text x="52" y="54" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Mão de obra por hora vs. por serviço: quadro de hipóteses</text>
+  <text x="52" y="80" font-family="DejaVu Sans, sans-serif" font-size="13" fill="#dbeafe">Como comparar duas propostas diferentes mantendo o mesmo escopo e regras claras de alteração</text>
+
+  <!-- Coluna Esquerda: Por Hora -->
+  <rect x="28" y="114" width="440" height="316" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <rect x="28" y="114" width="440" height="46" fill="#dbeafe" rx="12"/>
+  <rect x="28" y="146" width="440" height="14" fill="#dbeafe"/>
+  <text x="48" y="143" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#16324f">1. Cobrança por hora técnica</text>
+
+  <text x="48" y="186" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#16324f">Como o valor é formado</text>
+  <text x="48" y="206" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">Valor da hora x tempo estimado ou apontado no serviço.</text>
+
+  <rect x="48" y="222" width="400" height="56" fill="#dcfce7" rx="8"/>
+  <text x="62" y="242" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Quando tende a ser mais transparente</text>
+  <text x="62" y="262" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#334155">Diagnósticos abertos, falhas intermitentes ou desmontagem inicial.</text>
+
+  <rect x="48" y="290" width="400" height="58" fill="#fef3c7" rx="8"/>
+  <text x="62" y="310" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Ponto de atenção</text>
+  <text x="62" y="330" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#334155">Sem teto estimado, o tempo pode crescer sem previsibilidade.</text>
+
+  <rect x="48" y="360" width="400" height="54" fill="#f1f5f9" rx="8"/>
+  <text x="62" y="380" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#16324f">O que pedir por escrito:</text>
+  <text x="62" y="399" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">Estimativa de horas, critério de fração e trava para hora extra.</text>
+
+  <!-- Coluna Direita: Por Serviço -->
+  <rect x="492" y="114" width="440" height="316" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="12"/>
+  <rect x="492" y="114" width="440" height="46" fill="#e0e7ff" rx="12"/>
+  <rect x="492" y="146" width="440" height="14" fill="#e0e7ff"/>
+  <text x="512" y="143" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#16324f">2. Cobrança fechada por serviço</text>
+
+  <text x="512" y="186" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#16324f">Como o valor é formado</text>
+  <text x="512" y="206" font-family="DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">Preço fechado para uma tarefa definida do início ao fim.</text>
+
+  <rect x="512" y="222" width="400" height="56" fill="#dcfce7" rx="8"/>
+  <text x="526" y="242" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Quando tende a ser mais previsível</text>
+  <text x="526" y="262" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#334155">Trocas padronizadas com procedimento conhecido e peças definidas.</text>
+
+  <rect x="512" y="290" width="400" height="58" fill="#fee2e2" rx="8"/>
+  <text x="526" y="310" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#16324f">Ponto de atenção</text>
+  <text x="526" y="330" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#334155">Escopo vago pode gerar cobranças extras por itens "fora do pacote".</text>
+
+  <rect x="512" y="360" width="400" height="54" fill="#f1f5f9" rx="8"/>
+  <text x="526" y="380" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#16324f">O que pedir por escrito:</text>
+  <text x="526" y="399" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#475569">Lista exata do que está incluso (testes, ajustes, descarte, retorno).</text>
+
+  <!-- Faixa inferior: Escopo controlado -->
+  <rect x="28" y="448" width="904" height="118" fill="#ffffff" stroke="#16324f" stroke-width="1.5" rx="12"/>
+  <rect x="28" y="448" width="904" height="34" fill="#16324f" rx="12"/>
+  <rect x="28" y="468" width="904" height="14" fill="#16324f"/>
+  <text x="48" y="471" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700" fill="#ffffff">3 regras de escopo controlado para comparar propostas equivalentes</text>
+
+  <rect x="48" y="494" width="276" height="58" fill="#dbeafe" rx="8"/>
+  <text x="60" y="514" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#16324f">A. Mesmo pacote de tarefas</text>
+  <text x="60" y="534" font-family="DejaVu Sans, sans-serif" font-size="11.5" fill="#334155">Peças, insumos e testes iguais nas 2 cotações.</text>
+
+  <rect x="342" y="494" width="276" height="58" fill="#dcfce7" rx="8"/>
+  <text x="354" y="514" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#16324f">B. Aprovação prévia de extra</text>
+  <text x="354" y="534" font-family="DejaVu Sans, sans-serif" font-size="11.5" fill="#334155">Qualquer hora ou item adicional pede aceite.</text>
+
+  <rect x="636" y="494" width="276" height="58" fill="#fef3c7" rx="8"/>
+  <text x="648" y="514" font-family="DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#16324f">C. Garantia e prazo registrados</text>
+  <text x="648" y="534" font-family="DejaVu Sans, sans-serif" font-size="11.5" fill="#334155">Compare prazo de entrega e cobertura da OS.</text>
+</svg>

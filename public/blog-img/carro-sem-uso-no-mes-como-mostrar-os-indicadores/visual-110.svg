@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="t110 d110">
+  <title id="t110">Painel comparativo de estados de dado para mês sem uso</title>
+  <desc id="d110">Matriz com três colunas comparando os estados 0 km confirmado, dado ausente e divisão não aplicável, mostrando como exibir distância, custo mensal e custo por km sem ambiguidade.</desc>
+  <rect width="960" height="580" rx="16" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="72" rx="12" fill="#16324f"/>
+  <text x="48" y="52" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Estados de dado no relatório quando o carro não roda no mês</text>
+  <text x="48" y="76" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Como diferenciar zero confirmado, ausência de leitura e divisão não aplicável sem distorcer o histórico</text>
+
+  <!-- Coluna 1: 0 km confirmado -->
+  <rect x="24" y="114" width="292" height="340" rx="12" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="24" y="114" width="292" height="52" rx="12" fill="#dcfce7"/>
+  <text x="170" y="138" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">1. Zero confirmado (0 km)</text>
+  <text x="170" y="156" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Duas leituras iguais no período</text>
+  <text x="40" y="194" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Evidência (ilustrativa):</text>
+  <text x="40" y="214" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Início: 51.700 km | Fim: 51.700 km</text>
+  <text x="40" y="246" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Como exibir no painel:</text>
+  <text x="40" y="268" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Distância: 0 km</text>
+  <text x="40" y="290" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Gasto no mês: R$ 450,00</text>
+  <text x="40" y="312" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Custo/km: N/A (0 km no mês)</text>
+  <rect x="40" y="338" width="260" height="96" rx="8" fill="#dcfce7"/>
+  <text x="52" y="362" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Efeito no acumulado:</text>
+  <text x="52" y="384" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">O gasto entra na soma do período</text>
+  <text x="52" y="402" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">maior (ex.: bimestre ou ano) e a</text>
+  <text x="52" y="420" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">distância soma 0 km.</text>
+
+  <!-- Coluna 2: Dado ausente -->
+  <rect x="334" y="114" width="292" height="340" rx="12" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="334" y="114" width="292" height="52" rx="12" fill="#fef3c7"/>
+  <text x="480" y="138" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">2. Dado ausente (sem leitura)</text>
+  <text x="480" y="156" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Ninguém anotou o odômetro</text>
+  <text x="350" y="194" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Evidência (ilustrativa):</text>
+  <text x="350" y="214" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Início: 51.700 km | Fim: em branco</text>
+  <text x="350" y="246" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Como exibir no painel:</text>
+  <text x="350" y="268" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Distância: Sem leitura</text>
+  <text x="350" y="290" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Gasto no mês: R$ 320,00</text>
+  <text x="350" y="312" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Custo/km: Indisponível</text>
+  <rect x="350" y="338" width="260" height="96" rx="8" fill="#fef3c7"/>
+  <text x="362" y="362" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Risco se preencher com 0:</text>
+  <text x="362" y="384" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">Simula que o carro ficou parado,</text>
+  <text x="362" y="402" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">esconde uso real e distorce a</text>
+  <text x="362" y="420" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">média do mês seguinte.</text>
+
+  <!-- Coluna 3: Divisão não aplicável -->
+  <rect x="644" y="114" width="292" height="340" rx="12" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="644" y="114" width="292" height="52" rx="12" fill="#fee2e2"/>
+  <text x="790" y="138" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">3. Erro a evitar no cálculo</text>
+  <text x="790" y="156" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Dividir gasto por zero ou forçar 0</text>
+  <text x="660" y="194" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Exemplos problemáticos:</text>
+  <text x="660" y="216" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">✗ Exibir "#DIV/0!" na tabela</text>
+  <text x="660" y="238" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">✗ Trocar erro por "R$ 0,00/km"</text>
+  <text x="660" y="260" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">✗ Inventar "1 km" para fechar conta</text>
+  <text x="660" y="294" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Regra segura:</text>
+  <rect x="660" y="308" width="260" height="126" rx="8" fill="#dbeafe"/>
+  <text x="672" y="332" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">Use rótulo explícito ("N/A — 0 km"</text>
+  <text x="672" y="350" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">ou "Sem leitura") e exclua o mês</text>
+  <text x="672" y="368" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">apenas de médias simples de R$/km,</text>
+  <text x="672" y="386" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">mantendo o gasto no total em R$ e</text>
+  <text x="672" y="404" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#16324f">no cálculo ponderado acumulado.</text>
+
+  <!-- Rodapé comparativo -->
+  <rect x="24" y="476" width="912" height="80" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="48" y="506" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Exemplo acumulado (cenário ilustrativo — Meses 1 e 2 com leitura confirmada)</text>
+  <text x="48" y="532" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">Mês 1: R$ 800 em 500 km (R$ 1,60/km) + Mês 2: R$ 450 em 0 km (N/A)  →  Bimestre: R$ 1.250 / 500 km = R$ 2,50/km</text>
+</svg>

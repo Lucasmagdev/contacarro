@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-105 desc-105">
+  <title id="title-105">Fluxo de conversão de milhas para quilômetros no histórico do carro</title>
+  <desc id="desc-105">Infográfico em três etapas mostrando como preservar a leitura original em milhas, aplicar o fator exato de 1,609344 km por milha e registrar o valor convertido em km sem misturar unidades, usando um exemplo hipotético de 40.000 mi para 46.250 mi.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <rect x="0" y="0" width="960" height="78" fill="#16324f" rx="16"/>
+  <rect x="0" y="56" width="960" height="22" fill="#16324f"/>
+  <text x="40" y="36" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700">Painel em milhas: como manter o histórico em km sem misturar unidades</text>
+  <text x="40" y="61" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Fluxo documental com exemplo hipotético (fator internacional: 1 milha = 1,609344 km)</text>
+
+  <!-- Step 1 -->
+  <rect x="36" y="108" width="268" height="248" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="54" y="124" width="96" height="26" rx="13" fill="#16324f"/>
+  <text x="102" y="142" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">ETAPA 1</text>
+  <text x="54" y="176" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Valor original (mi)</text>
+  <text x="54" y="200" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Guarde exatamente o número</text>
+  <text x="54" y="218" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">exibido no odômetro e a unidade.</text>
+  <rect x="54" y="238" width="232" height="44" rx="8" fill="#ffffff"/>
+  <text x="68" y="257" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Leitura 1 (hipotética)</text>
+  <text x="68" y="275" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">40.000 mi</text>
+  <rect x="54" y="294" width="232" height="44" rx="8" fill="#ffffff"/>
+  <text x="68" y="313" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Leitura 2 (hipotética)</text>
+  <text x="68" y="331" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">46.250 mi (+6.250 mi)</text>
+
+  <!-- Arrow 1 -->
+  <line x1="308" y1="232" x2="338" y2="232" stroke="#16324f" stroke-width="3"/>
+  <polygon points="338,224 352,232 338,240" fill="#16324f"/>
+
+  <!-- Step 2 -->
+  <rect x="356" y="108" width="248" height="248" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="374" y="124" width="96" height="26" rx="13" fill="#16324f"/>
+  <text x="422" y="142" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">ETAPA 2</text>
+  <text x="374" y="176" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Regra de conversão</text>
+  <text x="374" y="200" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Aplique sempre o mesmo fator</text>
+  <text x="374" y="218" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">e documente o arredondamento.</text>
+  <rect x="374" y="238" width="212" height="50" rx="8" fill="#ffffff"/>
+  <text x="480" y="261" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">km = milhas × 1,609344</text>
+  <text x="480" y="279" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Evite aproximar para × 1,6</text>
+  <rect x="374" y="298" width="212" height="40" rx="8" fill="#ffffff"/>
+  <text x="480" y="316" text-anchor="middle" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">Arredondamento padrão:</text>
+  <text x="480" y="331" text-anchor="middle" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">inteiro mais próximo no resumo</text>
+
+  <!-- Arrow 2 -->
+  <line x1="608" y1="232" x2="638" y2="232" stroke="#16324f" stroke-width="3"/>
+  <polygon points="638,224 652,232 638,240" fill="#16324f"/>
+
+  <!-- Step 3 -->
+  <rect x="656" y="108" width="268" height="248" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="674" y="124" width="96" height="26" rx="13" fill="#16324f"/>
+  <text x="722" y="142" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">ETAPA 3</text>
+  <text x="674" y="176" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Valor convertido (km)</text>
+  <text x="674" y="200" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">Use a coluna em km para médias,</text>
+  <text x="674" y="218" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">revisões e comparação de gastos.</text>
+  <rect x="674" y="238" width="232" height="44" rx="8" fill="#ffffff"/>
+  <text x="688" y="257" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Leitura 1 convertida</text>
+  <text x="688" y="275" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">64.374 km (64.373,76)</text>
+  <rect x="674" y="294" width="232" height="44" rx="8" fill="#ffffff"/>
+  <text x="688" y="313" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Leitura 2 convertida</text>
+  <text x="688" y="331" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">74.432 km (+10.058 km)</text>
+
+  <!-- Bottom warning box -->
+  <rect x="36" y="382" width="888" height="122" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.2"/>
+  <text x="58" y="410" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">Alerta de conferência: o que acontece se você misturar unidades</text>
+  <text x="58" y="436" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">• Erro comum: lançar 40.000 mi como se fossem km e depois anotar 74.432 km na revisão seguinte.</text>
+  <text x="58" y="458" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="13">• Distorção gerada: o intervalo aparente sobe para 34.432 km em vez de 10.058 km (+24.374 km artificiais).</text>
+  <text x="58" y="480" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">Regra prática: nunca apague a leitura em milhas nem tente alterar o odômetro; mantenha os dois campos lado a lado.</text>
+</svg>

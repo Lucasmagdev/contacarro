@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-107 desc-107">
+  <title id="title-107">Mapa de confiança de registros datados e não datados do odômetro</title>
+  <desc id="desc-107">Matriz em três níveis classificando registros de quilometragem segundo a qualidade da data e da evidência: alta confiança para cálculos, confiança parcial apenas para referência de ordem e baixa confiança para isolamento fora das contas.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <rect x="0" y="0" width="960" height="78" fill="#16324f" rx="16"/>
+  <rect x="0" y="56" width="960" height="22" fill="#16324f"/>
+  <text x="40" y="36" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700">Mapa de confiança: registros datados vs. sem data</text>
+  <text x="40" y="61" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Critério para decidir o que entra nos cálculos de média mensal, custo/km e prazos</text>
+
+  <!-- Column headers -->
+  <rect x="36" y="102" width="210" height="36" rx="8" fill="#16324f"/>
+  <text x="141" y="125" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">NÍVEL DE CONFIANÇA</text>
+
+  <rect x="258" y="102" width="320" height="36" rx="8" fill="#16324f"/>
+  <text x="418" y="125" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">COMO O REGISTRO CHEGOU</text>
+
+  <rect x="590" y="102" width="334" height="36" rx="8" fill="#16324f"/>
+  <text x="757" y="125" text-anchor="middle" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">USO SEGURO NO HISTÓRICO</text>
+
+  <!-- Row 1: High -->
+  <rect x="36" y="150" width="210" height="106" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.4"/>
+  <text x="54" y="182" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">1. Alta confiança</text>
+  <text x="54" y="204" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Leitura + data exata</text>
+  <text x="54" y="222" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">com comprovante</text>
+
+  <rect x="258" y="150" width="320" height="106" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="274" y="178" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">Exemplos:</text>
+  <text x="274" y="200" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Nota fiscal ou OS datada da oficina</text>
+  <text x="274" y="220" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Foto do painel com data original preservada</text>
+  <text x="274" y="240" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Cupom fiscal ou laudo de vistoria datado</text>
+
+  <rect x="590" y="150" width="334" height="106" rx="10" fill="#dcfce7" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="606" y="178" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">Liberado para:</text>
+  <text x="606" y="200" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Calcular média de km/mês e custo/km</text>
+  <text x="606" y="220" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Definir prazos por data ou quilometragem</text>
+  <text x="606" y="240" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Comprovar evolução contínua do carro</text>
+
+  <!-- Row 2: Partial -->
+  <rect x="36" y="268" width="210" height="106" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.4"/>
+  <text x="54" y="300" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">2. Parcial (janela)</text>
+  <text x="54" y="322" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Leitura real, mas data</text>
+  <text x="54" y="340" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">apenas aproximada</text>
+
+  <rect x="258" y="268" width="320" height="106" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="274" y="296" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">Exemplos:</text>
+  <text x="274" y="318" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Etiqueta de óleo sem dia, só mês/ano</text>
+  <text x="274" y="338" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Leitura entre duas notas datadas (fev–ago)</text>
+  <text x="274" y="358" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Mensagem antiga sem foto do comprovante</text>
+
+  <rect x="590" y="268" width="334" height="106" rx="10" fill="#fef3c7" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="606" y="296" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">Uso restrito:</text>
+  <text x="606" y="318" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Marcar explicitamente como "data estimada"</text>
+  <text x="606" y="338" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Excluir de médias mensais de curto prazo</text>
+  <text x="606" y="358" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Usar só como referência de ordem de serviço</text>
+
+  <!-- Row 3: Low -->
+  <rect x="36" y="386" width="210" height="112" rx="10" fill="#fee2e2" stroke="#16324f" stroke-width="1.4"/>
+  <text x="54" y="418" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">3. Sem data</text>
+  <text x="54" y="440" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Número solto, sem dia</text>
+  <text x="54" y="458" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">nem documento</text>
+
+  <rect x="258" y="386" width="320" height="112" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="274" y="414" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">Exemplos:</text>
+  <text x="274" y="436" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Anotação em papel solto no porta-luvas</text>
+  <text x="274" y="456" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Print recortado sem data nem contexto</text>
+  <text x="274" y="476" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Memória aproximada ("uns 58.000 km")</text>
+
+  <rect x="590" y="386" width="334" height="112" rx="10" fill="#fee2e2" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="606" y="414" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700">Ação segura:</text>
+  <text x="606" y="436" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Não inventar data para "fechar" a linha</text>
+  <text x="606" y="456" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Guardar em campo de observação separado</text>
+  <text x="606" y="476" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">• Promover só se achar recibo ou extrato</text>
+</svg>

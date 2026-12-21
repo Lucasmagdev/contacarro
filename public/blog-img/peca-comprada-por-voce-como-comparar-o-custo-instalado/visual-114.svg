@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-114 desc-114">
+  <title id="title-114">Matriz de custo instalado e responsabilidades: peça própria versus peça da oficina</title>
+  <desc id="desc-114">Matriz comparativa em cinco critérios entre comprar a peça por conta própria e adquirir pela oficina: composição do custo, compatibilidade e troca, mão de obra de retrabalho, documentação e garantia, e tempo de carro parado.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="12"/>
+  <rect x="0" y="0" width="960" height="74" fill="#16324f" rx="12"/>
+  <rect x="0" y="54" width="960" height="20" fill="#16324f"/>
+  <text x="36" y="34" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Peça comprada por você vs. peça fornecida pela oficina</text>
+  <text x="36" y="57" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Matriz prática para comparar custo instalado e divisão de responsabilidades antes de aprovar</text>
+
+  <!-- Column headers -->
+  <rect x="36" y="92" width="210" height="44" rx="6" fill="#e0e7ff"/>
+  <text x="52" y="119" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Critério de avaliação</text>
+
+  <rect x="256" y="92" width="328" height="44" rx="6" fill="#fef3c7"/>
+  <text x="274" y="119" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#92400e">Peça comprada por você</text>
+
+  <rect x="594" y="92" width="330" height="44" rx="6" fill="#dcfce7"/>
+  <text x="612" y="119" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#166534">Peça fornecida pela oficina</text>
+
+  <!-- Row 1 -->
+  <rect x="36" y="146" width="210" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="50" y="178" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Custo total instalado</text>
+  <text x="50" y="198" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">O que entra na conta</text>
+
+  <rect x="256" y="146" width="328" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="270" y="173" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Peça + frete + insumos extras + mão de obra</text>
+  <text x="270" y="193" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">(oficina pode cobrar hora técnica diferente</text>
+  <text x="270" y="209" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">quando não fornece o componente).</text>
+
+  <rect x="594" y="146" width="330" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="608" y="173" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Valor da peça com margem da oficina +</text>
+  <text x="608" y="193" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">mão de obra discriminada na mesma OS,</text>
+  <text x="608" y="209" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">sem custo separado de entrega ao cliente.</text>
+
+  <!-- Row 2 -->
+  <rect x="36" y="230" width="210" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="50" y="262" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Compatibilidade</text>
+  <text x="50" y="282" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Código e encaixe</text>
+
+  <rect x="256" y="230" width="328" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="270" y="257" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Você confere código OEM/chassi e arca</text>
+  <text x="270" y="277" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">com logística de devolução se vier errada</text>
+  <text x="270" y="293" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">ou incompatível com a versão do carro.</text>
+
+  <rect x="594" y="230" width="330" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="608" y="257" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">A oficina seleciona e confere a peça junto</text>
+  <text x="608" y="277" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">ao fornecedor; trocas por erro de aplicação</text>
+  <text x="608" y="293" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">ficam sob coordenação da própria oficina.</text>
+
+  <!-- Row 3 -->
+  <rect x="36" y="314" width="210" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="50" y="346" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Retrabalho</text>
+  <text x="50" y="366" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Se a peça falhar</text>
+
+  <rect x="256" y="314" width="328" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="270" y="341" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Responsabilidade se divide: vendedor responde</text>
+  <text x="270" y="361" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">pela peça e oficina pela montagem; nova mão</text>
+  <text x="270" y="377" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">de obra pode ser cobrada se o defeito for da peça.</text>
+
+  <rect x="594" y="314" width="330" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="608" y="341" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Ponto único de atendimento na oficina para</text>
+  <text x="608" y="361" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">avaliar peça e serviço juntos, conforme</text>
+  <text x="608" y="377" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">termos registrados na ordem de serviço.</text>
+
+  <!-- Row 4 -->
+  <rect x="36" y="398" width="210" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="50" y="430" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Tempo de carro parado</text>
+  <text x="50" y="450" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Impacto na agenda</text>
+
+  <rect x="256" y="398" width="328" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="270" y="425" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Exige espera do frete antes de agendar e</text>
+  <text x="270" y="445" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">pode prolongar o carro no elevador caso</text>
+  <text x="270" y="461" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">falte algum componente auxiliar na montagem.</text>
+
+  <rect x="594" y="398" width="330" height="74" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="608" y="425" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Costuma agilizar reposição quando a oficina</text>
+  <text x="608" y="445" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">tem distribuidores locais, mas ainda depende</text>
+  <text x="608" y="461" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">da disponibilidade real da peça no mercado.</text>
+
+  <!-- Bottom takeaway -->
+  <rect x="36" y="492" width="888" height="74" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1.2"/>
+  <text x="56" y="520" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Regra prática de decisão:</text>
+  <text x="234" y="520" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Compare sempre o custo total instalado + risco de retrabalho. Antes de comprar fora,</text>
+  <text x="56" y="542" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">confirme por escrito se a oficina instala peça de terceiros, o valor da mão de obra e quais itens auxiliares serão necessários.</text>
+</svg>
