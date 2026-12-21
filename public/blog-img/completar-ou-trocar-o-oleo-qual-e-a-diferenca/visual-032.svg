@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-032 desc-032">
+  <title id="title-032">Diagrama de completar versus trocar o óleo e seus registros separados</title>
+  <desc id="desc-032">Fluxo paralelo comparando a reposição de nível de óleo com a troca completa, destacando o que muda no motor e como cada evento deve ser anotado no histórico sem zerar o ciclo errado.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+
+  <!-- Cabeçalho -->
+  <rect x="32" y="24" width="896" height="72" rx="12" fill="#16324f"/>
+  <text x="56" y="56" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#ffffff">Completar x trocar o óleo: duas operações, dois registros</text>
+  <text x="56" y="80" font-family="DejaVu Sans,sans-serif" font-size="13.5" fill="#dbeafe">Repor volume faltante mantém o ciclo atual correndo; apenas a troca completa reinicia o prazo do plano de manutenção.</text>
+
+  <!-- Faixa Superior: Completar o nível -->
+  <rect x="32" y="114" width="896" height="158" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="32" y="114" width="210" height="158" rx="12" fill="#fef3c7"/>
+  <rect x="226" y="114" width="16" height="158" fill="#fef3c7"/>
+  <text x="52" y="156" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Operação A</text>
+  <text x="52" y="182" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#92400e">Completar o nível</text>
+  <text x="52" y="206" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#78350f">(reposição pontual)</text>
+
+  <!-- Passo A1 -->
+  <rect x="266" y="136" width="204" height="114" rx="10" fill="#f8fafc" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="280" y="160" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">O que acontece no motor</text>
+  <text x="280" y="182" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Adiciona-se óleo novo com a</text>
+  <text x="280" y="199" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">mesma especificação apenas</text>
+  <text x="280" y="216" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">para corrigir a marca na vareta.</text>
+  <text x="280" y="236" font-family="DejaVu Sans,sans-serif" font-size="11.5" font-weight="700" fill="#92400e">Óleo usado e filtro permanecem.</text>
+
+  <!-- Seta A -->
+  <line x1="474" y1="193" x2="502" y2="193" stroke="#16324f" stroke-width="2"/>
+  <polygon points="502,193 493,188 493,198" fill="#16324f"/>
+
+  <!-- Passo A2 -->
+  <rect x="506" y="136" width="186" height="114" rx="10" fill="#fee2e2"/>
+  <text x="520" y="160" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#991b1b">Efeito no prazo</text>
+  <text x="520" y="184" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#7f1d1d">NÃO zera o intervalo</text>
+  <text x="520" y="204" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#7f1d1d">A próxima troca continua</text>
+  <text x="520" y="221" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#7f1d1d">contando a partir da última</text>
+  <text x="520" y="238" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#7f1d1d">troca completa.</text>
+
+  <!-- Seta A2 -->
+  <line x1="696" y1="193" x2="722" y2="193" stroke="#16324f" stroke-width="2"/>
+  <polygon points="722,193 713,188 713,198" fill="#16324f"/>
+
+  <!-- Passo A3 -->
+  <rect x="726" y="136" width="184" height="114" rx="10" fill="#e0e7ff"/>
+  <text x="740" y="160" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Registro separado</text>
+  <text x="740" y="182" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#16324f">• Tipo: Reposição de nível</text>
+  <text x="740" y="199" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#16324f">• Data e hodômetro</text>
+  <text x="740" y="216" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#16324f">• Volume adicionado</text>
+  <text x="740" y="233" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#16324f">• Especificação do óleo</text>
+
+  <!-- Faixa Inferior: Troca completa -->
+  <rect x="32" y="290" width="896" height="158" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="32" y="290" width="210" height="158" rx="12" fill="#dcfce7"/>
+  <rect x="226" y="290" width="16" height="158" fill="#dcfce7"/>
+  <text x="52" y="332" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Operação B</text>
+  <text x="52" y="358" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#166534">Troca completa</text>
+  <text x="52" y="382" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#14532d">(manutenção do plano)</text>
+
+  <!-- Passo B1 -->
+  <rect x="266" y="312" width="204" height="114" rx="10" fill="#f8fafc" stroke="#86efac" stroke-width="1.2"/>
+  <text x="280" y="336" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">O que acontece no motor</text>
+  <text x="280" y="358" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Drena-se o óleo usado, troca-se</text>
+  <text x="280" y="375" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">o filtro conforme o manual e</text>
+  <text x="280" y="392" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">abastece-se com carga nova</text>
+  <text x="280" y="409" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">na especificação correta.</text>
+
+  <!-- Seta B -->
+  <line x1="474" y1="369" x2="502" y2="369" stroke="#16324f" stroke-width="2"/>
+  <polygon points="502,369 493,364 493,374" fill="#16324f"/>
+
+  <!-- Passo B2 -->
+  <rect x="506" y="312" width="186" height="114" rx="10" fill="#dcfce7"/>
+  <text x="520" y="336" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#166534">Efeito no prazo</text>
+  <text x="520" y="360" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="700" fill="#14532d">INICIA novo ciclo</text>
+  <text x="520" y="380" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#14532d">A contagem de tempo e km</text>
+  <text x="520" y="397" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#14532d">recomeça segundo o plano</text>
+  <text x="520" y="414" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#14532d">do fabricante do veículo.</text>
+
+  <!-- Seta B2 -->
+  <line x1="696" y1="369" x2="722" y2="369" stroke="#16324f" stroke-width="2"/>
+  <polygon points="722,369 713,364 713,374" fill="#16324f"/>
+
+  <!-- Passo B3 -->
+  <rect x="726" y="312" width="184" height="114" rx="10" fill="#dbeafe"/>
+  <text x="740" y="336" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Registro de troca</text>
+  <text x="740" y="358" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#16324f">• Tipo: Troca completa</text>
+  <text x="740" y="375" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#16324f">• Data, km e oficina</text>
+  <text x="740" y="392" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#16324f">• Óleo + filtro + anel</text>
+  <text x="740" y="409" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#16324f">• Nota/OS arquivada</text>
+
+  <!-- Rodapé -->
+  <rect x="32" y="466" width="896" height="50" rx="10" fill="#16324f"/>
+  <text x="54" y="496" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#ffffff">Atenção: baixas recorrentes entre trocas exigem checagem técnica — consulte o manual do modelo e uma oficina de confiança.</text>
+</svg>

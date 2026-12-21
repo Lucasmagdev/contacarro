@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="title-022 desc-022">
+  <title id="title-022">Fatores que influenciam a perda de valor do carro além da quilometragem</title>
+  <desc id="desc-022">Diagrama sem pesos fixos mostrando quatro grupos de fatores que afetam o valor de revenda — tempo, uso, conservação e mercado — em contraste com o erro de dividir toda a perda pelo número de quilômetros rodados.</desc>
+  <rect width="960" height="580" fill="#f8fafc" rx="16"/>
+  <text x="48" y="52" font-family="DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#16324f">Por que a perda de valor não depende só dos km rodados</text>
+  <text x="48" y="78" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">Quatro grupos de fatores atuam juntos na revenda — sem peso fixo universal entre eles.</text>
+
+  <!-- Bloco 1: Tempo -->
+  <rect x="48" y="110" width="290" height="145" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="68" y="140" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">1. Tempo e idade do modelo</text>
+  <text x="68" y="166" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Virada de ano-modelo.</text>
+  <text x="68" y="188" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Mudança de geração ou reestilização.</text>
+  <text x="68" y="210" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Fim da garantia de fábrica.</text>
+  <text x="68" y="236" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Atua mesmo com o carro pouco rodado.</text>
+
+  <!-- Bloco 2: Uso e km -->
+  <rect x="622" y="110" width="290" height="145" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="642" y="140" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">2. Uso e quilometragem</text>
+  <text x="642" y="166" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Total acumulado no hodômetro.</text>
+  <text x="642" y="188" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Tipo de trajeto (urbano, estrada, severo).</text>
+  <text x="642" y="210" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Desgaste de itens de manutenção.</text>
+  <text x="642" y="236" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Apenas uma parte da equação.</text>
+
+  <!-- Bloco 3: Condição e histórico -->
+  <rect x="48" y="305" width="290" height="145" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="68" y="335" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">3. Condição e histórico</text>
+  <text x="68" y="361" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Revisões comprovadas por notas.</text>
+  <text x="68" y="383" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Estado de lataria, pintura e interior.</text>
+  <text x="68" y="405" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Registro de sinistros ou leilão.</text>
+  <text x="68" y="431" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Diferencia carros do mesmo ano e km.</text>
+
+  <!-- Bloco 4: Mercado -->
+  <rect x="622" y="305" width="290" height="145" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="642" y="335" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">4. Mercado e liquidez</text>
+  <text x="642" y="361" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Demanda local pela versão e cor.</text>
+  <text x="642" y="383" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Preço do modelo zero-km e crédito.</text>
+  <text x="642" y="405" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Canal escolhido na revenda.</text>
+  <text x="642" y="431" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Muda conforme época e região.</text>
+
+  <!-- Centro -->
+  <rect x="378" y="218" width="204" height="124" rx="14" fill="#16324f"/>
+  <text x="480" y="258" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Valor de revenda</text>
+  <text x="480" y="280" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#ffffff">observado</text>
+  <text x="480" y="308" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#dbeafe">Resultado combinado dos</text>
+  <text x="480" y="324" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#dbeafe">quatro grupos de fatores</text>
+
+  <!-- Conectores -->
+  <line x1="338" y1="190" x2="378" y2="245" stroke="#475569" stroke-width="2"/>
+  <line x1="622" y1="190" x2="582" y2="245" stroke="#475569" stroke-width="2"/>
+  <line x1="338" y1="365" x2="378" y2="315" stroke="#475569" stroke-width="2"/>
+  <line x1="622" y1="365" x2="582" y2="315" stroke="#475569" stroke-width="2"/>
+
+  <!-- Faixa inferior de alerta -->
+  <rect x="48" y="478" width="864" height="72" rx="12" fill="#fee2e2" stroke="#991b1b" stroke-width="1.2"/>
+  <text x="68" y="506" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#7f1d1d">Atenção ao dividir a perda total pelos km rodados:</text>
+  <text x="68" y="528" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#7f1d1d">A conta simples mistura desvalorização pelo tempo com desgaste pelo uso. Quem roda pouco pode ver um "R$/km" alto</text>
+  <text x="68" y="544" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#7f1d1d">mesmo sem desgaste excessivo; quem roda muito pode subestimar custos futuros de manutenção.</text>
+</svg>

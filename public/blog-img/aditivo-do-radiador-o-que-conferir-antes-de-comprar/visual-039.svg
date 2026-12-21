@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t039 d039">
+  <title id="t039">Aditivo do radiador: critérios válidos versus critérios insuficientes na compra</title>
+  <desc id="d039">Infográfico comparativo em duas colunas separando critérios técnicos válidos (norma da montadora, tecnologia química, formato de diluição e histórico do sistema) de critérios insuficientes (cor do líquido, rótulo genérico e mistura sem conferência), com alerta de segurança para não abrir o reservatório quente.</desc>
+  <rect width="960" height="560" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="480" y="50" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Aditivo do radiador: o que vale e o que não basta conferir</text>
+  <text x="480" y="74" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Cor é corante visual, não garantia de compatibilidade técnica entre formulações</text>
+
+  <!-- Coluna Esquerda: Critérios Válidos -->
+  <rect x="28" y="106" width="440" height="354" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="44" y="122" width="408" height="40" rx="8" fill="#16324f"/>
+  <text x="248" y="147" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#ffffff">CRITÉRIOS VÁLIDOS PARA CONFERIR</text>
+
+  <rect x="44" y="176" width="408" height="58" rx="8" fill="#ffffff"/>
+  <text x="58" y="198" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">1. Norma da montadora no manual</text>
+  <text x="58" y="218" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Código oficial do fabricante do veículo e ficha técnica do produto.</text>
+
+  <rect x="44" y="246" width="408" height="58" rx="8" fill="#ffffff"/>
+  <text x="58" y="268" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">2. Base química e tecnologia informadas</text>
+  <text x="58" y="288" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Conferir se o rótulo declara a tecnologia e norma aplicáveis ao motor.</text>
+
+  <rect x="44" y="316" width="408" height="58" rx="8" fill="#ffffff"/>
+  <text x="58" y="338" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">3. Concentrado vs. pronto para uso</text>
+  <text x="58" y="358" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Checar se exige diluição com água desmineralizada na proporção do manual.</text>
+
+  <rect x="44" y="386" width="408" height="58" rx="8" fill="#ffffff"/>
+  <text x="58" y="408" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">4. Histórico do fluido já presente no circuito</text>
+  <text x="58" y="428" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Sem nota anterior, peça avaliação profissional antes de completar.</text>
+
+  <!-- Coluna Direita: Critérios Insuficientes -->
+  <rect x="492" y="106" width="440" height="354" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="508" y="122" width="408" height="40" rx="8" fill="#16324f"/>
+  <text x="712" y="147" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#ffffff">CRITÉRIOS INSUFICIENTES (EVITE)</text>
+
+  <rect x="508" y="176" width="408" height="58" rx="8" fill="#ffffff"/>
+  <text x="522" y="198" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">1. Escolher apenas pela cor do líquido</text>
+  <text x="522" y="218" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Rosa, verde, azul ou laranja não seguem padrão químico único entre marcas.</text>
+
+  <rect x="508" y="246" width="408" height="58" rx="8" fill="#ffffff"/>
+  <text x="522" y="268" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">2. Frases genéricas sem norma técnica</text>
+  <text x="522" y="288" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Rótulos "para todos os motores" sem referência oficial não comprovam compatibilidade.</text>
+
+  <rect x="508" y="316" width="408" height="58" rx="8" fill="#ffffff"/>
+  <text x="522" y="338" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">3. Usar água comum da torneira</text>
+  <text x="522" y="358" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Minerais e sais favorecem depósitos e corrosão fora do padrão do fabricante.</text>
+
+  <rect x="508" y="386" width="408" height="58" rx="8" fill="#ffffff"/>
+  <text x="522" y="408" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">4. Completar repetidas vezes sem diagnóstico</text>
+  <text x="522" y="428" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Queda frequente de nível exige inspeção de vazamento em oficina.</text>
+
+  <!-- Barra de Segurança -->
+  <rect x="28" y="478" width="904" height="62" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="504" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="bold" fill="#16324f">ALERTA DE SEGURANÇA: nunca abra a tampa do reservatório com o motor quente ou pressurizado.</text>
+  <text x="480" y="525" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">A inspeção visual externa de nível deve ser feita em superfície plana e com o sistema totalmente frio.</text>
+</svg>

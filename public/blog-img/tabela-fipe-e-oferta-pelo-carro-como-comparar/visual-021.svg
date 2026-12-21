@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title-021 desc-021">
+  <title id="title-021">Escada visual: da referência FIPE ao valor líquido da venda</title>
+  <desc id="desc-021">Escada de quatro degraus comparando referência de tabela, preço anunciado, proposta documentada e venda concluída, destacando que cada etapa mede um dado diferente.</desc>
+  <rect width="960" height="560" fill="#f8fafc" rx="16"/>
+  <text x="48" y="54" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700" fill="#16324f">Da referência de tabela ao valor que entra na venda</text>
+  <text x="48" y="82" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">Cada degrau representa uma informação diferente — nenhum garante o resultado do seguinte.</text>
+
+  <!-- Degrau 1 -->
+  <rect x="48" y="120" width="210" height="120" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="64" y="148" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">1. REFERÊNCIA (FIPE)</text>
+  <text x="64" y="172" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Média nacional por versão,</text>
+  <text x="64" y="190" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">ano-modelo e mês.</text>
+  <text x="64" y="216" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Não avalia estado físico.</text>
+
+  <!-- Seta 1->2 -->
+  <path d="M 264 180 L 292 180 L 292 225 L 304 225" fill="none" stroke="#475569" stroke-width="2"/>
+  <polygon points="304,219 316,225 304,231" fill="#475569"/>
+
+  <!-- Degrau 2 -->
+  <rect x="320" y="195" width="210" height="125" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="336" y="223" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">2. PREÇO ANUNCIADO</text>
+  <text x="336" y="247" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Pedido inicial de vendedores</text>
+  <text x="336" y="265" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">em portais da sua região.</text>
+  <text x="336" y="291" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Costuma incluir margem de</text>
+  <text x="336" y="306" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">negociação e não é venda.</text>
+
+  <!-- Seta 2->3 -->
+  <path d="M 536 258 L 564 258 L 564 303 L 576 303" fill="none" stroke="#475569" stroke-width="2"/>
+  <polygon points="576,297 588,303 576,309" fill="#475569"/>
+
+  <!-- Degrau 3 -->
+  <rect x="592" y="275" width="215" height="125" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="608" y="303" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">3. PROPOSTA REAL</text>
+  <text x="608" y="327" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Oferta firme após ver o carro,</text>
+  <text x="608" y="345" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">documentos e histórico.</text>
+  <text x="608" y="371" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Varia entre particular, loja</text>
+  <text x="608" y="386" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">e troca na concessionária.</text>
+
+  <!-- Seta 3->4 -->
+  <path d="M 700 406 L 700 434" fill="none" stroke="#475569" stroke-width="2"/>
+  <polygon points="694,434 700,446 706,434" fill="#475569"/>
+
+  <!-- Degrau 4 -->
+  <rect x="492" y="450" width="420" height="84" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="512" y="478" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">4. VENDA CONCLUÍDA (VALOR LÍQUIDO)</text>
+  <text x="512" y="500" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Valor efetivamente pago menos custos para fechar o negócio</text>
+  <text x="512" y="518" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">(reparos prévios, débitos pendentes, anúncio, vistoria ou comissão).</text>
+
+  <!-- Caixa lateral de alerta -->
+  <rect x="48" y="345" width="410" height="189" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="68" y="375" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">O que conferir para comparar de forma justa</text>
+  <text x="68" y="403" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Mesma versão exata, motor, câmbio e ano-modelo na FIPE.</text>
+  <text x="68" y="427" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Data da consulta (mês de referência) igual à das propostas.</text>
+  <text x="68" y="451" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Estado real de pneus, lataria, revisões e documentação.</text>
+  <text x="68" y="475" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Canal da oferta: venda direta, repasse em loja ou troca.</text>
+  <text x="68" y="505" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#16324f">ContaCarro • Comparação baseada em evidências do veículo</text>
+</svg>

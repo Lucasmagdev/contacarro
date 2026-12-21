@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="title-026 desc-026">
+  <title id="title-026">Árvore de decisão: reparar antes de vender, informar ou negociar desconto</title>
+  <desc id="desc-026">Fluxograma de decisão em três níveis. Primeiro passo: avaliar se o defeito compromete segurança, funcionamento básico ou aprovação em vistoria. Se sim, orçar e reparar com nota fiscal, ou vender com aviso expresso e desconto compatível. Se não, confrontar o orçamento do reparo com o abatimento exigido nas propostas reais: quando o custo do reparo é menor que o desconto pedido, tende a compensar reparar e documentar; quando é maior ou igual, compensa informar com transparência e negociar o preço no estado atual.</desc>
+  <rect width="960" height="580" rx="16" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="66" rx="12" fill="#16324f"/>
+  <text x="48" y="49" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#ffffff">Árvore de decisão: reparar, informar ou negociar</text>
+  <text x="48" y="72" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Critério prático para confrontar orçamento de oficina e propostas reais antes da venda</text>
+
+  <!-- Nó raiz -->
+  <rect x="280" y="106" width="400" height="62" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="2"/>
+  <text x="480" y="133" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">1. O problema afeta segurança, funcionamento</text>
+  <text x="480" y="153" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">ou aprovação em vistoria/transferência?</text>
+
+  <!-- Setas nível 1 -->
+  <line x1="360" y1="168" x2="210" y2="230" stroke="#16324f" stroke-width="2"/>
+  <line x1="600" y1="168" x2="700" y2="230" stroke="#16324f" stroke-width="2"/>
+  <rect x="235" y="182" width="54" height="24" rx="6" fill="#fee2e2"/>
+  <text x="262" y="199" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#991b1b">SIM</text>
+  <rect x="640" y="182" width="56" height="24" rx="6" fill="#e0e7ff"/>
+  <text x="668" y="199" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">NÃO</text>
+
+  <!-- Ramo SIM -->
+  <rect x="40" y="232" width="340" height="128" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="210" y="258" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#991b1b">Prioridade: correção necessária</text>
+  <text x="60" y="284" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">• Peça 2 ou 3 orçamentos detalhados.</text>
+  <text x="60" y="306" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">• Em geral, reparar com nota evita que o</text>
+  <text x="60" y="324" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">  comprador exija desconto excessivo por medo.</text>
+  <text x="60" y="346" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#991b1b">Sem caixa? Informe por escrito e precifique para repasse.</text>
+
+  <!-- Ramo NÃO -> Decisão 2 -->
+  <rect x="460" y="232" width="460" height="72" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.8"/>
+  <text x="690" y="261" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#92400e">2. O orçamento do reparo é MENOR que o</text>
+  <text x="690" y="283" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#92400e">desconto exigido nas propostas reais?</text>
+
+  <!-- Setas nível 2 -->
+  <line x1="590" y1="304" x2="540" y2="374" stroke="#16324f" stroke-width="2"/>
+  <line x1="790" y1="304" x2="800" y2="374" stroke="#16324f" stroke-width="2"/>
+  <rect x="515" y="324" width="54" height="24" rx="6" fill="#dcfce7"/>
+  <text x="542" y="341" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#14532d">SIM</text>
+  <rect x="782" y="324" width="56" height="24" rx="6" fill="#e0e7ff"/>
+  <text x="810" y="341" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">NÃO</text>
+
+  <!-- Folha 2A: Reparar e documentar -->
+  <rect x="392" y="376" width="256" height="122" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="520" y="402" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#14532d">Reparar e documentar</text>
+  <text x="410" y="426" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#166534">• Faça o serviço com nota fiscal.</text>
+  <text x="410" y="446" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#166534">• Guarde recibo, data e km.</text>
+  <text x="410" y="466" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#166534">• Use o histórico para sustentar</text>
+  <text x="410" y="484" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#166534">  a proposta sem prometer ganho.</text>
+
+  <!-- Folha 2B: Informar e negociar -->
+  <rect x="668" y="376" width="260" height="122" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="798" y="402" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">Informar e negociar</text>
+  <text x="686" y="426" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Mostre o detalhe no anúncio.</text>
+  <text x="686" y="446" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Evite gastar em estética cara</text>
+  <text x="686" y="464" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">  que não volta na oferta final.</text>
+  <text x="686" y="484" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Negocie abatimento objetivo.</text>
+
+  <!-- Caixa de regra de ouro à esquerda inferior -->
+  <rect x="40" y="376" width="332" height="122" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="58" y="402" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Fórmula de conferência</text>
+  <text x="58" y="428" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Líquido c/ reparo = Oferta c/ reparo - Orçamento</text>
+  <text x="58" y="452" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Líquido s/ reparo = Oferta no estado atual</text>
+  <text x="58" y="478" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Escolha a opção com maior saldo líquido real.</text>
+
+  <!-- Rodapé -->
+  <rect x="24" y="518" width="912" height="42" rx="10" fill="#16324f"/>
+  <text x="480" y="544" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Baseie a decisão em orçamentos escritos e propostas concretas, nunca em estimativas genéricas de valorização.</text>
+</svg>

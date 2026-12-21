@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t038 d038">
+  <title id="t038">Ficha de conferência do fluido de freio: manual, embalagem e ordem de serviço</title>
+  <desc id="d038">Ficha visual em três etapas numeradas mostrando os itens a verificar no manual e na tampa do reservatório, no rótulo da embalagem lacrada e na ordem de serviço antes de autorizar a troca do fluido de freio.</desc>
+  <rect width="960" height="560" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="480" y="50" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Ficha de conferência do fluido de freio</text>
+  <text x="480" y="74" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Três checagens documentais antes de autorizar o serviço na oficina</text>
+
+  <!-- Cartão 1 -->
+  <rect x="28" y="108" width="286" height="352" rx="12" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="28" y="108" width="286" height="48" rx="12" fill="#dbeafe"/>
+  <text x="48" y="138" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">ETAPA 1 — MANUAL E TAMPA</text>
+
+  <rect x="44" y="172" width="18" height="18" rx="3" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="72" y="186" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Norma DOT exata</text>
+  <text x="72" y="204" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Anote se o manual pede DOT 3,</text>
+  <text x="72" y="220" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">DOT 4, DOT 4 LV/Class 6 ou 5.1.</text>
+
+  <rect x="44" y="242" width="18" height="18" rx="3" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="72" y="256" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Norma complementar</text>
+  <text x="72" y="274" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Verifique códigos como ISO 4925</text>
+  <text x="72" y="290" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">ou homologação da montadora.</text>
+
+  <rect x="44" y="312" width="18" height="18" rx="3" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="72" y="326" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Gravação na tampa</text>
+  <text x="72" y="344" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Confirme se a inscrição externa</text>
+  <text x="72" y="360" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">bate com o manual do veículo.</text>
+
+  <rect x="44" y="384" width="254" height="58" rx="8" fill="#e0e7ff"/>
+  <text x="56" y="406" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Atenção à versão do carro</text>
+  <text x="56" y="424" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Sistemas com ABS/ESP podem exigir</text>
+  <text x="56" y="438" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">subclasse específica de baixa viscosidade.</text>
+
+  <!-- Cartão 2 -->
+  <rect x="337" y="108" width="286" height="352" rx="12" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="337" y="108" width="286" height="48" rx="12" fill="#dcfce7"/>
+  <text x="357" y="138" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">ETAPA 2 — EMBALAGEM</text>
+
+  <rect x="353" y="172" width="18" height="18" rx="3" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="381" y="186" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Lacre intacto</text>
+  <text x="381" y="204" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Fluido de freio absorve umidade;</text>
+  <text x="381" y="220" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">evite frasco aberto ou sem lacre.</text>
+
+  <rect x="353" y="242" width="18" height="18" rx="3" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="381" y="256" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Norma no rótulo</text>
+  <text x="381" y="274" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Leia a especificação técnica, não</text>
+  <text x="381" y="290" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">apenas o nome comercial na frente.</text>
+
+  <rect x="353" y="312" width="18" height="18" rx="3" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="381" y="326" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Validade e lote</text>
+  <text x="381" y="344" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Confira data de fabricação ou</text>
+  <text x="381" y="360" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">validade impressa pelo fabricante.</text>
+
+  <rect x="353" y="384" width="254" height="58" rx="8" fill="#fee2e2"/>
+  <text x="365" y="406" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Sem mistura informal</text>
+  <text x="365" y="424" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Não misture normas diferentes nem</text>
+  <text x="365" y="438" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">faça sangria caseira no sistema.</text>
+
+  <!-- Cartão 3 -->
+  <rect x="646" y="108" width="286" height="352" rx="12" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="646" y="108" width="286" height="48" rx="12" fill="#fef3c7"/>
+  <text x="666" y="138" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">ETAPA 3 — ORDEM DE SERVIÇO</text>
+
+  <rect x="662" y="172" width="18" height="18" rx="3" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="690" y="186" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Descrição completa</text>
+  <text x="690" y="204" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Exija marca, norma DOT e volume</text>
+  <text x="690" y="220" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">em vez de "fluido de freio" solto.</text>
+
+  <rect x="662" y="242" width="18" height="18" rx="3" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="690" y="256" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Escopo do serviço</text>
+  <text x="690" y="274" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Deixe claro se é troca completa</text>
+  <text x="690" y="290" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">do circuito ou apenas inspeção.</text>
+
+  <rect x="662" y="312" width="18" height="18" rx="3" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="690" y="326" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Data e quilometragem</text>
+  <text x="690" y="344" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Guarde a nota para acompanhar o</text>
+  <text x="690" y="360" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">prazo indicado no seu manual.</text>
+
+  <rect x="662" y="384" width="254" height="58" rx="8" fill="#dcfce7"/>
+  <text x="674" y="406" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Critério de aprovação</text>
+  <text x="674" y="424" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Só autorize quando manual, frasco</text>
+  <text x="674" y="438" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">e ordem de serviço coincidirem.</text>
+
+  <!-- Rodapé -->
+  <rect x="28" y="480" width="904" height="58" rx="10" fill="#16324f"/>
+  <text x="480" y="505" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#ffffff">Se faltar o manual ou houver dúvida sobre o fluido atual, confirme a especificação antes de aprovar.</text>
+  <text x="480" y="525" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">A troca envolve segurança ativa e deve ser executada com procedimento e equipamento adequados em oficina.</text>
+</svg>

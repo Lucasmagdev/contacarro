@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-031 desc-031">
+  <title id="title-031">Leitura do rótulo do óleo do motor com correspondência ao manual</title>
+  <desc id="desc-031">Infográfico mostrando quatro áreas de conferência no rótulo do frasco de óleo — viscosidade SAE, norma de desempenho, homologação da montadora e lacre/nota — ligadas aos campos correspondentes no manual do veículo.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="16"/>
+
+  <!-- Cabeçalho -->
+  <rect x="32" y="24" width="896" height="72" rx="12" fill="#16324f"/>
+  <text x="56" y="56" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#ffffff">Óleo do motor: cruzando o rótulo com o manual antes de comprar</text>
+  <text x="56" y="80" font-family="DejaVu Sans,sans-serif" font-size="13.5" fill="#dbeafe">Confirme os quatro blocos abaixo no frasco e na ficha técnica — viscosidade igual sozinha não basta.</text>
+
+  <!-- Lado esquerdo: Esquema do frasco / rótulo -->
+  <rect x="32" y="114" width="380" height="394" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="56" y="144" font-family="DejaVu Sans,sans-serif" font-size="15.5" font-weight="700" fill="#16324f">O que ler no frasco (frente e verso)</text>
+
+  <!-- Silhueta estilizada do frasco -->
+  <rect x="174" y="160" width="96" height="22" rx="6" fill="#16324f"/>
+  <path d="M 140 182 L 304 182 Q 332 182 332 212 L 332 478 Q 332 492 318 492 L 126 492 Q 112 492 112 478 L 112 212 Q 112 182 140 182 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+
+  <!-- Rótulo interno -->
+  <rect x="130" y="206" width="184" height="266" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Zona 1 -->
+  <rect x="142" y="218" width="160" height="52" rx="8" fill="#dbeafe"/>
+  <text x="154" y="238" font-family="DejaVu Sans,sans-serif" font-size="11.5" font-weight="700" fill="#16324f">1. Viscosidade SAE</text>
+  <text x="154" y="257" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#1e3a8a">Ex.: XW-XX (conforme manual)</text>
+
+  <!-- Zona 2 -->
+  <rect x="142" y="280" width="160" height="52" rx="8" fill="#dcfce7"/>
+  <text x="154" y="300" font-family="DejaVu Sans,sans-serif" font-size="11.5" font-weight="700" fill="#16324f">2. Norma de desempenho</text>
+  <text x="154" y="319" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#166534">API / ACEA / ILSAC</text>
+
+  <!-- Zona 3 -->
+  <rect x="142" y="342" width="160" height="56" rx="8" fill="#fef3c7"/>
+  <text x="154" y="362" font-family="DejaVu Sans,sans-serif" font-size="11.5" font-weight="700" fill="#16324f">3. Homologação</text>
+  <text x="154" y="379" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#92400e">Código da montadora</text>
+  <text x="154" y="392" font-family="DejaVu Sans,sans-serif" font-size="10.5" fill="#92400e">(quando o manual exige)</text>
+
+  <!-- Zona 4 -->
+  <rect x="142" y="408" width="160" height="52" rx="8" fill="#e0e7ff"/>
+  <text x="154" y="428" font-family="DejaVu Sans,sans-serif" font-size="11.5" font-weight="700" fill="#16324f">4. Lacre, volume e lote</text>
+  <text x="154" y="446" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#3730a3">Conferir frasco + nota</text>
+
+  <!-- Setas conectoras -->
+  <line x1="336" y1="244" x2="454" y2="188" stroke="#16324f" stroke-width="2"/>
+  <polygon points="454,188 444,186 449,195" fill="#16324f"/>
+
+  <line x1="336" y1="306" x2="454" y2="278" stroke="#16324f" stroke-width="2"/>
+  <polygon points="454,278 444,275 447,285" fill="#16324f"/>
+
+  <line x1="336" y1="370" x2="454" y2="368" stroke="#16324f" stroke-width="2"/>
+  <polygon points="454,368 445,363 445,373" fill="#16324f"/>
+
+  <line x1="336" y1="434" x2="454" y2="458" stroke="#16324f" stroke-width="2"/>
+  <polygon points="454,458 447,450 444,460" fill="#16324f"/>
+
+  <!-- Lado direito: Correspondência no manual e na nota -->
+  <rect x="462" y="114" width="466" height="394" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="484" y="144" font-family="DejaVu Sans,sans-serif" font-size="15.5" font-weight="700" fill="#16324f">Correspondência no manual e na nota</text>
+
+  <rect x="482" y="160" width="426" height="68" rx="10" fill="#dbeafe"/>
+  <text x="498" y="182" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">1. Viscosidade exata para motor e ano</text>
+  <text x="498" y="201" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Use o grau SAE indicado na tabela do manual do seu carro.</text>
+  <text x="498" y="218" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Evite "engrossar" ou trocar o grau por indicação informal.</text>
+
+  <rect x="482" y="242" width="426" height="72" rx="10" fill="#dcfce7"/>
+  <text x="498" y="264" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">2. Classificação mínima de desempenho</text>
+  <text x="498" y="283" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Cheque se o rótulo atende à norma pedida (API, ACEA ou ILSAC).</text>
+  <text x="498" y="300" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Em caso de dúvida, confirme na ficha técnica oficial do fabricante.</text>
+
+  <rect x="482" y="328" width="426" height="76" rx="10" fill="#fef3c7"/>
+  <text x="498" y="350" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">3. Homologação específica da montadora</text>
+  <text x="498" y="369" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Se o manual lista um código próprio, ele deve constar no rótulo</text>
+  <text x="498" y="386" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">ou na ficha técnica — não presuma equivalência só pela viscosidade.</text>
+
+  <rect x="482" y="418" width="426" height="72" rx="10" fill="#e0e7ff"/>
+  <text x="498" y="440" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">4. Conferência física e nota detalhada</text>
+  <text x="498" y="459" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Veja o frasco lacrado (ou ficha do granel) e confira na nota:</text>
+  <text x="498" y="476" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">marca, linha, viscosidade, norma e quantidade faturada.</text>
+
+  <!-- Rodapé -->
+  <rect x="32" y="522" width="896" height="48" rx="10" fill="#16324f"/>
+  <text x="54" y="551" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#ffffff">Lembrete: este guia foca na conferência do produto antes da compra; o intervalo de troca segue sempre o manual do veículo exato.</text>
+</svg>

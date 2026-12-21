@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="t035 d035">
+  <title id="t035">Árvore de leitura do manual para enquadrar uso normal ou uso severo do óleo</title>
+  <desc id="d035">Fluxograma de decisão em quatro etapas: identificar versão exata do carro, localizar o plano de manutenção no manual, verificar os critérios oficiais de uso severo e escolher a coluna aplicável registrando o critério.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="14"/>
+  <rect x="28" y="22" width="904" height="66" rx="10" fill="#16324f"/>
+  <text x="52" y="51" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Árvore de leitura do manual: uso normal ou uso severo?</text>
+  <text x="52" y="74" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">O enquadramento vem sempre do manual do modelo exato — nunca de uma regra única para todos os carros</text>
+
+  <!-- Passo 1 -->
+  <rect x="255" y="108" width="450" height="64" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="480" y="133" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">1. Confirme ano-modelo, motor e combustível</text>
+  <text x="480" y="155" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Use o manual físico ou o PDF oficial da montadora para a versão exata</text>
+
+  <line x1="480" y1="172" x2="480" y2="200" stroke="#16324f" stroke-width="2"/>
+  <polygon points="480,204 474,194 486,194" fill="#16324f"/>
+
+  <!-- Passo 2 -->
+  <rect x="210" y="204" width="540" height="72" rx="10" fill="#e0e7ff" stroke="#3730a3" stroke-width="1.5"/>
+  <text x="480" y="230" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">2. Abra o Plano de Manutenção e as notas de "Uso Severo"</text>
+  <text x="480" y="252" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Leia a lista oficial do fabricante (trajetos curtos, poeira, marcha lenta, carga, reboque etc.)</text>
+
+  <!-- Bifurcacao -->
+  <line x1="480" y1="276" x2="480" y2="302" stroke="#16324f" stroke-width="2"/>
+  <line x1="250" y1="302" x2="710" y2="302" stroke="#16324f" stroke-width="2"/>
+  <line x1="250" y1="302" x2="250" y2="334" stroke="#16324f" stroke-width="2"/>
+  <polygon points="250,338 244,328 256,328" fill="#16324f"/>
+  <line x1="710" y1="302" x2="710" y2="334" stroke="#16324f" stroke-width="2"/>
+  <polygon points="710,338 704,328 716,328" fill="#16324f"/>
+
+  <!-- Etiquetas dos ramos -->
+  <rect x="172" y="290" width="156" height="24" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1"/>
+  <text x="250" y="306" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#92400e">SIM · Rotina se enquadra</text>
+
+  <rect x="632" y="290" width="156" height="24" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
+  <text x="710" y="306" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#166534">NÃO · Sem condição severa</text>
+
+  <!-- Ramo Esquerdo: Uso Severo -->
+  <rect x="52" y="340" width="396" height="128" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="72" y="368" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="700" fill="#92400e">Aplique a regra de Uso Severo do manual</text>
+  <text x="72" y="394" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Adote o intervalo reduzido indicado pela montadora</text>
+  <text x="72" y="416" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Respeite quilometragem OU tempo, o que vencer primeiro</text>
+  <text x="72" y="438" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Confira se o filtro de óleo acompanha o prazo reduzido</text>
+
+  <!-- Ramo Direito: Uso Normal -->
+  <rect x="512" y="340" width="396" height="128" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <text x="532" y="368" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="700" fill="#166534">Aplique a regra de Uso Normal do manual</text>
+  <text x="532" y="394" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Siga a tabela padrão de km e meses do fabricante</text>
+  <text x="532" y="416" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Mantenha checagem periódica do nível na vareta</text>
+  <text x="532" y="438" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Reavalie o enquadramento se a rotina do carro mudar</text>
+
+  <!-- Convergencia -->
+  <line x1="250" y1="468" x2="250" y2="492" stroke="#16324f" stroke-width="2"/>
+  <line x1="710" y1="468" x2="710" y2="492" stroke="#16324f" stroke-width="2"/>
+  <line x1="250" y1="492" x2="710" y2="492" stroke="#16324f" stroke-width="2"/>
+  <line x1="480" y1="492" x2="480" y2="508" stroke="#16324f" stroke-width="2"/>
+  <polygon points="480,512 474,502 486,502" fill="#16324f"/>
+
+  <!-- Passo final -->
+  <rect x="110" y="512" width="740" height="58" rx="10" fill="#16324f"/>
+  <text x="480" y="537" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">3. Registre data, hodômetro, norma do óleo e qual coluna do manual foi adotada</text>
+  <text x="480" y="557" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">Em caso de dúvida na leitura do manual, valide o enquadramento com oficina ou concessionária.</text>
+</svg>

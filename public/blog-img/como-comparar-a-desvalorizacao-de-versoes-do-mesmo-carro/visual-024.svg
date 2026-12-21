@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="title-024 desc-024">
+  <title id="title-024">Matriz de identificação de versões e calendário de coleta comparável</title>
+  <desc id="desc-024">Matriz com campos obrigatórios para parear versões do mesmo carro e calendário de coleta em meses fixos de referência para evitar comparações distorcidas.</desc>
+  <rect width="960" height="580" fill="#f8fafc" rx="16"/>
+  <text x="48" y="50" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#16324f">Protocolo para comparar versões do mesmo carro</text>
+  <text x="48" y="76" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">1. Padronize a ficha de cada versão antes de consultar preços • 2. Colete sempre na mesma data de referência</text>
+
+  <!-- Matriz Superior -->
+  <rect x="48" y="100" width="864" height="240" rx="12" fill="#ffffff" stroke="#16324f" stroke-width="1.5"/>
+  <!-- Cabeçalho da tabela -->
+  <rect x="48" y="100" width="864" height="42" rx="12" fill="#16324f"/>
+  <text x="72" y="126" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#ffffff">Campo obrigatório</text>
+  <text x="295" y="126" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#ffffff">Versão A (ex.: entrada)</text>
+  <text x="530" y="126" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#ffffff">Versão B (ex.: topo)</text>
+  <text x="745" y="126" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#ffffff">Regra de pareamento</text>
+
+  <!-- Linhas da matriz -->
+  <rect x="49" y="142" width="862" height="39" fill="#dbeafe"/>
+  <text x="72" y="166" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Código FIPE exato</text>
+  <text x="295" y="166" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Anotar código completo</text>
+  <text x="530" y="166" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Anotar código completo</text>
+  <text x="745" y="166" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Mesmo código em toda série</text>
+
+  <rect x="49" y="181" width="862" height="39" fill="#f8fafc"/>
+  <text x="72" y="205" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Motor, câmbio e comb.</text>
+  <text x="295" y="205" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Ex.: 1.0 manual flex</text>
+  <text x="530" y="205" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Ex.: 1.0 turbo aut. flex</text>
+  <text x="745" y="205" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Não misturar motorizações</text>
+
+  <rect x="49" y="220" width="862" height="39" fill="#e0e7ff"/>
+  <text x="72" y="244" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Ano-modelo</text>
+  <text x="295" y="244" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Mesmo ano-modelo</text>
+  <text x="530" y="244" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Mesmo ano-modelo</text>
+  <text x="745" y="244" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Evita efeito de reestilização</text>
+
+  <rect x="49" y="259" width="862" height="39" fill="#f8fafc"/>
+  <text x="72" y="283" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Base de partida</text>
+  <text x="295" y="283" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Nota fiscal ou FIPE inicial</text>
+  <text x="530" y="283" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Mesma fonte na mesma data</text>
+  <text x="745" y="283" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Comparar R$ e % juntos</text>
+
+  <rect x="49" y="298" width="862" height="41" rx="0" fill="#dcfce7"/>
+  <text x="72" y="323" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Checagem de mercado</text>
+  <text x="295" y="323" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Propostas / anúncios locais</text>
+  <text x="530" y="323" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Propostas / anúncios locais</text>
+  <text x="745" y="323" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Estado e km semelhantes</text>
+
+  <!-- Calendário de Coleta -->
+  <text x="48" y="382" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">Calendário de coleta na mesma janela temporal</text>
+
+  <line x1="90" y1="448" x2="870" y2="448" stroke="#16324f" stroke-width="3"/>
+
+  <!-- Ponto 1 -->
+  <circle cx="145" cy="448" r="14" fill="#16324f"/>
+  <text x="145" y="453" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#ffffff">T0</text>
+  <rect x="65" y="476" width="160" height="76" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="145" y="498" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Mês de entrada</text>
+  <text x="145" y="518" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Registrar FIPE e valor</text>
+  <text x="145" y="534" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">real pago ou cotado</text>
+
+  <!-- Ponto 2 -->
+  <circle cx="368" cy="448" r="14" fill="#16324f"/>
+  <text x="368" y="453" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#ffffff">T1</text>
+  <rect x="288" y="476" width="160" height="76" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1"/>
+  <text x="368" y="498" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">+12 meses</text>
+  <text x="368" y="518" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Repetir consulta no</text>
+  <text x="368" y="534" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">mesmo mês de tabela</text>
+
+  <!-- Ponto 3 -->
+  <circle cx="592" cy="448" r="14" fill="#16324f"/>
+  <text x="592" y="453" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#ffffff">T2</text>
+  <rect x="512" y="476" width="160" height="76" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1"/>
+  <text x="592" y="498" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">+24 meses</text>
+  <text x="592" y="518" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Anotar mudanças de</text>
+  <text x="592" y="534" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">linha ou descontinuação</text>
+
+  <!-- Ponto 4 -->
+  <circle cx="815" cy="448" r="14" fill="#16324f"/>
+  <text x="815" y="453" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#ffffff">Fim</text>
+  <rect x="735" y="476" width="160" height="76" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1"/>
+  <text x="815" y="498" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Conferência final</text>
+  <text x="815" y="518" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Comparar queda em R$,</text>
+  <text x="815" y="534" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">% e custos de posse</text>
+</svg>

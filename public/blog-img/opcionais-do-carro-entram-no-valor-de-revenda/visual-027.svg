@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title-027 desc-027">
+  <title id="title-027">Funil do gasto original em opcionais até a oferta observada na revenda</title>
+  <desc id="desc-027">Funil ilustrativo em quatro etapas mostrando como um gasto hipotético de R$ 8.000 em acessórios e opcionais se estreita até a oferta real de revenda: R$ 8.000 de custo histórico nas notas, R$ 5.500 em itens comprovados que preservam originalidade, R$ 3.000 em itens desejados pelo comprador médio e R$ 1.200 efetivamente capturados na proposta final (diferença entre R$ 63.200 com itens e R$ 62.000 sem eles).</desc>
+  <rect width="960" height="560" rx="16" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="66" rx="12" fill="#16324f"/>
+  <text x="48" y="49" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#ffffff">Funil: do gasto original em acessórios até a oferta real</text>
+  <text x="48" y="72" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Cenário ilustrativo hipotético — demonstra por que o custo histórico raramente se converte integralmente no preço de venda</text>
+
+  <!-- Etapa 1 -->
+  <polygon points="70,112 890,112 840,186 120,186" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="142" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">1. Gasto original nas notas: R$ 8.000</text>
+  <text x="480" y="166" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Multimídia (R$ 2.800) + Rodas (R$ 2.500) + Iluminação (R$ 1.500) + Película (R$ 1.200)</text>
+
+  <!-- Etapa 2 -->
+  <polygon points="140,202 820,202 770,276 190,276" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="480" y="232" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#16324f">2. Itens documentados e compatíveis com originalidade: R$ 5.500</text>
+  <text x="480" y="256" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Sai o que tem gosto muito restrito ou instalação fora do padrão de fábrica</text>
+
+  <!-- Etapa 3 -->
+  <polygon points="210,292 750,292 700,366 260,366" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="480" y="322" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700" fill="#92400e">3. Itens que o comprador médio reconhece: R$ 3.000</text>
+  <text x="480" y="346" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Utilidade percebida no uso diário (ex.: câmera, multimídia funcional, película íntegra)</text>
+
+  <!-- Etapa 4 -->
+  <polygon points="285,382 675,382 640,456 320,456" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="480" y="412" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#14532d">4. Diferença aceita na oferta: + R$ 1.200</text>
+  <text x="480" y="436" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#166534">Proposta com acessórios (R$ 63.200) vs. base sem eles (R$ 62.000)</text>
+
+  <!-- Rodapé explicativo -->
+  <rect x="40" y="480" width="880" height="58" rx="10" fill="#16324f"/>
+  <text x="480" y="505" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Saldo no cenário ilustrativo: R$ 6.800 ficaram no aproveitamento pessoal durante o uso</text>
+  <text x="480" y="525" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">O valor real depende de propostas concretas da mesma versão/ano; nenhum percentual de retorno é garantido.</text>
+</svg>

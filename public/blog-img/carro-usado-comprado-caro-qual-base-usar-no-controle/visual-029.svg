@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-029 desc-029">
+  <title id="title-029">Duas bases de controle para carro usado comprado acima da tabela</title>
+  <desc id="desc-029">Quadro comparativo separando a base do preço efetivamente pago da base de referência FIPE e propostas reais, mostrando quais perguntas cada uma responde no controle pessoal.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+
+  <!-- Cabeçalho -->
+  <rect x="32" y="24" width="896" height="72" rx="12" fill="#16324f"/>
+  <text x="56" y="56" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#ffffff">Carro usado comprado caro: duas bases, objetivos separados</text>
+  <text x="56" y="80" font-family="DejaVu Sans,sans-serif" font-size="13.5" fill="#dbeafe">Cada número responde a uma pergunta diferente — misturar as duas bases distorce o orçamento e a revenda.</text>
+
+  <!-- Coluna Esquerda: Preço Pago -->
+  <rect x="32" y="114" width="436" height="330" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="32" y="114" width="436" height="52" rx="12" fill="#dbeafe"/>
+  <rect x="32" y="150" width="436" height="16" fill="#dbeafe"/>
+  <text x="54" y="146" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#16324f">1. Base: Preço efetivamente pago</text>
+
+  <rect x="52" y="182" width="396" height="64" rx="8" fill="#f8fafc" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="66" y="205" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="700" fill="#16324f">O que registra</text>
+  <text x="66" y="226" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">Valor real que saiu do bolso (contrato, recibo ou transferência),</text>
+  <text x="66" y="242" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">separando custos extras de transferência e revisão inicial.</text>
+
+  <text x="54" y="274" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="700" fill="#16324f">Perguntas que esta base responde:</text>
+
+  <rect x="52" y="286" width="396" height="40" rx="8" fill="#dcfce7"/>
+  <text x="66" y="311" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#16324f">• Quanto dinheiro imobilizei de fato neste carro?</text>
+
+  <rect x="52" y="336" width="396" height="40" rx="8" fill="#dcfce7"/>
+  <text x="66" y="361" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#16324f">• Qual foi minha perda ou sobra real ao vender o veículo?</text>
+
+  <rect x="52" y="386" width="396" height="42" rx="8" fill="#fee2e2"/>
+  <text x="66" y="405" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#991b1b">Limite:</text>
+  <text x="116" y="405" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#7f1d1d">não garante que o mercado pagará esse valor</text>
+  <text x="66" y="421" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#7f1d1d">na revenda nem serve como piso de negociação.</text>
+
+  <!-- Coluna Direita: Referência de Mercado -->
+  <rect x="492" y="114" width="436" height="330" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="492" y="114" width="436" height="52" rx="12" fill="#e0e7ff"/>
+  <rect x="492" y="150" width="436" height="16" fill="#e0e7ff"/>
+  <text x="514" y="146" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700" fill="#16324f">2. Base: Referência FIPE e ofertas</text>
+
+  <rect x="512" y="182" width="396" height="64" rx="8" fill="#f8fafc" stroke="#c7d2fe" stroke-width="1"/>
+  <text x="526" y="205" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="700" fill="#16324f">O que registra</text>
+  <text x="526" y="226" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">Consulta FIPE com versão/mês exatos somada a propostas</text>
+  <text x="526" y="242" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">documentadas e anúncios comparáveis da mesma região.</text>
+
+  <text x="514" y="274" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="700" fill="#16324f">Perguntas que esta base responde:</text>
+
+  <rect x="512" y="286" width="396" height="40" rx="8" fill="#fef3c7"/>
+  <text x="526" y="311" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#16324f">• Quanto o mercado sinaliza pagar hoje por este modelo?</text>
+
+  <rect x="512" y="336" width="396" height="40" rx="8" fill="#fef3c7"/>
+  <text x="526" y="361" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#16324f">• Quanto preciso reservar para trocar por outro carro?</text>
+
+  <rect x="512" y="386" width="396" height="42" rx="8" fill="#fee2e2"/>
+  <text x="526" y="405" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#991b1b">Limite:</text>
+  <text x="576" y="405" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#7f1d1d">referência de tabela não é promessa de venda</text>
+  <text x="526" y="421" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#7f1d1d">nem substitui o registro do valor que você desembolsou.</text>
+
+  <!-- Rodapé de síntese -->
+  <rect x="32" y="460" width="896" height="56" rx="10" fill="#16324f"/>
+  <text x="54" y="484" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="700" fill="#fef3c7">Regra prática no controle pessoal:</text>
+  <text x="310" y="484" font-family="DejaVu Sans,sans-serif" font-size="13.5" fill="#ffffff">mantenha o preço pago fixo na linha de aquisição e atualize</text>
+  <text x="54" y="504" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">a referência FIPE/ofertas em coluna separada, sempre com data e versão identificadas (sem fins de escrituração empresarial).</text>
+</svg>

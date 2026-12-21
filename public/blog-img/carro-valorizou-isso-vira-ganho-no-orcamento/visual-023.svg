@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title-023 desc-023">
+  <title id="title-023">Patrimônio estimado versus caixa realizado quando o carro valoriza</title>
+  <desc id="desc-023">Dois painéis comparando o aumento da estimativa de tabela no patrimônio com o dinheiro efetivamente disponível no orçamento após custos de venda e eventual reposição.</desc>
+  <rect width="960" height="560" fill="#f8fafc" rx="16"/>
+  <text x="48" y="52" font-family="DejaVu Sans,sans-serif" font-size="23" font-weight="700" fill="#16324f">Valorização na tabela vs. dinheiro no orçamento</text>
+  <text x="48" y="78" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#475569">Subir o preço de referência altera a estimativa do bem, mas não cria saldo disponível sem venda.</text>
+
+  <!-- Painel Esquerdo: Patrimônio Estimado -->
+  <rect x="48" y="108" width="405" height="315" rx="14" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="48" y="108" width="405" height="48" rx="14" fill="#16324f"/>
+  <text x="250" y="138" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#ffffff">PAINEL A: PATRIMÔNIO ESTIMADO</text>
+
+  <text x="70" y="188" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">O que muda quando a referência sobe:</text>
+  <text x="70" y="214" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Valor de referência na tabela (ex.: FIPE).</text>
+  <text x="70" y="238" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Base de cálculo que pode influenciar IPVA e seguro.</text>
+  <text x="70" y="262" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Estimativa contábil do patrimônio pessoal.</text>
+
+  <rect x="70" y="290" width="361" height="110" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="88" y="316" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">Impacto no orçamento mensal:</text>
+  <text x="88" y="340" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Nenhum dinheiro novo entra na conta bancária.</text>
+  <text x="88" y="362" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Combustível, manutenção e seguro continuam</text>
+  <text x="88" y="382" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">saindo do caixa normalmente.</text>
+
+  <!-- Seta central -->
+  <path d="M 463 265 L 497 265" stroke="#16324f" stroke-width="3"/>
+  <polygon points="495,257 509,265 495,273" fill="#16324f"/>
+
+  <!-- Painel Direito: Caixa Realizado -->
+  <rect x="507" y="108" width="405" height="315" rx="14" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <rect x="507" y="108" width="405" height="48" rx="14" fill="#16324f"/>
+  <text x="709" y="138" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#ffffff">PAINEL B: CAIXA REALIZADO</text>
+
+  <text x="529" y="188" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Só acontece se o carro for vendido:</text>
+  <text x="529" y="214" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Valor recebido na venda efetiva (proposta paga).</text>
+  <text x="529" y="238" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Menos custos de venda (reparos, taxas, anúncio).</text>
+  <text x="529" y="262" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Menos gastos acumulados de posse no período.</text>
+
+  <rect x="529" y="290" width="361" height="110" rx="10" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="547" y="316" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700" fill="#16324f">E se você precisar comprar outro carro?</text>
+  <text x="547" y="340" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Se o mercado subiu como um todo, o veículo</text>
+  <text x="547" y="362" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">substituto também pode estar mais caro,</text>
+  <text x="547" y="382" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">absorvendo a diferença na troca.</text>
+
+  <!-- Rodapé síntese -->
+  <rect x="48" y="448" width="864" height="82" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="70" y="478" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Regra prática para o orçamento:</text>
+  <text x="70" y="502" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Trate a alta na tabela como revisão de estimativa patrimonial, nunca como renda extra.</text>
+  <text x="70" y="520" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Só conte com o valor no caixa depois de descontar custos da venda e verificar o preço de reposição.</text>
+</svg>
