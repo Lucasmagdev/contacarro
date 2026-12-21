@@ -63,16 +63,27 @@ let fired = new Set<string>();
 let firedSlug = "";
 let started = false;
 
-function send(name: string, custom: boolean, extra?: Record<string, unknown>) {
+function send(name: string, custom: boolean, extra?: Record<string, unknown>, eventId?: string) {
   if (fired.has(name)) return;
   const fbq = getFbq();
   if (!fbq) return;
   fired.add(name);
   try {
     // Sem utm_content válido, a origem do criativo é a própria página (cada anúncio vai direto para a sua).
-    fbq(custom ? "trackCustom" : "track", name, { personagem: firedSlug, ...currentAttribution(), ...extra });
+    const params = { personagem: firedSlug, ...currentAttribution(), ...extra };
+    if (eventId) fbq(custom ? "trackCustom" : "track", name, params, { eventID: eventId });
+    else fbq(custom ? "trackCustom" : "track", name, params);
   } catch {
     /* medição nunca quebra a página */
+  }
+}
+
+/** ID único por evento, para o Pixel não contar duas vezes o mesmo clique (dedupe). */
+function newEventId() {
+  try {
+    return crypto.randomUUID();
+  } catch {
+    return `${Date.now()}-${Math.random().toString(36).slice(2)}`;
   }
 }
 
@@ -129,7 +140,11 @@ function startTracking(slug: string, value: number): () => void {
   const onClick = (event: MouseEvent) => {
     const target = event.target as Element | null;
     const link = target?.closest?.("a");
-    if (link && WHATSAPP.test(link.getAttribute("href") ?? "")) send("Contact", false, { ...base, channel: "whatsapp" });
+    if (link && WHATSAPP.test(link.getAttribute("href") ?? "")) {
+      send("Contact", false, { ...base, channel: "whatsapp" });
+      // Campanha otimiza por Lead: clique no WhatsApp conta como lead, com eventID para dedupe.
+      send("Lead", false, { ...base, channel: "whatsapp" }, newEventId());
+    }
     // Só o clique que inicia a assinatura; o redirecionamento não é bloqueado.
     if (target?.closest?.('[data-cta="annual"]')) send("InitiateCheckout", false, { ...base, value, currency: "BRL" });
   };
