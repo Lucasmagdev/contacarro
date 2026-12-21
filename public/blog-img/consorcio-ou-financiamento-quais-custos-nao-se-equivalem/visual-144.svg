@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-144 desc-144">
+  <title id="title-144">Matriz de custo, prazo e incerteza entre consórcio e financiamento</title>
+  <desc id="desc-144">Matriz comparativa em quatro dimensões — disponibilidade do veículo, composição de encargos, previsibilidade da parcela e custos fora do contrato — comparando financiamento e consórcio.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="16"/>
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#16324f"/>
+  <text x="48" y="56" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Consórcio vs. Financiamento: matriz de custos e incertezas</text>
+  <text x="48" y="80" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Comparação de estrutura contratual — os efeitos reais dependem da proposta de cada instituição</text>
+
+  <!-- Cabeçalho da matriz -->
+  <rect x="24" y="114" width="212" height="44" rx="8" fill="#16324f"/>
+  <text x="130" y="141" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Critério de análise</text>
+
+  <rect x="248" y="114" width="338" height="44" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+  <text x="417" y="141" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f" text-anchor="middle">Financiamento de veículo</text>
+
+  <rect x="598" y="114" width="338" height="44" rx="8" fill="#e0e7ff" stroke="#16324f" stroke-width="1"/>
+  <text x="767" y="141" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f" text-anchor="middle">Consórcio de veículo</text>
+
+  <!-- Linha 1: Disponibilidade do carro -->
+  <rect x="24" y="170" width="212" height="88" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="40" y="206" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">1. Acesso ao carro</text>
+  <text x="40" y="226" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Quando você dirige?</text>
+
+  <rect x="248" y="170" width="338" height="88" rx="8" fill="#dcfce7" stroke="#166534"/>
+  <text x="264" y="198" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Imediato após aprovação e registro</text>
+  <text x="264" y="220" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">O veículo entra em uso desde o início</text>
+  <text x="264" y="238" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">do pagamento das parcelas.</text>
+
+  <rect x="598" y="170" width="338" height="88" rx="8" fill="#fef3c7" stroke="#b45309"/>
+  <text x="614" y="198" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Condicionado à contemplação</text>
+  <text x="614" y="220" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Depende de sorteio ou lance vencedor;</text>
+  <text x="614" y="238" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">não existe data garantida de entrega.</text>
+
+  <!-- Linha 2: Composição dos encargos -->
+  <rect x="24" y="270" width="212" height="88" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="40" y="306" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">2. Encargos diretos</text>
+  <text x="40" y="326" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">O que encarece a operação?</text>
+
+  <rect x="248" y="270" width="338" height="88" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="264" y="298" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Juros, IOF e tarifas previstas no CET</text>
+  <text x="264" y="320" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">O custo do crédito cresce com prazo</text>
+  <text x="264" y="338" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">longo e entrada reduzida.</text>
+
+  <rect x="598" y="270" width="338" height="88" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="614" y="298" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Taxa de administração e fundos</text>
+  <text x="614" y="320" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Sem juros de empréstimo, mas pode</text>
+  <text x="614" y="338" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">incluir fundo de reserva e seguros.</text>
+
+  <!-- Linha 3: Previsibilidade da parcela -->
+  <rect x="24" y="370" width="212" height="88" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="40" y="406" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">3. Previsibilidade</text>
+  <text x="40" y="426" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">A parcela muda ao longo?</text>
+
+  <rect x="248" y="370" width="338" height="88" rx="8" fill="#dcfce7" stroke="#166534"/>
+  <text x="264" y="398" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Cronograma conhecido (em taxa fixa)</text>
+  <text x="264" y="420" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Em contratos prefixados, o valor das</text>
+  <text x="264" y="438" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">parcelas é definido na assinatura.</text>
+
+  <rect x="598" y="370" width="338" height="88" rx="8" fill="#fef3c7" stroke="#b45309"/>
+  <text x="614" y="398" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Parcela reajustada pelo bem/índice</text>
+  <text x="614" y="420" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">A carta e as parcelas acompanham a</text>
+  <text x="614" y="438" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">correção prevista no regulamento.</text>
+
+  <!-- Linha 4: Custos paralelos fora do contrato -->
+  <rect x="24" y="470" width="212" height="96" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="40" y="508" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">4. Custos paralelos</text>
+  <text x="40" y="528" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">O que corre por fora?</text>
+
+  <rect x="248" y="470" width="338" height="96" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+  <text x="264" y="498" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Custos de posse começam no mês 1</text>
+  <text x="264" y="520" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">IPVA, licenciamento, seguro, revisões</text>
+  <text x="264" y="538" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">e combustível somam-se à parcela.</text>
+
+  <rect x="598" y="470" width="338" height="96" rx="8" fill="#fee2e2" stroke="#b91c1c"/>
+  <text x="614" y="498" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Custo de espera até a contemplação</text>
+  <text x="614" y="520" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Transporte por aplicativo, aluguel ou</text>
+  <text x="614" y="538" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">manutenção do carro atual no período.</text>
+</svg>

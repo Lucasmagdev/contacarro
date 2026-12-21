@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t137 d137">
+  <title id="t137">Mapa do evento de sinistro para comprovantes e decisão de cobertura</title>
+  <desc id="d137">Diagrama que conecta o evento do sinistro e seu número de protocolo a três grupos de comprovantes de gastos extras e mostra a separação entre o valor solicitado para reembolso e o valor efetivamente aprovado pela seguradora.</desc>
+  <rect width="960" height="560" fill="#f8fafc" rx="12"/>
+  <rect x="24" y="20" width="912" height="64" rx="10" fill="#16324f"/>
+  <text x="48" y="48" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Sinistro com gastos extras: do evento à decisão de reembolso</text>
+  <text x="48" y="70" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Vincule cada comprovante ao protocolo do evento e separe o valor pedido do valor aprovado</text>
+
+  <!-- Coluna 1: Evento -->
+  <rect x="32" y="130" width="210" height="290" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="2"/>
+  <rect x="48" y="146" width="178" height="32" rx="6" fill="#16324f"/>
+  <text x="137" y="167" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#ffffff">1. NÚCLEO DO EVENTO</text>
+  <text x="48" y="206" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Dados-âncora da pasta:</text>
+  <text x="48" y="232" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Número do sinistro</text>
+  <text x="48" y="256" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Data, hora e local</text>
+  <text x="48" y="280" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Apólice e condições</text>
+  <text x="48" y="304" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Protocolos da central</text>
+  <text x="48" y="328" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Autorização prévia</text>
+  <text x="48" y="346" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">(quando exigida em cláusula)</text>
+  <rect x="48" y="366" width="178" height="38" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="137" y="383" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#16324f">Sem vínculo ao evento,</text>
+  <text x="137" y="398" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">o recibo perde contexto</text>
+
+  <!-- Setas Coluna 1 -> Coluna 2 -->
+  <line x1="242" y1="205" x2="288" y2="168" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="288,168 276,169 282,179" fill="#16324f"/>
+  <line x1="242" y1="275" x2="288" y2="275" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="288,275 277,269 277,281" fill="#16324f"/>
+  <line x1="242" y1="345" x2="288" y2="382" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="288,382 282,371 276,381" fill="#16324f"/>
+
+  <!-- Coluna 2: Comprovantes de gastos extras -->
+  <rect x="292" y="112" width="290" height="96" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="308" y="136" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">2A. Deslocamento e remoção</text>
+  <text x="308" y="158" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Guincho particular, táxi ou aplicativo</text>
+  <text x="308" y="177" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Recibo com data, trajeto, CNPJ/CPF</text>
+  <text x="308" y="196" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Anexar registro de indisponibilidade, se houver</text>
+
+  <rect x="292" y="226" width="290" height="96" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="308" y="250" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">2B. Hospedagem e apoio emergencial</text>
+  <text x="308" y="272" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Diária de hotel, guarda do veículo ou pedágio</text>
+  <text x="308" y="291" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Nota fiscal discriminada por item e data</text>
+  <text x="308" y="310" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Conferir teto por ocorrência na apólice</text>
+
+  <rect x="292" y="340" width="290" height="96" rx="10" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="308" y="364" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">2C. Despesas fora da cláusula</text>
+  <text x="308" y="386" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Itens sem previsão contratual ou acima do limite</text>
+  <text x="308" y="405" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Gastos sem documento fiscal hábil</text>
+  <text x="308" y="424" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">• Manter no controle pessoal, fora do reembolso</text>
+
+  <!-- Setas Coluna 2 -> Coluna 3 -->
+  <line x1="582" y1="160" x2="628" y2="210" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="628,210 624,198 616,206" fill="#16324f"/>
+  <line x1="582" y1="274" x2="628" y2="274" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="628,274 617,268 617,280" fill="#16324f"/>
+  <line x1="582" y1="388" x2="628" y2="388" stroke="#475569" stroke-width="2" stroke-dasharray="6,4"/>
+  <polygon points="628,388 617,382 617,394" fill="#475569"/>
+
+  <!-- Coluna 3: Decisão de cobertura -->
+  <rect x="632" y="112" width="300" height="148" rx="10" fill="#ffffff" stroke="#16324f" stroke-width="2"/>
+  <rect x="648" y="126" width="268" height="30" rx="6" fill="#dbeafe"/>
+  <text x="782" y="146" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">3. SOLICITAÇÃO DE REEMBOLSO</text>
+  <text x="648" y="178" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Soma dos comprovantes enviados</text>
+  <text x="648" y="199" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Data e protocolo de envio à seguradora</text>
+  <text x="648" y="220" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Status inicial: em análise documental</text>
+  <text x="648" y="244" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#475569">Ainda não representa crédito garantido</text>
+
+  <line x1="782" y1="260" x2="782" y2="286" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="782,288 776,277 788,277" fill="#16324f"/>
+
+  <rect x="632" y="290" width="300" height="146" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="2"/>
+  <rect x="648" y="304" width="268" height="30" rx="6" fill="#16324f"/>
+  <text x="782" y="324" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#ffffff">4. DECISÃO DA SEGURADORA</text>
+  <text x="648" y="356" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">• Valor aprovado:</text>
+  <text x="766" y="356" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">crédito liquidado</text>
+  <text x="648" y="378" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">• Glosa ou recusa:</text>
+  <text x="774" y="378" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">custo do segurado</text>
+  <text x="648" y="400" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">• Pendência:</text>
+  <text x="734" y="400" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">complementar documento</text>
+  <text x="648" y="422" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Registrar saldo líquido real no controle do carro</text>
+
+  <!-- Rodapé -->
+  <rect x="24" y="466" width="912" height="70" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="492" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Regra de conciliação financeira:</text>
+  <text x="44" y="514" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Custo real do evento para o motorista = Total desembolsado no sinistro − Valor efetivamente reembolsado pela seguradora.</text>
+  <text x="44" y="530" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Consulte sempre a apólice e as condições gerais vigentes; limites e exigências de autorização prévia variam por contrato.</text>
+</svg>

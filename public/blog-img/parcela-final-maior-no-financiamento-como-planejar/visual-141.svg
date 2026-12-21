@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-141 desc-141">
+  <title id="title-141">Calendário de parcelas com destaque da obrigação final</title>
+  <desc id="desc-141">Linha do tempo ilustrativa de 36 meses mostrando 35 parcelas mensais de R$ 1.400, reserva mensal paralela de R$ 800 e a parcela final balão de R$ 28.000 no mês 36.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="16"/>
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#16324f"/>
+  <text x="48" y="56" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Parcela final maior (balão): impacto no cronograma mensal</text>
+  <text x="48" y="80" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Cenário ilustrativo de 36 meses — valores hipotéticos apenas para visualização do fluxo de caixa</text>
+
+  <!-- Bloco superior: linha do tempo de parcelas -->
+  <rect x="24" y="112" width="912" height="236" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="48" y="142" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">1. Comparação visual entre parcelas mensais e obrigação final</text>
+
+  <!-- Barras mensais Mês 1 a Mês 35 -->
+  <g font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569" text-anchor="middle">
+    <rect x="52" y="256" width="54" height="44" rx="6" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+    <text x="79" y="282" font-weight="bold" fill="#16324f">R$ 1,4 mil</text>
+    <text x="79" y="318">Mês 1</text>
+
+    <rect x="118" y="256" width="54" height="44" rx="6" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+    <text x="145" y="282" font-weight="bold" fill="#16324f">R$ 1,4 mil</text>
+    <text x="145" y="318">Mês 2</text>
+
+    <rect x="184" y="256" width="54" height="44" rx="6" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+    <text x="211" y="282" font-weight="bold" fill="#16324f">R$ 1,4 mil</text>
+    <text x="211" y="318">Mês 3</text>
+
+    <rect x="250" y="256" width="54" height="44" rx="6" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+    <text x="277" y="282" font-weight="bold" fill="#16324f">R$ 1,4 mil</text>
+    <text x="277" y="318">Mês 4</text>
+
+    <!-- Reticências do período intermediário -->
+    <rect x="316" y="256" width="236" height="44" rx="6" fill="#e0e7ff" stroke="#475569" stroke-dasharray="5,4"/>
+    <text x="434" y="276" font-size="12" font-weight="bold" fill="#16324f">Meses 5 a 34 (30 parcelas)</text>
+    <text x="434" y="292" font-size="11" fill="#475569">Fluxo regular: R$ 1.400/mês</text>
+    <text x="434" y="318">Continuidade do cronograma</text>
+
+    <rect x="564" y="256" width="60" height="44" rx="6" fill="#dbeafe" stroke="#16324f" stroke-width="1"/>
+    <text x="594" y="282" font-weight="bold" fill="#16324f">R$ 1,4 mil</text>
+    <text x="594" y="318">Mês 35</text>
+  </g>
+
+  <!-- Seta de alerta para o Mês 36 -->
+  <line x1="636" y1="278" x2="676" y2="278" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="676,272 688,278 676,284" fill="#16324f"/>
+
+  <!-- Barra da parcela final (Mês 36) -->
+  <rect x="698" y="158" width="210" height="142" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="803" y="186" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#991b1b" text-anchor="middle">PARCELA FINAL (BALÃO)</text>
+  <text x="803" y="220" font-family="DejaVu Sans,sans-serif" font-size="26" font-weight="bold" fill="#16324f" text-anchor="middle">R$ 28.000</text>
+  <text x="803" y="246" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569" text-anchor="middle">Equivale a 20 parcelas</text>
+  <text x="803" y="264" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569" text-anchor="middle">mensais em um único mês</text>
+  <text x="803" y="288" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#991b1b" text-anchor="middle">Vencimento: Mês 36</text>
+  <text x="803" y="318" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#991b1b" text-anchor="middle">Mês 36</text>
+
+  <!-- Bloco inferior: dois cartões de leitura prática -->
+  <rect x="24" y="366" width="444" height="150" rx="12" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+  <text x="48" y="396" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">2. Esforço mensal real com reserva própria</text>
+  <text x="48" y="424" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">• Parcela mensal do boleto: R$ 1.400</text>
+  <text x="48" y="448" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">• Reserva mensal dedicada (35 meses): R$ 800</text>
+  <text x="48" y="472" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#166534">• Compromisso mensal efetivo: R$ 2.200/mês</text>
+  <text x="48" y="498" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">35 x R$ 800 = R$ 28.000 acumulados (sem contar eventuais rendimentos)</text>
+
+  <rect x="492" y="366" width="444" height="150" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="516" y="396" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">3. Ponto de atenção antes de assinar</text>
+  <text x="516" y="424" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">• Sem reserva, o mês 36 exige liquidez imediata ou</text>
+  <text x="516" y="444" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">  novo contrato de crédito sujeito a nova análise.</text>
+  <text x="516" y="470" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">• Uso do veículo na troca depende de avaliação,</text>
+  <text x="516" y="490" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">  quilometragem e regras escritas no contrato.</text>
+</svg>

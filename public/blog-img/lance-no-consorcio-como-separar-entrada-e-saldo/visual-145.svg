@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="title-145 desc-145">
+  <title id="title-145">Fluxo de recursos próprios e obrigações contratuais no lance do consórcio</title>
+  <desc id="desc-145">Diagrama de fluxo em três etapas mostrando como dividir o dinheiro guardado entre reserva de segurança, custos de retirada do veículo e valor disponível para lance, e como esse lance se conecta ao saldo devedor e às parcelas restantes do consórcio.</desc>
+  <rect width="960" height="560" fill="#f8fafc" rx="14"/>
+  <rect x="0" y="0" width="960" height="74" fill="#16324f" rx="14"/>
+  <rect x="0" y="60" width="960" height="14" fill="#16324f"/>
+  <text x="36" y="34" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Fluxo do lance no consórcio: recursos próprios e obrigações</text>
+  <text x="36" y="57" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Como separar o dinheiro guardado antes de ofertar e conferir o que permanece em aberto no contrato</text>
+
+  <!-- Etapa 1 -->
+  <rect x="36" y="102" width="220" height="310" fill="#dbeafe" stroke="#16324f" stroke-width="1.5" rx="10"/>
+  <rect x="36" y="102" width="220" height="38" fill="#16324f" rx="10"/>
+  <rect x="36" y="128" width="220" height="12" fill="#16324f"/>
+  <text x="146" y="126" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">1. Caixa total guardado</text>
+  <text x="54" y="168" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Origem dos recursos</text>
+  <text x="54" y="190" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">• Valor líquido em conta</text>
+  <text x="54" y="210" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">• Eventual venda de usado</text>
+  <text x="54" y="230" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">  (só após efetivação)</text>
+  <rect x="52" y="254" width="188" height="136" fill="#ffffff" stroke="#93c5fd" stroke-width="1" rx="8"/>
+  <text x="64" y="278" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Regra de separação</text>
+  <text x="64" y="300" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Não comprometer 100% do</text>
+  <text x="64" y="318" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">caixa no lance. Separar</text>
+  <text x="64" y="336" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">antes o que não pode faltar</text>
+  <text x="64" y="354" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">no pós-contemplação e no</text>
+  <text x="64" y="372" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">orçamento mensal.</text>
+
+  <!-- Seta 1->2 -->
+  <line x1="256" y1="257" x2="294" y2="257" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="294,250 308,257 294,264" fill="#16324f"/>
+
+  <!-- Etapa 2: Três destinos -->
+  <rect x="312" y="102" width="290" height="92" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" rx="10"/>
+  <text x="330" y="128" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="bold" fill="#16324f">2A. Reserva pessoal intocável</text>
+  <text x="330" y="150" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Fundo para imprevistos da casa e da renda.</text>
+  <text x="330" y="170" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Fica fora da oferta na assembleia.</text>
+
+  <rect x="312" y="208" width="290" height="96" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.5" rx="10"/>
+  <text x="330" y="234" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="bold" fill="#16324f">2B. Custos de retirada e 1º ano</text>
+  <text x="330" y="256" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Transferência, registro, seguro, IPVA,</text>
+  <text x="330" y="274" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">eventual diferença entre carta e preço do</text>
+  <text x="330" y="292" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">carro e revisão inicial se for usado.</text>
+
+  <rect x="312" y="318" width="290" height="94" fill="#dcfce7" stroke="#15803d" stroke-width="1.5" rx="10"/>
+  <text x="330" y="344" font-family="DejaVu Sans,sans-serif" font-size="13.5" font-weight="bold" fill="#16324f">2C. Teto para lance com recurso próprio</text>
+  <text x="330" y="366" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Sobra livre após 2A e 2B. Conferir se o</text>
+  <text x="330" y="384" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">contrato admite lance embutido (descontado</text>
+  <text x="330" y="402" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">da própria carta, reduzindo o crédito líquido).</text>
+
+  <!-- Seta 2C -> 3 -->
+  <line x1="602" y1="365" x2="640" y2="365" stroke="#15803d" stroke-width="2.5"/>
+  <polygon points="640,358 654,365 640,372" fill="#15803d"/>
+
+  <!-- Etapa 3: Obrigações contratuais restantes -->
+  <rect x="658" y="102" width="266" height="310" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5" rx="10"/>
+  <rect x="658" y="102" width="266" height="38" fill="#16324f" rx="10"/>
+  <rect x="658" y="128" width="266" height="12" fill="#16324f"/>
+  <text x="791" y="126" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">3. Saldo e obrigações após lance</text>
+  <text x="676" y="168" font-family="DejaVu Sans,sans-serif" font-size="12.5" font-weight="bold" fill="#16324f">O que continua ativo no grupo</text>
+  <text x="676" y="192" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">• Saldo devedor amortizado conforme</text>
+  <text x="686" y="210" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">regra do contrato (prazo ou parcela)</text>
+  <text x="676" y="234" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">• Taxa de administração, fundo de</text>
+  <text x="686" y="252" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">reserva e seguros previstos</text>
+  <text x="676" y="276" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">• Reajuste periódico do crédito e</text>
+  <text x="686" y="294" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">das parcelas conforme índice</text>
+  <text x="676" y="318" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">• Análise cadastral e garantia do</text>
+  <text x="686" y="336" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#334155">bem antes da liberação do crédito</text>
+  <rect x="674" y="352" width="234" height="44" fill="#ffffff" stroke="#fca5a5" stroke-width="1" rx="6"/>
+  <text x="791" y="371" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" font-weight="bold" fill="#991b1b">Atenção: lance não garante</text>
+  <text x="791" y="388" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">contemplação na assembleia.</text>
+
+  <!-- Rodapé explicativo -->
+  <rect x="36" y="432" width="888" height="102" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+  <text x="56" y="458" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Resumo prático para conferir antes da assembleia</text>
+  <text x="56" y="482" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">1. Calcule o teto do lance apenas sobre a sobra após reserva pessoal e custos de retirada do veículo.</text>
+  <text x="56" y="502" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">2. Peça à administradora a simulação por escrito do saldo devedor após o lance e a forma de abatimento prevista no regulamento.</text>
+  <text x="56" y="522" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Fonte de referência: regras gerais de grupos de consórcio (Lei nº 11.795/2008 e Banco Central) e contrato específico da administradora.</text>
+</svg>

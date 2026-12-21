@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-142 desc-142">
+  <title id="title-142">Quadro de valores documentados e perguntas ao credor na quitação antecipada</title>
+  <desc id="desc-142">Ficha em duas colunas mostrando os campos essenciais do demonstrativo de quitação antecipada à esquerda, cinco perguntas de conferência ao credor à direita e um exemplo ilustrativo na faixa inferior.</desc>
+  <rect width="960" height="590" fill="#f8fafc" rx="16"/>
+  <rect x="24" y="24" width="912" height="72" rx="12" fill="#16324f"/>
+  <text x="48" y="56" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Quitação antecipada: o que conferir no demonstrativo</text>
+  <text x="48" y="80" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Organize os números oficiais do credor antes de comparar o pagamento à vista com as parcelas futuras</text>
+
+  <!-- Coluna esquerda: Valores documentados -->
+  <rect x="24" y="114" width="444" height="314" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="24" y="114" width="444" height="44" rx="12" fill="#dbeafe"/>
+  <text x="44" y="142" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">A. Valores que devem constar na proposta</text>
+
+  <g font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">
+    <rect x="42" y="172" width="408" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="56" y="191" font-weight="bold">1. Data de validade do cálculo e do boleto</text>
+    <text x="56" y="207" font-size="11" fill="#475569">Confirme até que dia o valor à vista permanece válido.</text>
+
+    <rect x="42" y="222" width="408" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="56" y="241" font-weight="bold">2. Quantidade exata de parcelas vincendas</text>
+    <text x="56" y="257" font-size="11" fill="#475569">Cheque se todas as parcelas restantes estão incluídas.</text>
+
+    <rect x="42" y="272" width="408" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="56" y="291" font-weight="bold">3. Soma nominal futura vs. valor para quitação</text>
+    <text x="56" y="307" font-size="11" fill="#475569">Compare o total a vencer com o valor com abatimento.</text>
+
+    <rect x="42" y="322" width="408" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="56" y="341" font-weight="bold">4. Pendências em aberto ou parcelas vencidas</text>
+    <text x="56" y="357" font-size="11" fill="#475569">Verifique se há parcela do mês em compensação.</text>
+
+    <rect x="42" y="372" width="408" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="56" y="391" font-weight="bold">5. Discriminação de encargos e tributos</text>
+    <text x="56" y="407" font-size="11" fill="#475569">Peça detalhamento claro de qualquer item cobrado à parte.</text>
+  </g>
+
+  <!-- Coluna direita: Perguntas ao credor -->
+  <rect x="492" y="114" width="444" height="314" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="492" y="114" width="444" height="44" rx="12" fill="#e0e7ff"/>
+  <text x="512" y="142" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">B. Perguntas objetivas para fazer ao credor</text>
+
+  <g font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">
+    <rect x="510" y="172" width="408" height="42" rx="8" fill="#fef3c7" stroke="#d97706"/>
+    <text x="524" y="191" font-weight="bold">• Este boleto liquida 100% do contrato?</text>
+    <text x="524" y="207" font-size="11" fill="#475569">Evita saldo residual ou parcela final esquecida.</text>
+
+    <rect x="510" y="222" width="408" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="524" y="241" font-weight="bold">• Qual é a taxa aplicada no cálculo do abatimento?</text>
+    <text x="524" y="257" font-size="11" fill="#475569">Deve estar alinhada ao contrato e às regras vigentes.</text>
+
+    <rect x="510" y="272" width="408" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="524" y="291" font-weight="bold">• Como e em qual canal recebo o termo de quitação?</text>
+    <text x="524" y="307" font-size="11" fill="#475569">Guarde o protocolo e o documento oficial de liquidação.</text>
+
+    <rect x="510" y="322" width="408" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="524" y="341" font-weight="bold">• Como funciona a baixa do gravame no Detran?</text>
+    <text x="524" y="357" font-size="11" fill="#475569">Confirme prazo de comunicação e eventuais etapas locais.</text>
+
+    <rect x="510" y="372" width="408" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="524" y="391" font-weight="bold">• Há débito automático ativo para cancelar?</text>
+    <text x="524" y="407" font-size="11" fill="#475569">Previne cobrança duplicada na data da próxima parcela.</text>
+  </g>
+
+  <!-- Faixa inferior: Exemplo ilustrativo -->
+  <rect x="24" y="446" width="912" height="120" rx="12" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+  <text x="48" y="474" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Exemplo ilustrativo de comparação no papel (valores hipotéticos)</text>
+
+  <rect x="48" y="488" width="268" height="60" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="64" y="510" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Soma das 18 parcelas restantes</text>
+  <text x="64" y="534" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" fill="#16324f">18 × R$ 1.250 = R$ 22.500</text>
+
+  <rect x="346" y="488" width="268" height="60" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="362" y="510" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Proposta documentada à vista</text>
+  <text x="362" y="534" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" fill="#16324f">R$ 19.600 (boleto datado)</text>
+
+  <rect x="644" y="488" width="268" height="60" rx="8" fill="#16324f"/>
+  <text x="660" y="510" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#dbeafe">Diferença nominal verificada</text>
+  <text x="660" y="534" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="bold" fill="#dcfce7">R$ 2.900 menos no total</text>
+</svg>

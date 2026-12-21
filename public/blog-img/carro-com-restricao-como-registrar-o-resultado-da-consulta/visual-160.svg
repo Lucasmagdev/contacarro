@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="t160 d160">
+  <title id="t160">Ficha de consulta de restrição veicular com fatos observados e dúvidas pendentes</title>
+  <desc id="d160">Ficha estruturada em dois painéis para registrar exatamente a fonte, data, texto da restrição e dúvidas pendentes para encaminhamento especializado, além de faixa de alerta sobre erro comum.</desc>
+  <rect x="0" y="0" width="960" height="580" rx="16" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="56" rx="10" fill="#16324f"/>
+  <text x="480" y="54" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Ficha de consulta: como registrar uma restrição veicular</text>
+
+  <!-- Painel esquerdo: Fatos observados -->
+  <rect x="24" y="96" width="450" height="352" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.8"/>
+  <rect x="24" y="96" width="450" height="44" rx="12" fill="#16324f"/>
+  <text x="249" y="124" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#ffffff">Bloco A — Fatos observados na consulta</text>
+
+  <rect x="44" y="156" width="410" height="48" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="58" y="176" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">1. Fonte oficial e jurisdição (UF)</text>
+  <text x="58" y="195" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Ex.: portal do Detran da UF, Senatran ou Sefaz</text>
+
+  <rect x="44" y="214" width="410" height="48" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="58" y="234" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">2. Data e hora exatas da emissão</text>
+  <text x="58" y="253" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Guardar PDF/comprovante com carimbo de data</text>
+
+  <rect x="44" y="272" width="410" height="48" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="58" y="292" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">3. Identificação consultada</text>
+  <text x="58" y="311" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Placa, RENAVAM e UF de registro do veículo</text>
+
+  <rect x="44" y="330" width="410" height="98" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="58" y="350" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">4. Natureza e texto literal informado</text>
+  <text x="58" y="370" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Copiar o nome exato exibido (ex.: financeira,</text>
+  <text x="68" y="388" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">administrativa, judicial ou tributária)</text>
+  <text x="58" y="410" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Registrar órgão emissor ou código, se constar</text>
+
+  <!-- Painel direito: Duvidas pendentes e encaminhamento -->
+  <rect x="492" y="96" width="444" height="352" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.8"/>
+  <rect x="492" y="96" width="444" height="44" rx="12" fill="#16324f"/>
+  <text x="714" y="124" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#ffffff">Bloco B — Dúvidas pendentes e conferência</text>
+
+  <rect x="512" y="156" width="404" height="74" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="526" y="176" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">O que ainda precisa de confirmação?</text>
+  <text x="526" y="196" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• A restrição impede circulação, transferência ou</text>
+  <text x="536" y="214" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">apenas sinaliza garantia ativa?</text>
+
+  <rect x="512" y="242" width="404" height="86" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="526" y="262" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Quem deve esclarecer?</text>
+  <text x="526" y="282" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Órgão de trânsito (Detran da UF / Senatran)</text>
+  <text x="526" y="300" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Instituição credora (se financeira)</text>
+  <text x="526" y="318" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Advogado ou despachante credenciado</text>
+
+  <rect x="512" y="340" width="404" height="88" rx="8" fill="#dcfce7" stroke="#16324f" stroke-width="1"/>
+  <text x="526" y="362" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Status do acompanhamento</text>
+  <text x="526" y="382" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Protocolo aberto / contato realizado</text>
+  <text x="526" y="400" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#1e293b">• Nova consulta agendada após retorno oficial</text>
+  <text x="526" y="418" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">• Evitar fechar negócio antes do esclarecimento</text>
+
+  <!-- Faixa inferior: Erro vs Registro -->
+  <rect x="24" y="468" width="912" height="90" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="44" y="494" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Erro concreto a evitar: tratar toda restrição como se tivesse o mesmo efeito</text>
+  <text x="44" y="518" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Restrições financeiras, administrativas, tributárias e judiciais têm origens e caminhos de regularização diferentes.</text>
+  <text x="44" y="540" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">• Um print cortado sem data ou sem nome do órgão atrasa o atendimento e pode induzir decisão precipitada.</text>
+</svg>

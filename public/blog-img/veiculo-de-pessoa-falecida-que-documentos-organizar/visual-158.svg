@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" role="img" aria-labelledby="t158 d158">
+  <title id="t158">Mapa de documentos, despesas e responsáveis pela análise do veículo no inventário</title>
+  <desc id="d158">Matriz em três colunas organizando documentos do veículo, comprovantes de despesas e o papel de cada responsável na análise durante o inventário.</desc>
+  <rect x="0" y="0" width="960" height="580" rx="16" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="56" rx="10" fill="#16324f"/>
+  <text x="480" y="54" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Veículo no inventário: documentos, despesas e responsáveis</text>
+
+  <!-- Coluna 1: Documentos do veiculo -->
+  <rect x="24" y="96" width="292" height="360" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="1.8"/>
+  <rect x="24" y="96" width="292" height="44" rx="12" fill="#16324f"/>
+  <text x="170" y="124" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#ffffff">1. Documentos do veículo</text>
+  <text x="42" y="168" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Identificação e registro</text>
+  <text x="42" y="190" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• CRLV-e (ou versão impressa)</text>
+  <text x="42" y="210" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• CRV / ATPV-e (se existente)</text>
+  <text x="42" y="230" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Nota fiscal ou recibo de compra</text>
+  <text x="42" y="264" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Situação cadastral</text>
+  <text x="42" y="286" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Extrato de débitos no Detran/UF</text>
+  <text x="42" y="306" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Consulta de multas e restrições</text>
+  <text x="42" y="326" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Contrato de financiamento ou</text>
+  <text x="52" y="344" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">consórcio (se houver alienação)</text>
+  <text x="42" y="378" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Apólices e chaves</text>
+  <text x="42" y="400" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Apólice de seguro vigente</text>
+  <text x="42" y="420" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Manual, chave reserva e local</text>
+  <text x="52" y="438" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">de guarda do automóvel</text>
+
+  <!-- Coluna 2: Despesas e comprovantes -->
+  <rect x="334" y="96" width="292" height="360" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.8"/>
+  <rect x="334" y="96" width="292" height="44" rx="12" fill="#16324f"/>
+  <text x="480" y="124" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#ffffff">2. Despesas e comprovantes</text>
+  <text x="352" y="168" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Tributos e taxas</text>
+  <text x="352" y="190" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Guias de IPVA pagas e em aberto</text>
+  <text x="352" y="210" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Licenciamento anual da UF</text>
+  <text x="352" y="230" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Multas quitadas ou notificadas</text>
+  <text x="352" y="264" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Conservação e guarda</text>
+  <text x="352" y="286" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Parcelas de seguro ou financiamento</text>
+  <text x="352" y="306" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Estacionamento ou garagem paga</text>
+  <text x="352" y="326" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Manutenção necessária registrada</text>
+  <text x="352" y="360" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Identificação de quem pagou</text>
+  <text x="352" y="382" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Data, valor e origem do recurso</text>
+  <text x="352" y="402" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Recibo nominal ou comprovante</text>
+  <text x="362" y="420" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">para eventual prestação de contas</text>
+
+  <!-- Coluna 3: Responsaveis pela analise -->
+  <rect x="644" y="96" width="292" height="360" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.8"/>
+  <rect x="644" y="96" width="292" height="44" rx="12" fill="#16324f"/>
+  <text x="790" y="124" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#ffffff">3. Quem analisa cada parte</text>
+  <text x="662" y="168" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Família / inventariante</text>
+  <text x="662" y="190" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Reúne papéis, extratos e recibos</text>
+  <text x="662" y="210" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Anota pendências sem alterar</text>
+  <text x="672" y="228" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">a titularidade por conta própria</text>
+  <text x="662" y="264" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Advogado / Defensoria</text>
+  <text x="662" y="286" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Define rito (judicial ou cartório)</text>
+  <text x="662" y="306" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Orienta sobre uso, guarda, venda</text>
+  <text x="672" y="324" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">com autorização e reembolsos</text>
+  <text x="662" y="360" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Órgãos oficiais (UF)</text>
+  <text x="662" y="382" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Sefaz: IPVA e imposto de transmissão</text>
+  <text x="662" y="402" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Detran: transferência somente após</text>
+  <text x="672" y="420" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">formal de partilha, escritura ou alvará</text>
+
+  <!-- Faixa inferior de alerta -->
+  <rect x="24" y="476" width="912" height="82" rx="12" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="44" y="504" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Limite importante: organização documental não substitui orientação jurídica</text>
+  <text x="44" y="528" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#1e293b">• Não assine transferência nem venda o carro sem a autorização formal cabível no inventário.</text>
+  <text x="44" y="548" font-family="DejaVu Sans,sans-serif" font-size="12.5" fill="#475569">• Regras de tributos (IPVA/ITCMD) e prazos variam por UF; confirme tudo com o responsável jurídico.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t132 d132">
+  <title id="t132">Régua ilustrativa de trecho coberto e quilometragem excedente no guincho</title>
+  <desc id="d132">Régua comparativa em cenário hipotético ilustrando a diferença entre deslocamento do prestador, trecho coberto pela apólice e quilômetros excedentes cobrados separadamente.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="12"/>
+  <text x="40" y="44" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#16324f">Guincho com excedente: régua de conferência do trecho</text>
+  <text x="40" y="68" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Cenário hipotético apenas para demonstrar como separar cada parte do percurso segundo o contrato.</text>
+
+  <!-- Ruler bar 1: Trecho com o carro embarcado -->
+  <text x="40" y="114" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">A. Percurso de transporte do carro (cenário ilustrativo: 140 km totais, limite de 100 km)</text>
+  <rect x="40" y="128" width="600" height="54" rx="6" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="340" y="152" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">Trecho coberto: 100 km</text>
+  <text x="340" y="170" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Dentro da franquia de km da assistência</text>
+
+  <rect x="640" y="128" width="280" height="54" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="780" y="152" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#991b1b">Excedente: 40 km</text>
+  <text x="780" y="170" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#7f1d1d">140 km - 100 km = 40 km</text>
+
+  <!-- Ticks -->
+  <text x="40" y="200" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">0 km (local da pane)</text>
+  <text x="640" y="200" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#16324f" font-weight="bold">100 km (limite)</text>
+  <text x="920" y="200" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#991b1b">140 km (oficina)</text>
+
+  <!-- Ruler bar 2: Deslocamento do prestador / volta -->
+  <text x="40" y="248" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">B. Pontos que mudam a conta conforme a cláusula da apólice</text>
+  <rect x="40" y="264" width="280" height="84" rx="8" fill="#dbeafe" stroke="#16324f" stroke-width="1.2"/>
+  <text x="56" y="290" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Deslocamento do prestador</text>
+  <text x="56" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Base do guincho até o carro.</text>
+  <text x="56" y="328" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Só entra se o contrato prever.</text>
+
+  <rect x="340" y="264" width="280" height="84" rx="8" fill="#fef3c7" stroke="#16324f" stroke-width="1.2"/>
+  <text x="356" y="290" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Regra de ida e volta</text>
+  <text x="356" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Cobrança sobre trecho simples</text>
+  <text x="356" y="328" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">ou multiplicado pelo retorno?</text>
+
+  <rect x="640" y="264" width="280" height="84" rx="8" fill="#e0e7ff" stroke="#16324f" stroke-width="1.2"/>
+  <text x="656" y="290" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Pedágios e itens extras</text>
+  <text x="656" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Tarifas de rodovia, espera ou</text>
+  <text x="656" y="328" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">remoção especial discriminados.</text>
+
+  <!-- Illustrative calculation box -->
+  <rect x="40" y="378" width="880" height="126" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="60" y="406" font-family="DejaVu Sans,sans-serif" font-size="14.5" font-weight="bold" fill="#16324f">Exemplo ilustrativo de conferência (valores hipotéticos)</text>
+  <text x="60" y="432" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">• Se a regra cobrar apenas o excedente de ida (40 km) a R$ 8,00/km hipotéticos: 40 × R$ 8,00 = R$ 320,00.</text>
+  <text x="60" y="456" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">• Se a regra cobrar excedente de ida e volta (80 km) no mesmo valor hipotético: 80 × R$ 8,00 = R$ 640,00.</text>
+  <text x="60" y="482" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Peça sempre a memória de cálculo detalhada (km inicial, km final, tarifa/km e base contratual) antes de pagar ou contestar.</text>
+</svg>

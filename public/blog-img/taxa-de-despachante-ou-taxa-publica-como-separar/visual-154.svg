@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title-154 desc-154">
+  <title id="title-154">Composição ilustrada de orçamento de serviço documental</title>
+  <desc id="desc-154">Diagrama comparativo de composição de orçamento documental em cenário ilustrativo, separando guias oficiais do órgão público, serviços credenciados ou cartório e honorários privados do despachante.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="28" y="24" width="904" height="72" rx="12" fill="#16324f"/>
+  <text x="52" y="56" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Composição de um orçamento documental (cenário ilustrativo)</text>
+  <text x="52" y="80" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Como separar o que é taxa pública oficial do que remunera o serviço privado de intermediação</text>
+
+  <!-- Barra empilhada ilustrativa -->
+  <text x="44" y="134" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">Exemplo hipotético de total cobrado: R$ 650,00 (valores meramente ilustrativos)</text>
+  <rect x="44" y="148" width="376" height="54" rx="6" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="232" y="172" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Taxa pública oficial (Detran/Sefaz)</text>
+  <text x="232" y="191" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">R$ 280,00 — guia em nome do veículo</text>
+
+  <rect x="424" y="148" width="202" height="54" rx="6" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="525" y="172" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Vistoria / cartório</text>
+  <text x="525" y="191" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">R$ 150,00 — recibo próprio</text>
+
+  <rect x="630" y="148" width="286" height="54" rx="6" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="773" y="172" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="700" fill="#16324f">Honorário de serviço privado</text>
+  <text x="773" y="191" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">R$ 220,00 — remuneração do despachante</text>
+
+  <!-- 3 Colunas detalhadas -->
+  <rect x="44" y="228" width="276" height="224" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="64" y="258" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">1. Taxas públicas oficiais</text>
+  <text x="64" y="286" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Definidas por lei/tabela da UF</text>
+  <text x="64" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Conferíveis no Detran ou Sefaz</text>
+  <text x="64" y="334" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Pagas por guia oficial (DARE,</text>
+  <text x="74" y="352" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">DUDA, guia estadual ou Pix oficial)</text>
+  <text x="64" y="380" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Comprovante deve mostrar</text>
+  <text x="74" y="398" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">placa/Renavam e órgão recebedor</text>
+  <text x="64" y="428" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#475569">Obrigatória mesmo sem intermediário</text>
+
+  <rect x="342" y="228" width="276" height="224" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="362" y="258" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">2. Terceiros necessários</text>
+  <text x="362" y="286" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Vistoria em ECV credenciada</text>
+  <text x="362" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Emolumentos de cartório,</text>
+  <text x="372" y="328" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">quando aplicáveis ao caso</text>
+  <text x="362" y="356" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Estampagem de placa, se exigida</text>
+  <text x="362" y="380" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Cada item gera nota fiscal</text>
+  <text x="372" y="398" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">ou recibo do prestador real</text>
+  <text x="362" y="428" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#475569">Peça discriminação separada</text>
+
+  <rect x="640" y="228" width="276" height="224" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="660" y="258" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">3. Honorário de serviço</text>
+  <text x="660" y="286" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Remuneração livremente</text>
+  <text x="670" y="304" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">negociada com o profissional</text>
+  <text x="660" y="332" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Cobre conferência, protocolo</text>
+  <text x="670" y="350" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">e acompanhamento do trâmite</text>
+  <text x="660" y="378" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Deve ter escopo e recibo</text>
+  <text x="670" y="396" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">ou nota de serviço próprios</text>
+  <text x="660" y="428" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="700" fill="#475569">Contratação opcional conforme o caso</text>
+
+  <!-- Rodapé -->
+  <rect x="28" y="472" width="904" height="44" rx="8" fill="#e0e7ff"/>
+  <text x="480" y="499" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">Os valores acima (R$ 280 + R$ 150 + R$ 220 = R$ 650) são hipotéticos. Consulte a tabela oficial da sua UF antes de contratar.</text>
+</svg>

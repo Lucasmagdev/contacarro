@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t157 d157">
+  <title id="t157">Diagrama de ocorrência única ligada a dois comprovantes de pagamento</title>
+  <desc id="d157">Fluxo mostrando um único Auto de Infração no topo conectado a dois comprovantes efetivos distintos, convergindo para a conferência de campos e abertura do pedido de análise no canal oficial do órgão.</desc>
+  <rect x="0" y="0" width="960" height="560" rx="16" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="56" rx="10" fill="#16324f"/>
+  <text x="480" y="54" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Ocorrência única ligada a dois comprovantes de pagamento</text>
+
+  <!-- Topo: Ocorrencia unica -->
+  <rect x="255" y="96" width="450" height="86" rx="12" fill="#dbeafe" stroke="#16324f" stroke-width="2"/>
+  <text x="480" y="122" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" fill="#16324f">1. Ocorrência única (Auto de Infração / AIT)</text>
+  <text x="480" y="145" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">Mesmo número do AIT • Mesma placa e RENAVAM</text>
+  <text x="480" y="166" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Mesmo órgão autuador e código RENAINF (quando aplicável)</text>
+
+  <!-- Setas descendo para os dois comprovantes -->
+  <line x1="360" y1="182" x2="240" y2="224" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="240,224 251,215 247,228" fill="#16324f"/>
+  <line x1="600" y1="182" x2="720" y2="224" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="720,224 713,228 709,215" fill="#16324f"/>
+
+  <!-- Comprovante A -->
+  <rect x="44" y="226" width="400" height="128" rx="12" fill="#dcfce7" stroke="#16324f" stroke-width="1.8"/>
+  <text x="64" y="254" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">2A. Primeiro pagamento efetivado</text>
+  <text x="64" y="278" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">• Comprovante definitivo (não agendamento)</text>
+  <text x="64" y="300" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">• Data, hora, valor pago e autenticação bancária</text>
+  <text x="64" y="322" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">• Código de barras / guia vinculada ao AIT</text>
+  <text x="64" y="342" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Conferir no extrato que o débito não foi estornado</text>
+
+  <!-- Comprovante B -->
+  <rect x="516" y="226" width="400" height="128" rx="12" fill="#fef3c7" stroke="#16324f" stroke-width="1.8"/>
+  <text x="536" y="254" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">2B. Segundo pagamento efetivado</text>
+  <text x="536" y="278" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">• Segunda quitação ligada ao mesmo AIT</text>
+  <text x="536" y="300" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">• Data, hora, valor pago e nova autenticação</text>
+  <text x="536" y="322" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">• Guia igual ou segunda via do mesmo débito</text>
+  <text x="536" y="342" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Confirmar que não se trata de outra multa parecida</text>
+
+  <!-- Setas convergindo para o pedido -->
+  <line x1="244" y1="354" x2="380" y2="396" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="380,396 368,397 373,386" fill="#16324f"/>
+  <line x1="716" y1="354" x2="580" y2="396" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="580,396 587,386 592,397" fill="#16324f"/>
+
+  <!-- Base: Dossie e protocolo -->
+  <rect x="70" y="398" width="820" height="136" rx="12" fill="#e0e7ff" stroke="#16324f" stroke-width="2"/>
+  <text x="480" y="426" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="bold" fill="#16324f">3. Dossiê para o canal oficial do órgão (Detran, Sefaz ou órgão autuador)</text>
+  <text x="96" y="454" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">• Juntar os 2 comprovantes + extrato da consulta da multa + documento do veículo e do titular/pagador</text>
+  <text x="96" y="478" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#1e293b">• Protocolar no canal oficial indicado para a UF e guardar número de protocolo e data</text>
+  <text x="96" y="502" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">• No controle pessoal de gastos: anotar a duplicidade sem lançar a mesma multa como duas infrações</text>
+  <text x="96" y="522" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#475569">Atenção: o órgão analisa a documentação conforme regras próprias; não há garantia automática de restituição.</text>
+</svg>

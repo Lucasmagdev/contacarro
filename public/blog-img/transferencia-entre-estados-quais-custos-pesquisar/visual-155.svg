@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-labelledby="title-155 desc-155">
+  <title id="title-155">Mapa de órgãos e categorias de despesas na transferência entre estados</title>
+  <desc id="desc-155">Mapa em matriz ligando órgãos da UF de origem e da UF de destino a quatro categorias de custos a pesquisar na transferência interestadual de veículo.</desc>
+  <rect width="960" height="590" fill="#f8fafc"/>
+  <rect x="28" y="22" width="904" height="72" rx="12" fill="#16324f"/>
+  <text x="52" y="54" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Transferência entre estados: mapa de órgãos e custos</text>
+  <text x="52" y="78" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Não existe tabela única nacional: pesquise origem, destino e condições físicas do veículo separadamente</text>
+
+  <!-- Faixa Superior: Órgãos -->
+  <rect x="44" y="114" width="420" height="104" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="64" y="142" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">UF de Origem (onde o carro está registrado)</text>
+  <text x="64" y="168" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Detran de origem: multas, restrições e status do registro</text>
+  <text x="64" y="190" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Sefaz de origem: IPVA do exercício e débitos anteriores</text>
+  <text x="64" y="208" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Cheque antes de fechar a compra ou iniciar o processo</text>
+
+  <rect x="496" y="114" width="420" height="104" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="516" y="142" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700" fill="#16324f">UF de Destino (novo domicílio do veículo)</text>
+  <text x="516" y="168" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Detran de destino: taxas de transferência e novo CRLV-e</text>
+  <text x="516" y="190" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• ECV / estampadoras credenciadas: vistoria e placa</text>
+  <text x="516" y="208" font-family="DejaVu Sans,sans-serif" font-size="11" fill="#475569">Valores e exigências variam conforme a tabela estadual</text>
+
+  <!-- Setas para a matriz -->
+  <line x1="254" y1="218" x2="254" y2="248" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="248,244 260,244 254,254" fill="#16324f"/>
+  <line x1="706" y1="218" x2="706" y2="248" stroke="#16324f" stroke-width="2.5"/>
+  <polygon points="700,244 712,244 706,254" fill="#16324f"/>
+
+  <!-- Matriz 2x2 de categorias de despesas -->
+  <rect x="44" y="258" width="420" height="122" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="64" y="286" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">A. Regularização na origem</text>
+  <text x="64" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• IPVA, licenciamento e multas vinculadas ao Renavam</text>
+  <text x="64" y="332" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Baixa de gravame ou quitação de financiamento</text>
+  <text x="64" y="354" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Emissão correta da ATPV-e ou reconhecimento de firma</text>
+
+  <rect x="496" y="258" width="420" height="122" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="516" y="286" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">B. Taxas públicas no destino</text>
+  <text x="516" y="310" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Taxa de transferência de jurisdição/propriedade</text>
+  <text x="516" y="332" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Eventual taxa de licenciamento anual do exercício</text>
+  <text x="516" y="354" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Emissão de novo registro no cadastro estadual</text>
+
+  <rect x="44" y="396" width="420" height="122" rx="10" fill="#fee2e2" stroke="#16324f" stroke-width="1.5"/>
+  <text x="64" y="424" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">C. Vistoria e adequação física</text>
+  <text x="64" y="448" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Vistoria de identificação veicular em ECV credenciada</text>
+  <text x="64" y="470" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Troca para padrão Mercosul, se ainda estiver no antigo</text>
+  <text x="64" y="492" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Correção de itens reprovados (ex.: numeração ou lacre)</text>
+
+  <rect x="496" y="396" width="420" height="122" rx="10" fill="#f8fafc" stroke="#16324f" stroke-width="1.5"/>
+  <text x="516" y="424" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700" fill="#16324f">D. Custos operacionais e opcionais</text>
+  <text x="516" y="448" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Deslocamento ou transporte do carro entre UFs</text>
+  <text x="516" y="470" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Cartório e envio físico de documentos, quando houver</text>
+  <text x="516" y="492" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Honorários de despachante, se optar por intermediação</text>
+
+  <!-- Rodapé -->
+  <rect x="28" y="534" width="904" height="38" rx="8" fill="#16324f"/>
+  <text x="480" y="558" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#f8fafc">Pesquise cada categoria nos portais oficiais das duas UFs antes de assumir prazos ou fechar o valor da negociação.</text>
+</svg>

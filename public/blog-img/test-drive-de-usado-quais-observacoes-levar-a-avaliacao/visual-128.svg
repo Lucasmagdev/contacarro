@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img">
+  <title>Ficha visual de observação antes, durante e após o test-drive de carro usado</title>
+  <desc>Ficha estruturada em três blocos temporais — antes de sair, durante o percurso e após estacionar — mais uma barra final mostrando como entregar as anotações objetivas ao profissional na avaliação mecânica.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="12"/>
+  <rect x="24" y="20" width="912" height="64" fill="#16324f" rx="10"/>
+  <text x="48" y="48" fill="#ffffff" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700">Ficha visual de observação do test-drive</text>
+  <text x="48" y="70" fill="#dbeafe" font-family="DejaVu Sans,sans-serif" font-size="13">Anote sinais percebidos com segurança para levar perguntas claras à avaliação profissional</text>
+
+  <!-- Card 1: Antes de sair -->
+  <rect x="24" y="102" width="292" height="296" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="24" y="102" width="292" height="42" fill="#dbeafe" rx="10"/>
+  <text x="42" y="128" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">ANTES DE SAIR (carro parado)</text>
+
+  <text x="42" y="168" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Partida a frio e painel</text>
+  <text x="42" y="186" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Luzes acendem no contato e apagam?</text>
+
+  <text x="42" y="218" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Posição e comandos básicos</text>
+  <text x="42" y="236" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Retrovisores, setas, faróis, limpadores</text>
+
+  <text x="42" y="268" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Marcha lenta e climatização</text>
+  <text x="42" y="286" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Vibração anormal, cheiro ou ruído</text>
+
+  <text x="42" y="318" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Combinado de rota segura</text>
+  <text x="42" y="336" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Trajeto urbano normal, sem manobras</text>
+  <text x="42" y="352" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">arriscadas e com documento em dia</text>
+
+  <!-- Card 2: Durante o percurso -->
+  <rect x="334" y="102" width="292" height="296" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="334" y="102" width="292" height="42" fill="#dcfce7" rx="10"/>
+  <text x="352" y="128" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">DURANTE O PERCURSO</text>
+
+  <text x="352" y="168" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Direção em reta e curvas</text>
+  <text x="352" y="186" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Volante centrado, folga ou puxada</text>
+
+  <text x="352" y="218" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Trocas de marcha / câmbio</text>
+  <text x="352" y="236" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Engates suaves, trancos ou atrasos</text>
+
+  <text x="352" y="268" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Frenagem progressiva</text>
+  <text x="352" y="286" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Pedal firme, sem trepidação ou chiado</text>
+
+  <text x="352" y="318" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Piso irregular e ruídos</text>
+  <text x="352" y="336" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Estalos, batidas secas ou alertas no</text>
+  <text x="352" y="352" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">painel em velocidade de via urbana</text>
+
+  <!-- Card 3: Após estacionar -->
+  <rect x="644" y="102" width="292" height="296" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="644" y="102" width="292" height="42" fill="#e0e7ff" rx="10"/>
+  <text x="662" y="128" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">APÓS ESTACIONAR</text>
+
+  <text x="662" y="168" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Temperatura e painel</text>
+  <text x="662" y="186" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Indicador estável, sem novos avisos</text>
+
+  <text x="662" y="218" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Cheiros e ruídos residuais</text>
+  <text x="662" y="236" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Cheiro de queimado, combustível ou</text>
+  <text x="662" y="252" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">gotejamento visível sob o veículo</text>
+
+  <text x="662" y="284" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Nova partida a quente</text>
+  <text x="662" y="302" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Motor religa sem demora incomum?</text>
+
+  <text x="662" y="334" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="700">[ ] Registro imediato</text>
+  <text x="662" y="352" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="11">Anotar o fato (quando e como ocorreu)</text>
+
+  <!-- Barra de encaminhamento -->
+  <rect x="24" y="416" width="912" height="100" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" rx="10"/>
+  <text x="44" y="444" fill="#16324f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="700">Próximo passo: encaminhamento à avaliação profissional</text>
+  <text x="44" y="468" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">Leve suas anotações descritivas (ex.: "ruído ao passar em lombada baixa", "pedal vibrou em frenagem suave")</text>
+  <text x="44" y="488" fill="#475569" font-family="DejaVu Sans,sans-serif" font-size="12">para a oficina ou vistoria contratada investigar com elevador e scanner. Test-drive não substitui diagnóstico técnico.</text>
+</svg>

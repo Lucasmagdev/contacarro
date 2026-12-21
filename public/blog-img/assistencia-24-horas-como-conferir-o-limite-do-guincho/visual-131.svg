@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t131 d131">
+  <title id="t131">Mapa de cláusulas da assistência 24 horas para pedido e percurso do guincho</title>
+  <desc id="d131">Diagrama em quatro blocos conectados mostrando as cláusulas que precisam ser conferidas na apólice antes de acionar o guincho: evento coberto, origem da contagem, limite de quilometragem ou eventos e destino permitido.</desc>
+  <rect width="960" height="540" fill="#f8fafc" rx="12"/>
+  <text x="40" y="44" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#16324f">Assistência 24 horas: mapa de cláusulas do guincho</text>
+  <text x="40" y="68" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">Cada seguradora define seus próprios parâmetros nas Condições Gerais e na apólice vigente.</text>
+
+  <!-- Box 1 -->
+  <rect x="40" y="106" width="205" height="230" rx="10" fill="#dbeafe" stroke="#16324f" stroke-width="1.5"/>
+  <text x="56" y="136" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">1. Evento coberto</text>
+  <text x="56" y="164" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Pane mecânica</text>
+  <text x="56" y="186" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Pane elétrica</text>
+  <text x="56" y="208" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Colisão / sinistro</text>
+  <text x="56" y="230" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Pneu ou pane seca</text>
+  <text x="56" y="264" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Confira se cada causa</text>
+  <text x="56" y="280" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">tem limite igual ou</text>
+  <text x="56" y="296" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">regra específica.</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="245" y1="221" x2="269" y2="221" stroke="#16324f" stroke-width="2"/>
+  <polygon points="265,215 265,227 275,221" fill="#16324f"/>
+
+  <!-- Box 2 -->
+  <rect x="275" y="106" width="205" height="230" rx="10" fill="#e0e7ff" stroke="#16324f" stroke-width="1.5"/>
+  <text x="291" y="136" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">2. Origem da contagem</text>
+  <text x="291" y="164" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Do local da pane ao</text>
+  <text x="301" y="182" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">destino escolhido?</text>
+  <text x="291" y="208" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Inclui saída da base</text>
+  <text x="301" y="226" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">do prestador?</text>
+  <text x="291" y="264" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Também verifique se</text>
+  <text x="291" y="280" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">há contagem de ida</text>
+  <text x="291" y="296" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">e volta do guincho.</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="480" y1="221" x2="504" y2="221" stroke="#16324f" stroke-width="2"/>
+  <polygon points="500,215 500,227 510,221" fill="#16324f"/>
+
+  <!-- Box 3 -->
+  <rect x="510" y="106" width="205" height="230" rx="10" fill="#fef3c7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="526" y="136" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">3. Limites da apólice</text>
+  <text x="526" y="164" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Raio em km ou</text>
+  <text x="536" y="182" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">km sem limite?</text>
+  <text x="526" y="208" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Quantidade máxima</text>
+  <text x="536" y="226" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">de usos na vigência</text>
+  <text x="526" y="264" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Observe se o limite é</text>
+  <text x="526" y="280" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">por acionamento ou</text>
+  <text x="526" y="296" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">acumulado no ano.</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="715" y1="221" x2="739" y2="221" stroke="#16324f" stroke-width="2"/>
+  <polygon points="735,215 735,227 745,221" fill="#16324f"/>
+
+  <!-- Box 4 -->
+  <rect x="745" y="106" width="175" height="230" rx="10" fill="#dcfce7" stroke="#16324f" stroke-width="1.5"/>
+  <text x="761" y="136" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#16324f">4. Destino e extras</text>
+  <text x="761" y="164" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Oficina livre ou</text>
+  <text x="771" y="182" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">mais próxima?</text>
+  <text x="761" y="208" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">• Pedágios e</text>
+  <text x="771" y="226" font-family="DejaVu Sans,sans-serif" font-size="12" fill="#16324f">reboque extra</text>
+  <text x="761" y="264" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">Cheque também</text>
+  <text x="761" y="280" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">regra de guarda</text>
+  <text x="761" y="296" font-family="DejaVu Sans,sans-serif" font-size="11.5" fill="#475569">noturna do carro.</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="40" y="370" width="880" height="130" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="62" y="400" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="bold" fill="#16324f">Onde confirmar antes de precisar do guincho</text>
+  <text x="62" y="428" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">1. Espelho da apólice: mostra o plano de assistência contratado (ex.: código ou nome do pacote).</text>
+  <text x="62" y="452" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#16324f">2. Condições Gerais / Manual da Assistência: detalha definições de km, exclusões e contagem.</text>
+  <text x="62" y="476" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#475569">3. Corretor ou central da seguradora: confirme por escrito qualquer ponto ambíguo antes de viajar.</text>
+</svg>
