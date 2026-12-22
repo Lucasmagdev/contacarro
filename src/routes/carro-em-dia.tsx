@@ -24,8 +24,8 @@ const content: OfferContent = {
   sub: "Cadastre uma vez e o ContaCarro mostra o que está para vencer e o que já passou do prazo, por data ou por quilometragem.",
   primaryLabel: "Quero meu carro em dia, grátis",
   chips: ["Grátis para sempre", "Leva 1 minuto para começar", "Direto no celular, sem baixar nada"],
-  heroVideo: "t05",
-  heroAlt: "Gravação do app: tela de lembretes por quilometragem ou data, com os atrasados em destaque.",
+  heroVideo: "t09-lembretes",
+  heroAlt: "Gravação do app: tela de lembretes por quilometragem ou data, com os atrasados e os próximos vencimentos (IPVA, seguro, revisão).",
   strip: [
     { icon: Wrench, title: "Óleo e revisão", text: "avisos por quilometragem" },
     { icon: FileText, title: "IPVA e licenciamento", text: "avisos por data" },
@@ -50,7 +50,7 @@ const content: OfferContent = {
       <div className="mt-10 grid items-center gap-8 md:grid-cols-2">
         <div className="relative mx-auto w-52 sm:w-64">
           <div className="pointer-events-none absolute inset-0 m-auto h-60 w-60 rounded-full bg-accent/40 blur-[90px]" aria-hidden="true" />
-          <PhoneVideo name="t05" alt="Gravação do app: tela de lembretes por quilometragem ou data, com os atrasados em destaque." className="relative" />
+          <PhoneVideo name="t01" alt="Gravação do app: painel de gastos e linha do tempo do carro." className="relative" />
         </div>
         <div>
           <ul className="grid gap-3">
