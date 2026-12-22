@@ -26,11 +26,11 @@ const content: OfferContent = {
   chips: ["Grátis para sempre", "Leva 1 minuto para começar", "Direto no celular, sem baixar nada"],
   heroVideo: "t09-lembretes",
   heroBg: {
-    desktop: "/hero/carro-em-dia-fundo.webp",
-    mobile: "/hero/carro-em-dia-fundo-mobile.webp",
-    width: 1200,
-    height: 675,
-    position: "40% 30%",
+    desktop: "/hero/carro-em-dia-fundo-full.webp",
+    mobile: "/hero/carro-em-dia-fundo-full-mobile.webp",
+    width: 1600,
+    height: 900,
+    position: "72% 40%",
   },
   heroAlt: "Gravação do app: tela de lembretes por quilometragem ou data, com os atrasados e os próximos vencimentos (IPVA, seguro, revisão).",
   strip: [

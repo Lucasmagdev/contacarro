@@ -144,7 +144,29 @@ export function OfferPage({ content }: { content: OfferContent }) {
   return (
     <div id="topo" className="landing-root min-h-screen overflow-x-clip bg-[#101a28] text-white">
       <div className="relative mx-auto max-w-6xl px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-28 sm:px-8 sm:pb-16">
-        <header className="flex items-center justify-between gap-4">
+        <main>
+          <div className={content.heroBg ? "relative pb-4 lg:pb-14" : "relative"}>
+            {content.heroBg && (
+              <div className="pointer-events-none absolute bottom-0 left-1/2 top-[-6rem] w-screen -translate-x-1/2 overflow-hidden" aria-hidden="true">
+                <img
+                  src={content.heroBg.mobile}
+                  srcSet={`${content.heroBg.mobile} 960w, ${content.heroBg.desktop} 1600w`}
+                  sizes="100vw"
+                  width={content.heroBg.width}
+                  height={content.heroBg.height}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  className="absolute inset-x-0 top-0 h-[700px] w-full object-cover lg:inset-y-0 lg:left-[24.6%] lg:h-full lg:w-[105%] lg:max-w-none"
+                  style={{ objectPosition: content.heroBg.position ?? "72% 40%" }}
+                />
+                {/* Desktop: escurece à esquerda (texto) e mantém o rosto à direita; mobile: foto no topo que funde no fundo da página. */}
+                <div className="absolute inset-0 lg:hidden" style={{ background: "linear-gradient(to bottom, rgba(11,18,32,.55) 0, rgba(16,26,40,.3) 300px, #101a28 590px)" }} />
+                <div className="absolute inset-0 hidden bg-gradient-to-r from-[#101a28] from-[32%] via-[#101a28]/80 via-[50%] to-[#101a28]/5 lg:block" />
+                <div className="absolute inset-x-0 bottom-0 hidden h-40 bg-gradient-to-t from-[#101a28] to-transparent lg:block" />
+              </div>
+            )}
+            <header className="relative z-10 flex items-center justify-between gap-4">
           <Link to="/" aria-label="ContaCarro">
             <BrandLogo onDark className="h-10 w-auto" />
           </Link>
@@ -158,8 +180,7 @@ export function OfferPage({ content }: { content: OfferContent }) {
           </div>
         </header>
 
-        <main>
-          <section className="grid items-center gap-8 pt-8 sm:pt-14 lg:grid-cols-[1.1fr_.9fr]">
+          <section className={`relative z-10 grid items-center gap-8 pt-8 sm:pt-14 lg:grid-cols-[1.1fr_.9fr] ${content.heroBg ? "pt-[19rem] sm:pt-[19rem] lg:pt-14" : ""}`}>
             <div className="text-center lg:text-left">
               <p className="text-sm font-bold text-[#8eb0ff]">{content.eyebrow}</p>
               <h1 className="mt-3 text-[2.4rem] leading-[1.04] font-extrabold tracking-[-0.035em] text-balance sm:text-6xl">{content.title}</h1>
@@ -177,46 +198,14 @@ export function OfferPage({ content }: { content: OfferContent }) {
                 ))}
               </ul>
             </div>
-            <div
-              className={
-                content.heroBg
-                  ? "relative min-h-[320px] overflow-hidden rounded-[2rem] shadow-2xl shadow-black/40 sm:min-h-[380px] lg:min-h-[460px]"
-                  : "relative"
-              }
-            >
-              {content.heroBg && (
-                <>
-                  <img
-                    src={content.heroBg.mobile}
-                    srcSet={`${content.heroBg.mobile} 640w, ${content.heroBg.desktop} 1200w`}
-                    sizes="(min-width: 1024px) 460px, 100vw"
-                    width={content.heroBg.width}
-                    height={content.heroBg.height}
-                    alt=""
-                    aria-hidden="true"
-                    loading="lazy"
-                    decoding="async"
-                    className="absolute inset-0 h-full w-full object-cover"
-                    style={{ objectPosition: content.heroBg.position ?? "70% 35%" }}
-                  />
-                  <div
-                    className="absolute inset-0 bg-gradient-to-t from-[#0b1220] via-[#0b1220]/30 to-[#0b1220]/5"
-                    aria-hidden="true"
-                  />
-                </>
-              )}
+            <div className="relative">
               <div className="pointer-events-none absolute inset-0 m-auto h-72 w-72 rounded-full bg-accent/40 blur-[100px]" aria-hidden="true" />
-              <div
-                className={
-                  content.heroBg
-                    ? "relative mx-auto w-56 drop-shadow-[0_18px_40px_rgba(0,0,0,0.55)] sm:w-64"
-                    : "relative mx-auto w-56 sm:w-64"
-                }
-              >
+              <div className={content.heroBg ? "relative mx-auto w-56 drop-shadow-[0_18px_40px_rgba(0,0,0,0.55)] sm:w-64" : "relative mx-auto w-56 sm:w-64"}>
                 <PhoneVideo name={content.heroVideo} {...(content.heroStill ? { still: content.heroStill } : {})} alt={content.heroAlt} />
               </div>
             </div>
           </section>
+          </div>
 
           <ul className="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-4" aria-label="Principais recursos">
             {content.strip.map((s) => (
