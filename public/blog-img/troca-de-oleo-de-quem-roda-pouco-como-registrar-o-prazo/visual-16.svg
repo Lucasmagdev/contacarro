@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t16 d16">
+  <title id="t16">Quem roda pouco: o prazo por tempo vence primeiro</title>
+  <desc id="d16">Linha do tempo hipotética: troca em janeiro com 20.000 km; em julho 21.500 km; em janeiro seguinte 23.000 km, com 3.000 km rodados e o prazo de 12 meses vencido; o limite por km ficaria em 30.000 km.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="480" y="50" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Quem roda pouco: o prazo por tempo vence primeiro</text>
+  <text x="480" y="74" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#dbeafe">Exemplo hipotético com prazo de 10.000 km ou 12 meses</text>
+  <line x1="70" y1="300" x2="890" y2="300" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="70.0" cy="300" r="11" fill="#10b981"/>
+  <line x1="70.0" y1="289" x2="70.0" y2="246" stroke="#94a3b8" stroke-width="2"/>
+  <text x="70.0" y="214" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Troca</text>
+  <text x="70.0" y="230" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Jan, 20.000 km</text>
+  <circle cx="343.3" cy="300" r="11" fill="#f59e0b"/>
+  <line x1="343.3" y1="311" x2="343.3" y2="344" stroke="#94a3b8" stroke-width="2"/>
+  <text x="343.3" y="356" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Mês 6</text>
+  <text x="343.3" y="372" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Jul, 21.500 km: 1.500 km</text>
+  <text x="343.3" y="388" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">rodados</text>
+  <circle cx="616.7" cy="300" r="11" fill="#8b5cf6"/>
+  <line x1="616.7" y1="289" x2="616.7" y2="246" stroke="#94a3b8" stroke-width="2"/>
+  <text x="616.7" y="182" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Mês 12</text>
+  <text x="616.7" y="198" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Jan, 23.000 km: 3.000 km</text>
+  <text x="616.7" y="214" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">rodados; o prazo de tempo</text>
+  <text x="616.7" y="230" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">venceu</text>
+  <circle cx="890.0" cy="300" r="11" fill="#3b82f6"/>
+  <line x1="890.0" y1="311" x2="890.0" y2="344" stroke="#94a3b8" stroke-width="2"/>
+  <text x="890.0" y="356" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Limite por km</text>
+  <text x="890.0" y="372" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Seria 30.000 km; não foi</text>
+  <text x="890.0" y="388" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">atingido</text>
+  <text x="480" y="522" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#64748b">Prazo do exemplo é hipotético; use o prazo do manual do seu carro.</text>
+</svg>

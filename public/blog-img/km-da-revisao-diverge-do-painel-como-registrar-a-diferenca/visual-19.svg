@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t19 d19">
+  <title id="t19">Duas leituras para a mesma revisão</title>
+  <desc id="d19">Tabela hipotética: painel com 48.230 km, nota da oficina com 48.190 km, diferença de 40 km, com data e observação de cada uma.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="480" y="50" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Duas leituras para a mesma revisão</text>
+  <text x="480" y="74" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#dbeafe">Exemplo hipotético</text>
+  <rect x="44" y="112" width="872" height="56" fill="#e2e8f0"/>
+  <text x="52.0" y="145.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Fonte</text>
+  <text x="270.0" y="145.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Data</text>
+  <text x="488.0" y="145.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Leitura</text>
+  <text x="706.0" y="145.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Observação</text>
+  <rect x="44" y="168" width="872" height="56" fill="#ffffff"/>
+  <text x="52.0" y="201.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Painel do carro</text>
+  <text x="270.0" y="201.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">12/03</text>
+  <text x="488.0" y="201.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">48.230 km</text>
+  <text x="706.0" y="193.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">Foto do painel tirada na</text>
+  <text x="706.0" y="209.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">entrada</text>
+  <rect x="44" y="224" width="872" height="56" fill="#f1f5f9"/>
+  <text x="52.0" y="257.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Nota da oficina</text>
+  <text x="270.0" y="257.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">12/03</text>
+  <text x="488.0" y="257.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">48.190 km</text>
+  <text x="706.0" y="257.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">Registro de recepção</text>
+  <rect x="44" y="280" width="872" height="56" fill="#ffffff"/>
+  <text x="52.0" y="313.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Diferença</text>
+  <text x="270.0" y="313.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f"></text>
+  <text x="488.0" y="313.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">40 km</text>
+  <text x="706.0" y="313.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">Painel maior que a nota</text>
+  <text x="40" y="494" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Registre as duas e a fonte de cada uma; não altere nenhuma.</text>
+  <text x="480" y="522" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#64748b">Valores hipotéticos, só para ilustrar o método.</text>
+</svg>

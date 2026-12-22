@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t18 d18">
+  <title id="t18">Antes de concluir que o km caiu</title>
+  <desc id="d18">Fluxograma: 1, confira as leituras de início e fim; 2, confira o número de dias; 3, confira troca de painel ou erro de digitação; 4, compare km por dia.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="480" y="50" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Antes de concluir que o km caiu</text>
+  <text x="480" y="74" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#dbeafe">Verificação em quatro passos</text>
+  <rect x="44.0" y="190" width="198.5" height="170" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="3"/>
+  <circle cx="70.0" cy="218" r="14" fill="#10b981"/>
+  <text x="70.0" y="223" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">1</text>
+  <text x="92.0" y="220" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">1. Leituras</text>
+  <text x="56.0" y="288" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Há leitura do início e do</text>
+  <text x="56.0" y="304" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">fim do mês?</text>
+  <polygon points="246.5,265 264.5,275 246.5,285" fill="#94a3b8"/>
+  <rect x="268.5" y="190" width="198.5" height="170" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="3"/>
+  <circle cx="294.5" cy="218" r="14" fill="#f59e0b"/>
+  <text x="294.5" y="223" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">2</text>
+  <text x="316.5" y="220" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">2. Dias</text>
+  <text x="280.5" y="288" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Os dois meses têm o mesmo</text>
+  <text x="280.5" y="304" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">número de dias?</text>
+  <polygon points="471.0,265 489.0,275 471.0,285" fill="#94a3b8"/>
+  <rect x="493.0" y="190" width="198.5" height="170" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-width="3"/>
+  <circle cx="519.0" cy="218" r="14" fill="#8b5cf6"/>
+  <text x="519.0" y="223" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">3</text>
+  <text x="541.0" y="220" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">3. Odômetro</text>
+  <text x="505.0" y="288" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Houve troca de painel ou</text>
+  <text x="505.0" y="304" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">erro de digitação?</text>
+  <polygon points="695.5,265 713.5,275 695.5,285" fill="#94a3b8"/>
+  <rect x="717.5" y="190" width="198.5" height="170" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="3"/>
+  <circle cx="743.5" cy="218" r="14" fill="#3b82f6"/>
+  <text x="743.5" y="223" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="bold" fill="#ffffff">4</text>
+  <text x="765.5" y="220" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">4. Média por dia</text>
+  <text x="729.5" y="288" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Compare km por dia, não só</text>
+  <text x="729.5" y="304" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">o total</text>
+  <text x="480" y="522" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#64748b">Só depois dos quatro passos vale comparar os meses.</text>
+</svg>
