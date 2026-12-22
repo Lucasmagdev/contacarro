@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t27 d27">
+  <title id="t27">Fechamento mensal da carona</title>
+  <desc id="d27">Tabela hipotética: motorista e carona A pagam R$ 176,00 cada; carona B, que foi em 16 dos 20 dias, paga R$ 128,00; total R$ 480,00.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="480" y="50" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Fechamento mensal da carona</text>
+  <text x="480" y="74" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#dbeafe">Exemplo hipotético: 20 dias úteis, R$ 24,00 de combustível por dia</text>
+  <rect x="44" y="112" width="872" height="56" fill="#e2e8f0"/>
+  <text x="52.0" y="145.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Pessoa</text>
+  <text x="270.0" y="145.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Dias a bordo</text>
+  <text x="488.0" y="145.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Como foi dividido</text>
+  <text x="706.0" y="145.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Total do mês</text>
+  <rect x="44" y="168" width="872" height="56" fill="#ffffff"/>
+  <text x="52.0" y="201.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Motorista</text>
+  <text x="270.0" y="201.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">20</text>
+  <text x="488.0" y="193.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">16 dias a R$ 8,00 + 4 dias a</text>
+  <text x="488.0" y="209.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">R$ 12,00</text>
+  <text x="706.0" y="201.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">R$ 176,00</text>
+  <rect x="44" y="224" width="872" height="56" fill="#f1f5f9"/>
+  <text x="52.0" y="257.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Carona A</text>
+  <text x="270.0" y="257.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">20</text>
+  <text x="488.0" y="249.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">16 dias a R$ 8,00 + 4 dias a</text>
+  <text x="488.0" y="265.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">R$ 12,00</text>
+  <text x="706.0" y="257.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">R$ 176,00</text>
+  <rect x="44" y="280" width="872" height="56" fill="#ffffff"/>
+  <text x="52.0" y="313.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Carona B</text>
+  <text x="270.0" y="313.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">16</text>
+  <text x="488.0" y="313.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">16 dias a R$ 8,00</text>
+  <text x="706.0" y="313.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">R$ 128,00</text>
+  <rect x="44" y="336" width="872" height="56" fill="#f1f5f9"/>
+  <text x="52.0" y="369.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Total</text>
+  <text x="270.0" y="369.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f"></text>
+  <text x="488.0" y="369.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f"></text>
+  <text x="706.0" y="369.0" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#16324f">R$ 480,00</text>
+  <text x="40" y="494" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Dia com 3 pessoas: 24 ÷ 3 = 8. Dia com 2 pessoas: 24 ÷ 2 = 12.</text>
+  <text x="480" y="522" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#64748b">Valores hipotéticos, só para ilustrar o método.</text>
+</svg>

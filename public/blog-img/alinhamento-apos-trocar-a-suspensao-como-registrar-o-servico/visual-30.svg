@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t30 d30">
+  <title id="t30">Serviço de suspensão com alinhamento</title>
+  <desc id="d30">Linha do tempo hipotética: orçamento, troca da suspensão, alinhamento com laudo antes e depois, nota com itens separados e registro no histórico.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="480" y="50" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Serviço de suspensão com alinhamento</text>
+  <text x="480" y="74" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#dbeafe">Exemplo hipotético de etapas e registros</text>
+  <line x1="70" y1="300" x2="890" y2="300" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="70.0" cy="300" r="11" fill="#10b981"/>
+  <line x1="70.0" y1="289" x2="70.0" y2="246" stroke="#94a3b8" stroke-width="2"/>
+  <text x="70.0" y="198" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Orçamento</text>
+  <text x="70.0" y="214" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Itens, peças e mão de</text>
+  <text x="70.0" y="230" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">obra por escrito</text>
+  <circle cx="275.0" cy="300" r="11" fill="#f59e0b"/>
+  <line x1="275.0" y1="311" x2="275.0" y2="344" stroke="#94a3b8" stroke-width="2"/>
+  <text x="275.0" y="356" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Troca da suspensão</text>
+  <text x="275.0" y="372" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Data e odômetro de</text>
+  <text x="275.0" y="388" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">entrada</text>
+  <circle cx="480.0" cy="300" r="11" fill="#8b5cf6"/>
+  <line x1="480.0" y1="289" x2="480.0" y2="246" stroke="#94a3b8" stroke-width="2"/>
+  <text x="480.0" y="198" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Alinhamento</text>
+  <text x="480.0" y="214" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Feito após a troca;</text>
+  <text x="480.0" y="230" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">laudo antes e depois</text>
+  <circle cx="685.0" cy="300" r="11" fill="#3b82f6"/>
+  <line x1="685.0" y1="311" x2="685.0" y2="344" stroke="#94a3b8" stroke-width="2"/>
+  <text x="685.0" y="356" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Nota</text>
+  <text x="685.0" y="372" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Itens separados e</text>
+  <text x="685.0" y="388" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">total conferido</text>
+  <circle cx="890.0" cy="300" r="11" fill="#ef4444"/>
+  <line x1="890.0" y1="289" x2="890.0" y2="246" stroke="#94a3b8" stroke-width="2"/>
+  <text x="890.0" y="182" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">Registro</text>
+  <text x="890.0" y="198" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Linha única no</text>
+  <text x="890.0" y="214" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">histórico, com o laudo</text>
+  <text x="890.0" y="230" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">anexo</text>
+  <text x="480" y="522" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#64748b">Etapas de exemplo; o que a oficina faz depende do serviço.</text>
+</svg>
