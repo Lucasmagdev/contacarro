@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Custo por km, mês a mês</title>
+  <desc id="d3">Linha de exemplo hipotético com o custo por km em R$: janeiro 0,72; fevereiro 0,70; março 0,74; abril 0,71; maio 1,12; junho 0,73; julho 0,75; agosto 0,76. O pico de maio coincide com uma revisão paga no mês.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="480" y="50" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Custo por km, mês a mês</text>
+  <text x="480" y="74" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="normal" fill="#dbeafe">Série hipotética de 8 meses</text>
+  <line x1="90" y1="430" x2="900" y2="430" stroke="#94a3b8" stroke-width="2"/>
+  <polyline fill="none" stroke="#3b82f6" stroke-width="4" points="90.0,384.4 205.7,395.4 321.4,373.4 437.1,389.9 552.9,164.6 668.6,378.9 784.3,367.9 900.0,362.4"/>
+  <circle cx="90.0" cy="384.4" r="6" fill="#16324f"/>
+  <text x="90.0" y="370.4" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">0,72</text>
+  <text x="90.0" y="458" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Jan</text>
+  <circle cx="205.7" cy="395.4" r="6" fill="#16324f"/>
+  <text x="205.7" y="381.4" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">0,70</text>
+  <text x="205.7" y="458" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Fev</text>
+  <circle cx="321.4" cy="373.4" r="6" fill="#16324f"/>
+  <text x="321.4" y="359.4" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">0,74</text>
+  <text x="321.4" y="458" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Mar</text>
+  <circle cx="437.1" cy="389.9" r="6" fill="#16324f"/>
+  <text x="437.1" y="375.9" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">0,71</text>
+  <text x="437.1" y="458" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Abr</text>
+  <circle cx="552.9" cy="164.6" r="6" fill="#16324f"/>
+  <text x="552.9" y="150.6" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">1,12</text>
+  <text x="552.9" y="458" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Mai</text>
+  <circle cx="668.6" cy="378.9" r="6" fill="#16324f"/>
+  <text x="668.6" y="364.9" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">0,73</text>
+  <text x="668.6" y="458" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Jun</text>
+  <circle cx="784.3" cy="367.9" r="6" fill="#16324f"/>
+  <text x="784.3" y="353.9" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">0,75</text>
+  <text x="784.3" y="458" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Jul</text>
+  <circle cx="900.0" cy="362.4" r="6" fill="#16324f"/>
+  <text x="900.0" y="348.4" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">0,76</text>
+  <text x="900.0" y="458" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">Ago</text>
+  <text x="40" y="494" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Maio: pico de R$ 1,12 por km, com revisão paga no mês (hipotético).</text>
+  <text x="480" y="522" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#64748b">Valores hipotéticos, só para ilustrar o método.</text>
+</svg>
