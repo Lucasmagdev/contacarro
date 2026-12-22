@@ -8,7 +8,11 @@ const result = await generateSW({
   globIgnores: ["sw.js", "workbox-*.js", "blog/**", "blog-capas/**"],
   swDest: `${output}/sw.js`,
   navigateFallback: "/app-shell.html",
-  navigateFallbackDenylist: [/^\/_serverFn\//, /^\/api\//, /^\/blog(?:\/|$)/, /^\/comecar(?:\/|$)/, /^\/planos(?:\/|$)/, /^\/controle-gastos(?:\/|$)/, /^\/4-reais(?:\/|$)/, /^\/carro-em-dia(?:\/|$)/, /^\/privacidade(?:\/|$)/, /^\/termos(?:\/|$)/,/^\/(?:sitemap\.xml|robots\.txt)(?:\?|$)/],
+  // Workbox testa estes regex contra pathname + search (ex.: "/carro-em-dia?utm_source=x").
+  // Sem o "\?" como alternativa, uma URL com query string (como um link de anuncio com
+  // utm_source) nao batia no denylist e a service worker servia o app-shell.html (SPA) em
+  // vez do HTML renderizado no servidor, quebrando a pagina pro visitante com SW antigo.
+  navigateFallbackDenylist: [/^\/_serverFn\//, /^\/api\//, /^\/blog(?:\/|\?|$)/, /^\/comecar(?:\/|\?|$)/, /^\/planos(?:\/|\?|$)/, /^\/controle-gastos(?:\/|\?|$)/, /^\/4-reais(?:\/|\?|$)/, /^\/carro-em-dia(?:\/|\?|$)/, /^\/privacidade(?:\/|\?|$)/, /^\/termos(?:\/|\?|$)/,/^\/(?:sitemap\.xml|robots\.txt)(?:\?|$)/],
   cleanupOutdatedCaches: true,
   clientsClaim: true,
   skipWaiting: true,
