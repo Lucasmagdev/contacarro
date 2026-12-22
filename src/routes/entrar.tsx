@@ -6,6 +6,7 @@ import { authActions, recallEmail, useAuth } from "@/data/auth";
 import { BenefitText } from "@/components/BenefitText";
 import { PAID_BENEFITS, personalOffer } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
+import { checkSignup } from "@/lib/signup-guard";
 
 type Search = { modo?: "cadastro" | "recuperar"; recuperar?: boolean; confirmado?: boolean; email?: string };
 
@@ -40,6 +41,7 @@ function AuthPage() {
   const [email, setEmail] = useState(search.email ?? "");
   const [confirmed, setConfirmed] = useState(Boolean(search.confirmado));
   const [password, setPassword] = useState("");
+  const [trap, setTrap] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [notice, setNotice] = useState("");
@@ -58,7 +60,15 @@ function AuthPage() {
     try {
       if (mode === "login") await authActions.signIn(email.trim(), password);
       if (mode === "register") {
-        const result = await authActions.signUp(name.trim(), email.trim(), password);
+        const check = checkSignup(email, trap);
+        if (!check.ok) {
+          // Robô (campo escondido preenchido): finge sucesso e não chama o Supabase.
+          if (check.reason === "bot") setNotice("Conta criada. Abra o e-mail enviado para confirmar seu acesso.");
+          else setError(check.message);
+          return;
+        }
+        const result = await authActions.signUp(name.trim(), check.email, password);
+        // Com "Confirm email" desligado, o cadastro já volta com sessão e a página leva direto ao app.
         if (result.needsEmailConfirmation) setNotice("Conta criada. Abra o e-mail enviado para confirmar seu acesso.");
       }
       if (mode === "forgot") {
@@ -144,6 +154,13 @@ function AuthPage() {
                 <label className="text-sm font-semibold">Seu nome
                   <input required value={name} onChange={(event) => setName(event.target.value)} className={input} autoComplete="name" autoFocus />
                 </label>
+              )}
+              {mode === "register" && (
+                <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+                  <label>Empresa
+                    <input tabIndex={-1} autoComplete="off" name="empresa" value={trap} onChange={(event) => setTrap(event.target.value)} />
+                  </label>
+                </div>
               )}
               {mode !== "new-password" && (
                 <label className="text-sm font-semibold">E-mail

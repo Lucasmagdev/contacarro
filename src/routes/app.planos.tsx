@@ -3,6 +3,7 @@ import { Check, ExternalLink, RefreshCw } from "@/lib/icons";
 import { useEffect, useState } from "react";
 import { PageHeader } from "@/components/AppShell";
 import { useAuth } from "@/data/auth";
+import { useEmailVerification } from "@/data/emailVerification";
 import { BenefitText } from "@/components/BenefitText";
 import { PAID_BENEFITS, PLAN_TIERS, planName, yearlySavingPercent, type Billing } from "@/data/plans";
 import { actions, usePlanStatus } from "@/data/store";
@@ -19,6 +20,9 @@ const panel = "rounded-3xl bg-surface p-5 shadow-card ring-1 ring-line sm:p-6";
 function PlansPage() {
   const auth = useAuth();
   const current = usePlanStatus();
+  // Assinar exige e-mail confirmado (o Mercado Pago libera o plano pelo e-mail da conta).
+  const verification = useEmailVerification(auth.user?.id);
+  const canSubscribe = verification.status === "verified";
   const [billing, setBilling] = useState<Billing>("monthly");
   const [refreshing, setRefreshing] = useState(false);
 
@@ -112,6 +116,15 @@ function PlansPage() {
                   <span className="inline-flex items-center gap-1 rounded-xl bg-accent/10 px-3 py-2 text-sm font-bold text-accent-ink">
                     <Check className="h-4 w-4" /> Atual
                   </span>
+                ) : !canSubscribe ? (
+                  <button
+                    type="button"
+                    data-gate="email"
+                    onClick={() => { window.scrollTo({ top: 0, behavior: "smooth" }); showToast(verification.status === "checking" ? "Conferindo seu e-mail, um instante." : "Confirme seu e-mail para assinar. Use o aviso no topo da tela."); }}
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-accent/60 px-4 py-2.5 text-sm font-bold text-white"
+                  >
+                    Assinar
+                  </button>
                 ) : (
                   <a
                     href={offer.checkoutUrl}

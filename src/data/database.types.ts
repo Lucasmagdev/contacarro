@@ -421,6 +421,7 @@ export type Database = {
         Returns: string
       }
       create_tenant: { Args: { p_name?: string }; Returns: string }
+      mark_email_verified: { Args: Record<string, never>; Returns: boolean }
       create_vehicle: { Args: VehicleRpcArgs; Returns: Database["public"]["Tables"]["vehicles"]["Row"][] }
       update_vehicle: {
         Args: Omit<VehicleRpcArgs, "p_manual_odometer_km"> & { p_vehicle_id: string; p_manual_odometer_km: number | null }

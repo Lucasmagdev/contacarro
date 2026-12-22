@@ -1,5 +1,6 @@
 import type { Session, User } from "@supabase/supabase-js";
 import { useSyncExternalStore } from "react";
+import { readOrigin } from "@/lib/attribution";
 import { trackRegistrationOnce } from "@/lib/track";
 import { supabase } from "./supabase";
 
@@ -45,7 +46,10 @@ export function initializeAuth() {
       trackRegistrationOnce(session.user.id);
     }
     // Google: a conta nasce no 1º login. trackRegistrationOnce usa a mesma chave do cadastro por e-mail, então nunca duplica.
-    if (session && event === "SIGNED_IN" && isFreshGoogleUser(session.user)) trackRegistrationOnce(session.user.id);
+    if (session && event === "SIGNED_IN" && isFreshGoogleUser(session.user)) {
+      trackRegistrationOnce(session.user.id);
+      saveGoogleOrigin(session.user);
+    }
     publish(fromSession(session, event === "PASSWORD_RECOVERY"));
   });
 }
@@ -66,6 +70,18 @@ function isFreshGoogleUser(user: { app_metadata?: { provider?: string }; created
   if (user.app_metadata?.provider !== "google" || !user.created_at || !user.last_sign_in_at) return false;
   // 1º login = conta criada há poucos minutos; logins antigos não contam como cadastro.
   return Date.parse(user.last_sign_in_at) - Date.parse(user.created_at) < 5 * 60_000;
+}
+
+/** Google não aceita metadados no login: grava a origem (first-touch) uma vez, logo após o 1º acesso. */
+function saveGoogleOrigin(user: User) {
+  const origem = readOrigin();
+  if (!origem || user.user_metadata?.["origem"]) return;
+  // Fora do callback do onAuthStateChange, para não travar a sessão do supabase-js.
+  setTimeout(() => {
+    void supabase.auth.updateUser({ data: { origem } }).catch(() => {
+      /* origem é só informativa: nunca atrapalha o login */
+    });
+  }, 0);
 }
 
 const PENDING_KEY = "contacarro:cadastro-pendente";
@@ -119,10 +135,11 @@ export const authActions = {
 
   async signUp(name: string, email: string, password: string) {
     const emailRedirectTo = typeof window === "undefined" ? undefined : `${window.location.origin}/entrar?confirmado=true`;
+    const origem = readOrigin();
     const { data, error } = await supabase.auth.signUp({
       email,
       password,
-      options: { data: { name }, emailRedirectTo },
+      options: { data: { name, ...(origem ? { origem } : {}) }, emailRedirectTo },
     });
     if (error) throw error;
     rememberEmail(email);

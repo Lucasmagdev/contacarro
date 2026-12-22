@@ -8,6 +8,7 @@ import {
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
+import { captureOrigin } from "@/lib/attribution";
 
 const RAW_META_PIXEL_ID = String(import.meta.env["VITE_META_PIXEL_ID"] ?? "").trim();
 // Sem ID válido (só dígitos), o Meta Pixel não é carregado.
@@ -50,7 +51,7 @@ export const Route = createRootRoute({
     ],
   }),
   shellComponent: RootShell,
-  component: () => <Outlet />,
+  component: RootComponent,
   notFoundComponent: NotFound,
   errorComponent: ({ reset }: ErrorComponentProps) => (
     <main className="grid min-h-screen place-items-center bg-bg p-6 text-center text-ink">
@@ -64,6 +65,11 @@ export const Route = createRootRoute({
     </main>
   ),
 });
+
+function RootComponent() {
+  useEffect(() => captureOrigin(), []);
+  return <Outlet />;
+}
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
