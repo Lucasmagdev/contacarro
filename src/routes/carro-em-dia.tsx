@@ -25,6 +25,13 @@ const content: OfferContent = {
   primaryLabel: "Quero meu carro em dia, grátis",
   chips: ["Grátis para sempre", "Leva 1 minuto para começar", "Direto no celular, sem baixar nada"],
   heroVideo: "t09-lembretes",
+  heroBg: {
+    desktop: "/hero/carro-em-dia-fundo.webp",
+    mobile: "/hero/carro-em-dia-fundo-mobile.webp",
+    width: 1200,
+    height: 675,
+    position: "40% 30%",
+  },
   heroAlt: "Gravação do app: tela de lembretes por quilometragem ou data, com os atrasados e os próximos vencimentos (IPVA, seguro, revisão).",
   strip: [
     { icon: Wrench, title: "Óleo e revisão", text: "avisos por quilometragem" },

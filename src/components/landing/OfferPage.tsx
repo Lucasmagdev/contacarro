@@ -39,6 +39,8 @@ export type OfferContent = {
   heroVideo: string;
   /** Imagem vertical no lugar do vídeo no celular do topo (opcional). */
   heroStill?: string;
+  /** Foto de fundo atrás do mockup no hero (opcional; só a página que define usa). */
+  heroBg?: { desktop: string; mobile: string; width: number; height: number; position?: string };
   heroAlt: string;
   /** Linha logo abaixo dos botões do topo (ex.: o aviso do plano anual). */
   heroNote?: ReactNode;
@@ -175,9 +177,42 @@ export function OfferPage({ content }: { content: OfferContent }) {
                 ))}
               </ul>
             </div>
-            <div className="relative">
+            <div
+              className={
+                content.heroBg
+                  ? "relative min-h-[320px] overflow-hidden rounded-[2rem] shadow-2xl shadow-black/40 sm:min-h-[380px] lg:min-h-[460px]"
+                  : "relative"
+              }
+            >
+              {content.heroBg && (
+                <>
+                  <img
+                    src={content.heroBg.mobile}
+                    srcSet={`${content.heroBg.mobile} 640w, ${content.heroBg.desktop} 1200w`}
+                    sizes="(min-width: 1024px) 460px, 100vw"
+                    width={content.heroBg.width}
+                    height={content.heroBg.height}
+                    alt=""
+                    aria-hidden="true"
+                    loading="lazy"
+                    decoding="async"
+                    className="absolute inset-0 h-full w-full object-cover"
+                    style={{ objectPosition: content.heroBg.position ?? "70% 35%" }}
+                  />
+                  <div
+                    className="absolute inset-0 bg-gradient-to-t from-[#0b1220] via-[#0b1220]/30 to-[#0b1220]/5"
+                    aria-hidden="true"
+                  />
+                </>
+              )}
               <div className="pointer-events-none absolute inset-0 m-auto h-72 w-72 rounded-full bg-accent/40 blur-[100px]" aria-hidden="true" />
-              <div className="relative mx-auto w-56 sm:w-64">
+              <div
+                className={
+                  content.heroBg
+                    ? "relative mx-auto w-56 drop-shadow-[0_18px_40px_rgba(0,0,0,0.55)] sm:w-64"
+                    : "relative mx-auto w-56 sm:w-64"
+                }
+              >
                 <PhoneVideo name={content.heroVideo} {...(content.heroStill ? { still: content.heroStill } : {})} alt={content.heroAlt} />
               </div>
             </div>
