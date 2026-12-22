@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Custo por km com a parcela: 1.000 km x 500 km</title>
+  <desc id="d2">Duas barras empilhadas em reais por quilômetro. Com 1.000 km, parcela R$ 1,10, combustível R$ 0,60 e manutenção R$ 0,15 somam R$ 1,85. Com 500 km, a parcela sobe para R$ 2,20 por km e o total vai a R$ 2,95, enquanto combustível e manutenção seguem em R$ 0,75 por km. Valores hipotéticos.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="480" y="50" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Custo por km com a parcela: 1.000 km x 500 km</text>
+  <text x="480" y="74" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Mesma parcela, mesmo uso por km, metade da distância</text>
+  <line x1="90" y1="430" x2="900" y2="430" stroke="#94a3b8"/>
+  <rect x="222.5" y="325.6" width="110.0" height="104.4" fill="#2563eb"/>
+  <text x="277.5" y="381.79661016949154" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#ffffff">1,10</text>
+  <rect x="222.5" y="268.6" width="110.0" height="56.9" fill="#f59e0b"/>
+  <text x="277.5" y="301.11864406779665" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#ffffff">0,60</text>
+  <rect x="222.5" y="254.4" width="110.0" height="14.2" fill="#10b981"/>
+  <text x="277.5" y="246.406779661017" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">R$ 1,85</text>
+  <text x="277.5" y="450" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#334155">1.000 km no mês</text>
+  <rect x="597.5" y="221.2" width="110.0" height="208.8" fill="#2563eb"/>
+  <text x="652.5" y="329.5932203389831" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#ffffff">2,20</text>
+  <rect x="597.5" y="164.2" width="110.0" height="56.9" fill="#f59e0b"/>
+  <text x="652.5" y="196.71186440677968" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="bold" fill="#ffffff">0,60</text>
+  <rect x="597.5" y="150.0" width="110.0" height="14.2" fill="#10b981"/>
+  <text x="652.5" y="142.00000000000003" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" font-weight="bold" fill="#16324f">R$ 2,95</text>
+  <text x="652.5" y="450" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#334155">500 km no mês</text>
+  <rect x="60" y="468" width="14" height="14" fill="#2563eb"/>
+  <text x="80" y="480" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Parcela</text>
+  <rect x="149" y="468" width="14" height="14" fill="#f59e0b"/>
+  <text x="169" y="480" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Combustível</text>
+  <rect x="266" y="468" width="14" height="14" fill="#10b981"/>
+  <text x="286" y="480" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Manutenção</text>
+  <text x="480" y="522" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#64748b">Valores hipotéticos, só para ilustrar o método.</text>
+</svg>

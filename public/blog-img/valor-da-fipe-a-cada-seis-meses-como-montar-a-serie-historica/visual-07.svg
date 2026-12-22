@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="t7 d7">
+  <title id="t7">Série hipotética: FIPE do mesmo modelo, a cada 6 meses</title>
+  <desc id="d7">Gráfico de linha com cinco pontos de uma série hipotética de valor de tabela: R$ 70.000, R$ 67.500, R$ 65.200, R$ 63.800 e R$ 61.900. A queda total no período é de R$ 8.100. Os números são exemplos.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="24" y="20" width="912" height="68" rx="12" fill="#16324f"/>
+  <text x="480" y="50" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="bold" fill="#ffffff">Série hipotética: FIPE do mesmo modelo, a cada 6 meses</text>
+  <text x="480" y="74" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#dbeafe">Mesma versão e mesmo ano-modelo, valores de exemplo</text>
+  <line x1="100" y1="430" x2="880" y2="430" stroke="#e2e8f0"/>
+  <text x="92" y="434.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="normal" fill="#64748b">55.000</text>
+  <line x1="100" y1="355" x2="880" y2="355" stroke="#e2e8f0"/>
+  <text x="92" y="359.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="normal" fill="#64748b">59.625</text>
+  <line x1="100" y1="280" x2="880" y2="280" stroke="#e2e8f0"/>
+  <text x="92" y="284.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="normal" fill="#64748b">64.250</text>
+  <line x1="100" y1="205" x2="880" y2="205" stroke="#e2e8f0"/>
+  <text x="92" y="209.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="normal" fill="#64748b">68.875</text>
+  <line x1="100" y1="130" x2="880" y2="130" stroke="#e2e8f0"/>
+  <text x="92" y="134.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="11" font-weight="normal" fill="#64748b">73.500</text>
+  <polyline fill="none" stroke="#2563eb" stroke-width="3" points="100,187 295,227 490,265 685,287 880,318"/>
+  <circle cx="100" cy="187" r="5" fill="#2563eb"/>
+  <text x="100.0" y="174.75675675675674" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">R$ 70.000</text>
+  <text x="100.0" y="450" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Dez/2024</text>
+  <circle cx="295" cy="227" r="5" fill="#2563eb"/>
+  <text x="295.0" y="215.2972972972973" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">R$ 67.500</text>
+  <text x="295.0" y="450" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Jun/2025</text>
+  <circle cx="490" cy="265" r="5" fill="#2563eb"/>
+  <text x="490.0" y="252.59459459459458" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">R$ 65.200</text>
+  <text x="490.0" y="450" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Dez/2025</text>
+  <circle cx="685" cy="287" r="5" fill="#2563eb"/>
+  <text x="685.0" y="275.2972972972973" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">R$ 63.800</text>
+  <text x="685.0" y="450" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Jun/2026</text>
+  <circle cx="880" cy="318" r="5" fill="#2563eb"/>
+  <text x="880.0" y="306.1081081081081" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="bold" fill="#16324f">R$ 61.900</text>
+  <text x="880.0" y="450" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#334155">Dez/2026</text>
+  <text x="480" y="522" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="12" font-weight="normal" fill="#64748b">Valores hipotéticos, só para ilustrar o método.</text>
+</svg>
