@@ -4,3 +4,39 @@
 
 [functions]
   directory = ".netlify/functions-internal"
+
+# HTML das 3 paginas de venda e igual para todo mundo (sem personalizacao):
+# cache na borda da Netlify por 10 min, revalida em segundo plano por ate 1 dia.
+# Nao muda o prerender global do app (continua desligado).
+[[headers]]
+  for = "/carro-em-dia"
+  [headers.values]
+    Cache-Control = "public, max-age=0, s-maxage=600, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/controle-gastos"
+  [headers.values]
+    Cache-Control = "public, max-age=0, s-maxage=600, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/4-reais"
+  [headers.values]
+    Cache-Control = "public, max-age=0, s-maxage=600, stale-while-revalidate=86400"
+
+# Arquivos estaticos sem hash no nome (fontes, imagens de demo, marca): hoje
+# vem sem cache real. 1 dia de cache + revalida em segundo plano por ate 7 dias;
+# nao e "immutable" porque o conteudo as vezes muda no mesmo caminho.
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
+
+[[headers]]
+  for = "/demo/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
+
+[[headers]]
+  for = "/brand/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
