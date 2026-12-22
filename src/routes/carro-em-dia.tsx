@@ -27,7 +27,6 @@ const content: OfferContent = {
   heroVideo: "t09-lembretes",
   heroBg: {
     desktop: "/hero/carro-em-dia-fundo-full.webp",
-    mobile: "/hero/carro-em-dia-fundo-full-mobile.webp",
     width: 1600,
     height: 900,
     position: "72% 40%",

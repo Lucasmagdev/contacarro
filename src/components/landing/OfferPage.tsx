@@ -40,7 +40,7 @@ export type OfferContent = {
   /** Imagem vertical no lugar do vídeo no celular do topo (opcional). */
   heroStill?: string;
   /** Foto de fundo atrás do mockup no hero (opcional; só a página que define usa). */
-  heroBg?: { desktop: string; mobile: string; width: number; height: number; position?: string };
+  heroBg?: { desktop: string; width: number; height: number; position?: string };
   heroAlt: string;
   /** Linha logo abaixo dos botões do topo (ex.: o aviso do plano anual). */
   heroNote?: ReactNode;
@@ -145,25 +145,22 @@ export function OfferPage({ content }: { content: OfferContent }) {
     <div id="topo" className="landing-root min-h-screen overflow-x-clip bg-[#101a28] text-white">
       <div className="relative mx-auto max-w-6xl px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-28 sm:px-8 sm:pb-16">
         <main>
-          <div className={content.heroBg ? "relative pb-4 lg:pb-14" : "relative"}>
+          <div className={content.heroBg ? "relative lg:pb-14" : "relative"}>
             {content.heroBg && (
-              <div className="pointer-events-none absolute bottom-0 left-1/2 top-[-6rem] w-screen -translate-x-1/2 overflow-hidden" aria-hidden="true">
+              <div className="pointer-events-none absolute bottom-0 left-1/2 top-[-6rem] hidden w-screen -translate-x-1/2 overflow-hidden lg:block" aria-hidden="true">
                 <img
-                  src={content.heroBg.mobile}
-                  srcSet={`${content.heroBg.mobile} 960w, ${content.heroBg.desktop} 1600w`}
-                  sizes="100vw"
+                  src={content.heroBg.desktop}
                   width={content.heroBg.width}
                   height={content.heroBg.height}
                   alt=""
                   loading="lazy"
                   decoding="async"
-                  className="absolute inset-x-0 top-0 h-[700px] w-full object-cover lg:inset-y-0 lg:left-[24.6%] lg:h-full lg:w-[105%] lg:max-w-none"
+                  className="absolute inset-y-0 left-[24.6%] h-full w-[105%] max-w-none object-cover"
                   style={{ objectPosition: content.heroBg.position ?? "72% 40%" }}
                 />
-                {/* Desktop: escurece à esquerda (texto) e mantém o rosto à direita; mobile: foto no topo que funde no fundo da página. */}
-                <div className="absolute inset-0 lg:hidden" style={{ background: "linear-gradient(to bottom, rgba(11,18,32,.55) 0, rgba(16,26,40,.3) 300px, #101a28 590px)" }} />
-                <div className="absolute inset-0 hidden bg-gradient-to-r from-[#101a28] from-[32%] via-[#101a28]/80 via-[50%] to-[#101a28]/5 lg:block" />
-                <div className="absolute inset-x-0 bottom-0 hidden h-40 bg-gradient-to-t from-[#101a28] to-transparent lg:block" />
+                {/* Só desktop (lg+): escurece à esquerda (texto) e mantém o rosto à direita. No mobile a foto nem é carregada. */}
+                <div className="absolute inset-0 bg-gradient-to-r from-[#101a28] from-[32%] via-[#101a28]/80 via-[50%] to-[#101a28]/5" />
+                <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#101a28] to-transparent" />
               </div>
             )}
             <header className="relative z-10 flex items-center justify-between gap-4">
@@ -180,7 +177,7 @@ export function OfferPage({ content }: { content: OfferContent }) {
           </div>
         </header>
 
-          <section className={`relative z-10 grid items-center gap-8 pt-8 sm:pt-14 lg:grid-cols-[1.1fr_.9fr] ${content.heroBg ? "pt-[19rem] sm:pt-[19rem] lg:pt-14" : ""}`}>
+          <section className={`relative z-10 grid items-center gap-8 pt-8 sm:pt-14 lg:grid-cols-[1.1fr_.9fr]`}>
             <div className="text-center lg:text-left">
               <p className="text-sm font-bold text-[#8eb0ff]">{content.eyebrow}</p>
               <h1 className="mt-3 text-[2.4rem] leading-[1.04] font-extrabold tracking-[-0.035em] text-balance sm:text-6xl">{content.title}</h1>
@@ -200,7 +197,7 @@ export function OfferPage({ content }: { content: OfferContent }) {
             </div>
             <div className="relative">
               <div className="pointer-events-none absolute inset-0 m-auto h-72 w-72 rounded-full bg-accent/40 blur-[100px]" aria-hidden="true" />
-              <div className={content.heroBg ? "relative mx-auto w-56 drop-shadow-[0_18px_40px_rgba(0,0,0,0.55)] sm:w-64" : "relative mx-auto w-56 sm:w-64"}>
+              <div className={content.heroBg ? "relative mx-auto w-56 sm:w-64 lg:drop-shadow-[0_18px_40px_rgba(0,0,0,0.55)]" : "relative mx-auto w-56 sm:w-64"}>
                 <PhoneVideo name={content.heroVideo} {...(content.heroStill ? { still: content.heroStill } : {})} alt={content.heroAlt} />
               </div>
             </div>
