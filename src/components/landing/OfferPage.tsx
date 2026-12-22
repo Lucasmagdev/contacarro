@@ -148,8 +148,10 @@ export function OfferPage({ content }: { content: OfferContent }) {
           <div className={content.heroBg ? "relative lg:pb-14" : "relative"}>
             {content.heroBg && (
               <div className="pointer-events-none absolute bottom-0 left-1/2 top-[-6rem] hidden w-screen -translate-x-1/2 overflow-hidden lg:block" aria-hidden="true">
+                <picture>
+                <source media="(min-width: 1024px)" srcSet={content.heroBg.desktop} />
                 <img
-                  src={content.heroBg.desktop}
+                  src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
                   width={content.heroBg.width}
                   height={content.heroBg.height}
                   alt=""
@@ -158,6 +160,7 @@ export function OfferPage({ content }: { content: OfferContent }) {
                   className="absolute inset-y-0 left-[24.6%] h-full w-[105%] max-w-none object-cover"
                   style={{ objectPosition: content.heroBg.position ?? "72% 40%" }}
                 />
+                </picture>
                 {/* Só desktop (lg+): escurece à esquerda (texto) e mantém o rosto à direita. No mobile a foto nem é carregada. */}
                 <div className="absolute inset-0 bg-gradient-to-r from-[#101a28] from-[32%] via-[#101a28]/80 via-[50%] to-[#101a28]/5" />
                 <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#101a28] to-transparent" />
