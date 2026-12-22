@@ -140,10 +140,20 @@ function startTracking(slug: string, value: number): () => void {
   const onClick = (event: MouseEvent) => {
     const target = event.target as Element | null;
     const link = target?.closest?.("a");
-    if (link && WHATSAPP.test(link.getAttribute("href") ?? "")) {
-      send("Contact", false, { ...base, channel: "whatsapp" });
-      // Campanha otimiza por Lead: clique no WhatsApp conta como lead, com eventID para dedupe.
-      send("Lead", false, { ...base, channel: "whatsapp" }, newEventId());
+    if (link && WHATSAPP.test(link.getAttribute("href") ?? "")) send("Contact", false, { ...base, channel: "whatsapp" });
+    // Campanha otimiza por Lead: conta em "Criar conta grátis" e "Assinar o plano anual",
+    // um Lead por clique (eventID novo a cada vez, não é o dedupe por nome do send() acima).
+    const ctaEl = target?.closest?.('[data-cta="signup"], [data-cta="annual"]');
+    if (ctaEl) {
+      const fbq = getFbq();
+      if (fbq) {
+        try {
+          const cta = ctaEl.getAttribute("data-cta");
+          fbq("track", "Lead", { ...base, cta }, { eventID: newEventId() });
+        } catch {
+          /* medição nunca quebra a página */
+        }
+      }
     }
     // Só o clique que inicia a assinatura; o redirecionamento não é bloqueado.
     if (target?.closest?.('[data-cta="annual"]')) send("InitiateCheckout", false, { ...base, value, currency: "BRL" });
