@@ -5,6 +5,7 @@ import { PhoneVideo } from "@/components/landing/DemoVideo";
 import { FaqSection } from "@/components/landing/FaqSection";
 import { LandingFooter } from "@/components/landing/FinalCta";
 import { Reveal } from "@/components/landing/Reveal";
+import { TestimonialVideo } from "@/components/landing/TestimonialVideo";
 import { BenefitText } from "@/components/BenefitText";
 import { PAID_BENEFITS, PLAN_TIERS, yearlySavingPercent } from "@/data/plans";
 import { formatMoney } from "@/lib/format";
@@ -174,6 +175,8 @@ export function AdLanding() {
           </section>
 
           <DepoCarousel />
+
+          <TestimonialVideo />
 
           {/* Dores */}
           <section aria-labelledby="dores-title" className="pt-16 sm:pt-24">
