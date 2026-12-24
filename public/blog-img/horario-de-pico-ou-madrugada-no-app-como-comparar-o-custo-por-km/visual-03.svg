@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Comparação hipotética de dois turnos de 6 horas: pico com sobra de R$ 17,00 por hora e madrugada com R$ 16,67 por hora">
+<title>Dois turnos hipotéticos de 6 horas, sobra por hora após o custo por km</title>
+<rect width="900" height="340" fill="#f7f9fb"/>
+<text x="20" y="30" font-family="Arial" font-size="18" font-weight="bold" fill="#1f2d3d">Sobra por hora após o custo por km (hipotético)</text>
+<text x="20" y="85" font-family="Arial" font-size="15" fill="#1f2d3d">Pico</text>
+<rect x="110" y="62" width="510" height="38" fill="#2f6fb5"/>
+<text x="630" y="88" font-family="Arial" font-size="16" fill="#1f2d3d">R$ 17,00 por hora</text>
+<text x="110" y="120" font-family="Arial" font-size="13" fill="#44546a">Ganho R$ 210,00, 120 km (40 vazios), custo R$ 108,00, sobra R$ 102,00 em 6 h</text>
+<text x="20" y="185" font-family="Arial" font-size="15" fill="#1f2d3d">Madrugada</text>
+<rect x="110" y="162" width="500" height="38" fill="#6a4c93"/>
+<text x="620" y="188" font-family="Arial" font-size="16" fill="#1f2d3d">R$ 16,67 por hora</text>
+<text x="110" y="220" font-family="Arial" font-size="13" fill="#44546a">Ganho R$ 190,00, 100 km (20 vazios), custo R$ 90,00, sobra R$ 100,00 em 6 h</text>
+<text x="20" y="275" font-family="Arial" font-size="14" fill="#44546a">Custo por km suposto: R$ 0,90. Valores inventados; mesma escala: R$ 1,00 = 30 px.</text>
+<text x="20" y="300" font-family="Arial" font-size="14" fill="#44546a">A diferença é de R$ 0,33 por hora no exemplo; seus turnos podem dar outro resultado.</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Barras hipotéticas: meta líquida R$ 150, custo do dia R$ 135 e meta bruta R$ 285">
+<title>Meta bruta do dia = meta líquida + custo do dia (valores hipotéticos)</title>
+<rect width="900" height="300" fill="#f7f9fb"/>
+<text x="20" y="30" font-family="Arial" font-size="18" font-weight="bold" fill="#1f2d3d">Meta bruta do dia (exemplo hipotético, valores inventados)</text>
+<text x="20" y="95" font-family="Arial" font-size="15" fill="#1f2d3d">Meta líquida</text>
+<rect x="160" y="70" width="360" height="40" fill="#2e8b57"/>
+<text x="530" y="97" font-family="Arial" font-size="16" fill="#1f2d3d">R$ 150,00</text>
+<text x="20" y="155" font-family="Arial" font-size="15" fill="#1f2d3d">Custo do dia</text>
+<rect x="160" y="130" width="324" height="40" fill="#d9822b"/>
+<text x="494" y="157" font-family="Arial" font-size="16" fill="#1f2d3d">R$ 135,00 (150 km × R$ 0,90)</text>
+<text x="20" y="215" font-family="Arial" font-size="15" fill="#1f2d3d">Meta bruta</text>
+<rect x="160" y="190" width="684" height="40" fill="#2f6fb5"/>
+<text x="170" y="217" font-family="Arial" font-size="16" fill="#ffffff">R$ 285,00 = 150 + 135</text>
+<text x="20" y="270" font-family="Arial" font-size="14" fill="#44546a">Mesma escala nas três barras: 1 R$ = 2,4 px. Em 8 horas online: R$ 35,63 por hora bruta.</text>
+</svg>

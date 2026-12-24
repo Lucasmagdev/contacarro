@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Comparação hipotética do custo de combustível por km: dia seco R$ 0,60 e dia de chuva R$ 0,70">
+<title>Custo de combustível por km em dias secos e chuvosos (valores hipotéticos)</title>
+<rect width="900" height="300" fill="#f7f9fb"/>
+<text x="20" y="30" font-family="Arial" font-size="18" font-weight="bold" fill="#1f2d3d">Combustível por km: dia seco x dia de chuva (hipotético)</text>
+<text x="20" y="88" font-family="Arial" font-size="15" fill="#1f2d3d">Dia seco</text>
+<rect x="130" y="65" width="480" height="40" fill="#2e8b57"/>
+<text x="620" y="92" font-family="Arial" font-size="16" fill="#1f2d3d">R$ 0,60/km</text>
+<text x="130" y="125" font-family="Arial" font-size="13" fill="#44546a">160 km, 16 L (10 km/L), R$ 6,00 o litro: R$ 96,00</text>
+<text x="20" y="188" font-family="Arial" font-size="15" fill="#1f2d3d">Dia de chuva</text>
+<rect x="130" y="165" width="560" height="40" fill="#2f6fb5"/>
+<text x="700" y="192" font-family="Arial" font-size="16" fill="#1f2d3d">R$ 0,70/km</text>
+<text x="130" y="225" font-family="Arial" font-size="13" fill="#44546a">150 km, 17,5 L (8,57 km/L), R$ 6,00 o litro: R$ 105,00</text>
+<text x="20" y="275" font-family="Arial" font-size="14" fill="#44546a">Valores inventados. Mesma escala: R$ 1,00 = 800 px. Seu resultado pode ser outro.</text>
+</svg>
