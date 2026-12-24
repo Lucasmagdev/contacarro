@@ -1,0 +1,23 @@
+# ContaCarro
+
+> Controle de gastos e manutenção do carro: combustível, revisão, documentos, multas e custo por quilômetro num só painel. Plano gratuito. Guias em português do Brasil.
+
+## Páginas principais
+
+- [Início](https://contacarro.com/): o que o app faz
+- [Controle de gastos](https://contacarro.com/controle-gastos): custo real por mês e por quilômetro
+- [Carro em dia](https://contacarro.com/carro-em-dia): lembretes de revisão, óleo, IPVA e licenciamento
+- [Blog](https://contacarro.com/blog/): guias sobre manutenção, custos e documentos do carro
+
+## Guias de destaque
+
+- [Revisão por tempo ou km: qual prazo usar](https://contacarro.com/blog/revisao-por-tempo-ou-km-qual-prazo-usar/)
+- [Histórico de manutenção: como organizar por carro](https://contacarro.com/blog/historico-de-manutencao-como-organizar-por-carro/)
+- [Luz no painel: como documentar para a oficina](https://contacarro.com/blog/luz-no-painel-como-documentar-para-a-oficina/)
+- [Quilometragem errada: como corrigir o histórico do carro](https://contacarro.com/blog/quilometragem-errada-como-corrigir-o-historico-do-carro/)
+- [Quando trocar os pneus do carro](https://contacarro.com/blog/quando-trocar-pneus-do-carro/)
+
+## Observações
+
+- Conteúdo informativo; valores e prazos dependem do manual do carro e da legislação vigente.
+- Sitemap completo: https://contacarro.com/sitemap.xml

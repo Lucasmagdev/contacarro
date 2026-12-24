@@ -24,6 +24,19 @@ export const Route = createFileRoute("/")({
       },
       { name: "twitter:card", content: "summary" },
     ],
+    links: [{ rel: "canonical", href: "https://contacarro.com/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            { "@type": "Organization", "@id": "https://contacarro.com/#org", name: "ContaCarro", url: "https://contacarro.com/", logo: "https://contacarro.com/favicon.svg" },
+            { "@type": "WebSite", "@id": "https://contacarro.com/#site", url: "https://contacarro.com/", name: "ContaCarro", inLanguage: "pt-BR", publisher: { "@id": "https://contacarro.com/#org" } },
+          ],
+        }).replace(/</g, "\\u003c"),
+      },
+    ],
   }),
   component: HomePage,
 });
