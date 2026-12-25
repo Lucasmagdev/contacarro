@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Litros hipotéticos por turno de 6 horas: turno A 1,6 L parado e 8,4 L rodando, turno B 0,4 L parado e 10,6 L rodando">
+<title>Combustível por turno separado entre motor parado e rodando (hipotético)</title>
+<rect width="900" height="300" fill="#f7f9fb"/>
+<text x="20" y="30" font-family="Arial" font-size="18" font-weight="bold" fill="#1f2d3d">Litros por turno de 6 h: parado e rodando (hipotético)</text>
+<text x="20" y="92" font-family="Arial" font-size="15" fill="#1f2d3d">Turno A</text>
+<rect x="100" y="65" width="64" height="40" fill="#d9822b"/>
+<rect x="164" y="65" width="336" height="40" fill="#2f6fb5"/>
+<text x="510" y="91" font-family="Arial" font-size="15" fill="#1f2d3d">1,6 L parado + 8,4 L rodando = 10,0 L</text>
+<text x="20" y="172" font-family="Arial" font-size="15" fill="#1f2d3d">Turno B</text>
+<rect x="100" y="145" width="16" height="40" fill="#d9822b"/>
+<rect x="116" y="145" width="424" height="40" fill="#2f6fb5"/>
+<text x="550" y="171" font-family="Arial" font-size="15" fill="#1f2d3d">0,4 L parado + 10,6 L rodando = 11,0 L</text>
+<rect x="100" y="215" width="16" height="14" fill="#d9822b"/><text x="122" y="227" font-family="Arial" font-size="13" fill="#1f2d3d">Parado (2,0 h no A, 0,5 h no B, a 0,8 L/h suposto)</text>
+<rect x="500" y="215" width="16" height="14" fill="#2f6fb5"/><text x="522" y="227" font-family="Arial" font-size="13" fill="#1f2d3d">Rodando</text>
+<text x="20" y="270" font-family="Arial" font-size="14" fill="#44546a">Valores inventados. Mesma escala: 1 L = 40 px.</text>
+</svg>

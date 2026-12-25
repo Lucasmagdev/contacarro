@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Consumo hipotético em dois tanques do mesmo trecho: vidro aberto 12,00 km/L e ar ligado 10,91 km/L">
+<title>Consumo hipotético em dois tanques do mesmo trecho de 300 km</title>
+<rect width="900" height="300" fill="#f7f9fb"/>
+<text x="20" y="30" font-family="Arial" font-size="18" font-weight="bold" fill="#1f2d3d">Mesmo trecho de 300 km, dois tanques (hipotético)</text>
+<text x="20" y="92" font-family="Arial" font-size="15" fill="#1f2d3d">Tanque A</text>
+<rect x="110" y="65" width="720" height="40" fill="#2e8b57"/>
+<text x="120" y="91" font-family="Arial" font-size="15" fill="#ffffff">Vidro aberto: 300 ÷ 25,0 L = 12,00 km/L</text>
+<text x="20" y="172" font-family="Arial" font-size="15" fill="#1f2d3d">Tanque B</text>
+<rect x="110" y="145" width="654.5" height="40" fill="#2f6fb5"/>
+<text x="120" y="171" font-family="Arial" font-size="15" fill="#ffffff">Ar ligado: 300 ÷ 27,5 L = 10,91 km/L</text>
+<text x="20" y="235" font-family="Arial" font-size="14" fill="#44546a">Valores inventados. Mesma escala: 1 km/L = 60 px. No exemplo, 2,5 L a mais × R$ 6,00 = R$ 15,00 nos 300 km.</text>
+<text x="20" y="260" font-family="Arial" font-size="14" fill="#44546a">O resultado do seu carro pode ser igual, menor ou maior; só o seu teste mostra.</text>
+</svg>

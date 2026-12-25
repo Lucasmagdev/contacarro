@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Custo mensal hipotético de lavar em casa e no lava-jato conforme o valor dado à hora: R$ 0, R$ 15 e R$ 60">
+<title>Custo mensal hipotético: casa contra lava-jato, conforme o valor da hora (4 lavagens)</title>
+<rect width="900" height="340" fill="#f7f9fb"/>
+<text x="20" y="28" font-family="Arial" font-size="18" font-weight="bold" fill="#1f2d3d">Custo do mês com 4 lavagens (hipotético, valores inventados)</text>
+<text x="20" y="58" font-family="Arial" font-size="14" fill="#1f2d3d">Hora valendo R$ 0,00</text>
+<rect x="20" y="64" width="180" height="22" fill="#2e8b57"/><text x="210" y="81" font-family="Arial" font-size="14" fill="#1f2d3d">Em casa: R$ 72,00</text>
+<rect x="20" y="90" width="400" height="22" fill="#2f6fb5"/><text x="430" y="107" font-family="Arial" font-size="14" fill="#1f2d3d">Lava-jato: R$ 160,00</text>
+<text x="20" y="144" font-family="Arial" font-size="14" fill="#1f2d3d">Hora valendo R$ 15,00</text>
+<rect x="20" y="150" width="280" height="22" fill="#2e8b57"/><text x="310" y="167" font-family="Arial" font-size="14" fill="#1f2d3d">Em casa: R$ 112,00</text>
+<rect x="20" y="176" width="437.5" height="22" fill="#2f6fb5"/><text x="467" y="193" font-family="Arial" font-size="14" fill="#1f2d3d">Lava-jato: R$ 175,00</text>
+<text x="20" y="230" font-family="Arial" font-size="14" fill="#1f2d3d">Hora valendo R$ 60,00</text>
+<rect x="20" y="236" width="580" height="22" fill="#2e8b57"/><text x="610" y="253" font-family="Arial" font-size="14" fill="#1f2d3d">Em casa: R$ 232,00</text>
+<rect x="20" y="262" width="550" height="22" fill="#2f6fb5"/><text x="580" y="279" font-family="Arial" font-size="14" fill="#1f2d3d">Lava-jato: R$ 220,00</text>
+<text x="20" y="318" font-family="Arial" font-size="13" fill="#44546a">Mesma escala: R$ 1,00 = 2,5 px. Casa: R$ 72,00 de produtos e água + 160 min. Lava-jato: 4 × R$ 40,00 + 60 min.</text>
+</svg>
